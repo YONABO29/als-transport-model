@@ -1,0 +1,18 @@
+{
+  "dataset": "Beccari et al. (2025), Stathmin-2 enhances motor axon regeneration after injury independent of its binding to tubulin",
+  "doi": "https://doi.org/10.5281/zenodo.15346391",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "sha256": {
+    "Beccari_et_al_RawData.xlsx": "94cb3ebf59f41cbaa760bb0b62aa957390c608ab02e69999665ac1c1b7e0c339",
+    "Fig6_Kymo_NMNAT2_KO_1min_32_01.tif": "95f63d1043d74d8421c2403656000ad691f79cb8626a6dd42c0d8fd0a080f6c1",
+    "Fig6_Kymo_NMNAT2_KO_1min_34_01.tif": "d26740e1c7960ccd0fb860bde1c8bc1853856e998a7dc5b85b59f4a05d73bfdc",
+    "Fig6_Kymo_NMNAT2_KO_1min_34_02.tif": "9b26ab54f2b9f77eb8465a550b7d57e28c72018d88aa6f4e3a21fbf74ae879ba",
+    "Fig6_Kymo_NMNAT2_KO_1min_34_03.tif": "6fc3164ee26d6844d90fc935031b934817c516d5297adfc39b917cd4597a35f0",
+    "Fig6_Kymo_NMNAT2_KO_1min_35_01.tif": "ba52f1bec9b42c7b6b1aaca739e9a1d85d459401499a198a2c484ba35b586cc4",
+    "Fig6_Kymo_NMNAT2_WT_1min_22_01.tif": "ff2776275e09140b5c6705750fc195c24b22badea02c765d6b3f1a5aca4130b1",
+    "Fig6_Kymo_NMNAT2_WT_1min_22_02.tif": "b4e690bf68c7d8c61671e75c7c0b78fd49db6dae75ca7debc4ad6427ee292589",
+    "Fig6_Kymo_NMNAT2_WT_1min_23_01.tif": "6fb197600f0b0db2cfb1f2f91ea7e5da787b37e04662d7239965dc62a201f57f",
+    "Fig6_Kymo_NMNAT2_WT_1min_23_02.tif": "d8727e127c859dd2dc71881b08acf4afb944bbdeb597a227c9df1e358d60565b",
+    "Fig6_Kymo_NMNAT2_WT_1min_23_03.tif": "77c904d9da245884440ff2193f6076402c11aae68457bc4ac35a3efc1a472d4a"
+  }
+}
