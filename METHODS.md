@@ -251,3 +251,17 @@ With a single class, changing delay cannot change the sign. With several classes
 A more general restriction follows from the density $f$ of $H$. If $f$ is log-concave on its support, later activation cannot turn an initially negative change positive. To see this, the break-even value $L_t(K)/L_t(q)$ is the mean of $e^{-q x}$ under a density proportional to $e^{-q x}f(t+x)$ for $x>0$. For $t_2>t_1$, the ratio $f(t_2+x)/f(t_1+x)$ is nonincreasing on the overlap, with any additional support at smaller $x$. Thus the tilted residual wait becomes stochastically smaller and the break-even value is nondecreasing. A positive mixture of exponential densities has **log-convex** density, with the reverse ordering. This restriction is about density shape, not simply the fraction of vesicles classified as paused.
 
 Only the model-level comparison is established. The images do not measure distributions of completed waits, enzyme activity loss in those waits, the activation cost or selectivity. The examples omit permanent trapping, changes of route, and feedback. The assumptions, thresholds and magnitudes should not be interpreted as clinical guidance.
+
+## 12. A separate ordinal functional endpoint in mice
+
+[Beccari et al., Fig. 1D](https://pmc.ncbi.nlm.nih.gov/articles/PMC12130871/) reports grasping after mouse sciatic nerve injury. This analysis uses only the tab "Figure 1 - Behavioral" in the same [workbook](https://doi.org/10.5281/zenodo.15346391). Rows 3–9 are pre-injury and weeks 1–6. The injured left-side blocks start at B, P and AD, and the uninjured right-side blocks at AR, BF and BT. Each spans 14 columns with 12, 14 and 12 numeric entries for WT, heterozygotes and knockout respectively. These are counts of records. The behavioral table has no individual IDs. No animal sample size is inferred from the separate junction images or their caption.
+
+Scores are ordinal. Thresholds 1, 2 and 3 distinguish any toe curling, at least weak grasp, and normal grasp. We count the fraction reaching each threshold, allowing overlap. All right-side values and all baseline values are 3. No equal spacing of the four grades is assumed. The raw counts for every week are in grasping.json. We do not pool records across weeks, infer individual transitions, link grip force to the scores, or pair scores to junction images.
+
+For a conditional question, suppose both weeks cover the same $n$ units exactly once. If $a$ and $b$ reach a given threshold at weeks 5 and 6, respectively, the number reaching it at **both observations** lies in
+
+$$
+[\max(0,a+b-n), \min(a,b)].
+$$
+
+These limits follow by counting the union and are attained by minimizing or maximizing overlap. Tests enumerate all pairings of binary sets up to seven units, up to relabeling. For knockout records at threshold 2 the limits are 0 to 1 out of 12, even though 4 out of 12 reach it at week 6. The interval is neither a confidence interval nor an estimate of continuous performance between observations. Weeks and thresholds were compared after inspecting the data. No treatment, mechanism, or ALS patient outcome was tested in these records.

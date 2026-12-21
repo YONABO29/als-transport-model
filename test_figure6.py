@@ -1,6 +1,6 @@
 """Offline controls. The optional end-to-end test uses only local pinned data."""
 from fractions import Fraction
-from itertools import permutations
+from itertools import combinations, permutations, product
 from math import log
 import os
 from pathlib import Path
@@ -10,6 +10,7 @@ import unittest
 import numpy as np
 
 from figure6 import WORKBOOK, analyze, growth_ceiling, peak_score, verified_file
+from grasping import overlap_bounds, summarize, thresholds
 from kymographs import block_excess, bright_pixels, measures
 
 
@@ -88,6 +89,24 @@ class TestImages(unittest.TestCase):
             growth_ceiling([65], [90], [20])
 
 
+class TestGrasping(unittest.TestCase):
+    def test_weekly_bounds_without_assuming_column_pairing(self):
+        for n in range(1, 8):
+            for a, b in product(range(n+1), repeat=2):
+                possible = [sum(j < a for j in positions)
+                            for positions in combinations(range(n), b)]
+                self.assertEqual(overlap_bounds(n, a, b), [min(possible), max(possible)])
+        for inputs in [(0, 0, 0), (12, 13, 4), (12, -1, 5), (2.1, 0, 1)]:
+            with self.assertRaises(ValueError):
+                overlap_bounds(*inputs)
+
+    def test_nested_grasping_thresholds(self):
+        self.assertEqual(thresholds([0, 1, 1, 1, 2, 2, 3]), [6, 3, 1])
+        for row in ([], [-1, 2], [1, 1.5], [2, 4]):
+            with self.assertRaises(ValueError):
+                thresholds(row)
+
+
 DATA = Path(os.environ.get("FIGURE6_DATA", "results/revisit/inputs"))
 
 
@@ -118,3 +137,9 @@ class TestPinnedInputs(unittest.TestCase):
         self.assertAlmostEqual(growth["minimum_WT_minus_upper_pp"], 14.36)
         bounds = growth["conditional_requirements"][-1]["stalled_to_growing_fraction_range"]
         np.testing.assert_allclose(bounds, [14.36/51.40, 21.49/54.55])
+        mouse = summarize(DATA)["groups"]
+        self.assertEqual(mouse["KO"]["left_counts"][5:], [[7, 1, 0], [8, 4, 0]])
+        self.assertEqual(mouse["WT"]["left_counts"][6], [12, 11, 9])
+        self.assertEqual(mouse["Het"]["left_counts"][6], [14, 14, 9])
+        self.assertEqual([mouse[g]["weeks_5_and_6_if_same_units"][1]
+                          for g in ("WT", "Het", "KO")], [[9, 10], [13, 13], [0, 1]])

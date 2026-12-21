@@ -1,4 +1,4 @@
-"""Reproduce the matched-output comparison and optional Figure 6 and 7E reanalysis."""
+"""Reproduce the matched-output comparison and optional Figure 1D, 6 and 7E reanalysis."""
 import argparse
 import csv
 from dataclasses import asdict
@@ -11,6 +11,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 from figure6 import analyze
+from grasping import summarize
 from multiple_pauses import two_stops
 from pause_model import PauseModel
 from selection import EXAMPLES, comparison, exponential
@@ -130,6 +131,33 @@ def selection_example(out):
     plt.close(fig)
 
 
+def grasping_example(out, folder):
+    """Keep ordinal counts independent of the grip force and NMJ tables."""
+    obj = summarize(folder)
+    _save(out / "grasping.json", obj)
+    fig, axs = plt.subplots(1, 3, figsize=(10.8, 4.35), sharey=True, layout="constrained")
+    colors = ["#216695", "#006F67", "#A44022"]
+    for ax, (label, item) in zip(axs, obj["groups"].items()):
+        n = item["n_records_per_week"]
+        rows = np.array(item["left_counts"])
+        for i, (name, c) in enumerate(zip(obj["thresholds"], colors)):
+            ax.plot(range(7), rows[:, i]/n*100, color=c, lw=2, ls=("-", "--", ":")[i],
+                    marker=("o", "s", "^")[i], ms=5.2, mec="white", mew=.65, label=name)
+        ax.set(xticks=range(7), xticklabels=["Pre", "1", "2", "3", "4", "5", "6"],
+               yticks=[0, 25, 50, 75, 100], ylim=(-5, 105), xlabel="Week after injury")
+        ax.set_title(f"{label}   |   {n} records per week", loc="left", fontsize=10.5)
+        ax.set_axisbelow(True)
+        ax.grid(axis="y", alpha=.21)
+        ax.spines[["top", "right"]].set_visible(False)
+    axs[0].set_ylabel("Percentage of records")
+    fig.legend(*axs[0].get_legend_handles_labels(), loc="outside lower center", frameon=False,
+               ncols=3, fontsize=9.5)
+    fig.suptitle("Mouse grasping after nerve injury   |   Separate thresholds on one ordinal scale",
+                 fontsize=12.5)
+    fig.savefig(out / "grasping.png", dpi=170)
+    plt.close(fig)
+
+
 def continuity_plot(path, images):
     """Show all five fields in each group, not just a difference in means."""
     fig, ax = plt.subplots(figsize=(9.2, 4.3), layout="constrained")
@@ -169,7 +197,9 @@ def generate(out, data=None, download=False):
     selection_example(out)
     print("Dimensionless model:", report["stationary"])
     if data is not None or download:
-        observations = analyze(data if data is not None else out / "inputs", download)
+        folder = data if data is not None else out / "inputs"
+        observations = analyze(folder, download)
+        grasping_example(out, folder)
         _save(out / "figure6.json", observations)
         continuity_plot(out / "continuity.png", observations["kymographs"])
         print("Figure 6 moving fraction, WT minus KO (pp):",

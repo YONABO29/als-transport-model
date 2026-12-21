@@ -46,8 +46,8 @@ def verified_file(folder, name, download=False):
 
 
 def numeric_cells(raw, sheet="Figure6"):
-    """Read only two known sheets of the pinned XLSX. Preserve source decimals."""
-    index = {"Figure6": 7, "Figure7": 8}[sheet]
+    """Read only specified sheets of the pinned XLSX. Preserve source decimals."""
+    index = {"Figure 1 - Behavioral": 1, "Figure6": 7, "Figure7": 8}[sheet]
     with ZipFile(BytesIO(raw)) as archive:
         wb = ElementTree.fromstring(archive.read("xl/workbook.xml"))
         if wb.findall(".//{*}sheet")[index-1].get("name") != sheet:
