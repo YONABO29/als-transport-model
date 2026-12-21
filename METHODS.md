@@ -166,3 +166,88 @@ x \ge \max\{0,1-[(1-g)-(1-y)f]/s\}.
 $$
 
 A value greater than one would mean the target is infeasible under the stipulated changes. The JSON field `separate_Fig7E_24h` takes all four KO–WT combinations without assuming matching. For $y=1$ the required share ranges from 27.94% to 39.40% using the displayed numbers. This is an optimistic accounting exercise, not an estimated probability of rescue, a causal attribution, or a bound on the performance of a real therapy that could also change stalling. The WT STMN2 reintroduction arm has 71.59% and 70.48% regrowing. This endpoint on its own provides no apparent shortfall to motivate an adjunct. The experiment cannot establish sustained neuromuscular function or the equivalence of groups.
+
+## 10. Several waits separated by travel
+
+The finite-window test in section 5 survives a more general geometry. Consider a route with constant active input weight $F$. Each stage $i$ has a positive baseline wait $T_i$, loss hazard $k_i>0$, matched factor $a_i>1$ and a fixed nonnegative travel time after the wait. Each path is specified independently of the interventions. Waiting times and travel times may be correlated within a path. Travel survival is the same in both conditions and can be included in the path weight. There is no congestion, change in branching, or feedback. The same stationary starts and instantaneous, simultaneous withdrawal apply to every stage.
+
+Let $D_i$ be the time from the end of wait $i$ to the outlet at baseline, including all later waits and runs. Looking back from an exit at $t\ge0$, the work in wait $i$ completed after withdrawal is
+
+$$
+r_i(t)=\min\{T_i,\max(0,t-D_i)\}.
+$$
+
+Before withdrawal the survival factor for each unit of work in this wait is the same under both mechanisms. After withdrawal the hazard per unit of work increases from $k_i/a_i$ to $k_i$. The S output is
+
+$$
+j_S(t)=F\exp\left[-\sum_i k_iT_i/a_i-\sum_i k_i(1-1/a_i)r_i(t)\right].
+$$
+
+At withdrawal, the material exiting at time $t$ was in wait $i$ if $D_i\le t<D_i+T_i$. There the pre-withdrawal steady flux per path was equal, while the linear density in baseline work coordinates under R was lower by the factor $1/a_i$. Equivalently, the derivative of entry time with respect to exit time is $1/a_i$ under R only in that interval. Thus $j_R=j_S/a_i$ there, and $j_R=j_S$ in a run or after the entire route has turned over. These are right limits. Only **one** density factor applies to a given exit, even on a route with many stops.
+
+It follows that $j_S-j_R\ge0$ and $-j'_S=k_i(j_S-j_R)$ inside a wait window. Both sides vanish in a run. Integrate first and then sum or average over routes with fixed nonnegative weights. Let $J$ denote the resulting total flux and $A=\int_u^v(J_S-J_R)\,dt$. For $0<k_{\min}\le k_i\le k_{\max}<\infty$,
+
+$$
+k_{\min} A \le J_S(u)-J_S(v) \le k_{\max} A .
+$$
+
+This reduces to the exact identity for common $k$. When $A>0$, the ratio of drop to area is a weighted average of the contributing rates, with weights proportional to their gap areas. It is undefined for $A=0$. With a common downstream linear pool starting at its matched steady amount, the bounds carry over to that amount by convolution with a nonnegative exponential kernel. The **undershoot criterion** in section 5 needs additional control of the travel-time tail. Do not apply it to arbitrary mixtures of long transit delays.
+
+In the example the source-side wait has $(T,k,a)=(1,0.5,2)$ and is followed by 0.75 units of travel. The outlet-side wait has $(0.5,2,2)$ and is followed by 0.25 units. The two fluxes separate on $[0.25,0.75)$ and $[1.5,2.5)$. Their gap vanishes between these windows. Drop divided by area is 2 over $[0,1]$, 0.5 over $[1,3]$ and approximately 1.13454 over $[0,3]$. The apparent rates describe this synthetic example only. Multiple peaks do not imply multiple anatomical sites. The tests cross-check this backward calculation against independent forward tracking of entering cohorts and numerical integration over heterogeneous routes.
+
+## 11. Protect only material that is still waiting
+
+### Why compare timing within an individual pause?
+
+This is a new stationary calculation, separate from stopping support in sections 4–6 and 10. It concerns **time since each cargo started waiting**, not administration time. No molecule is known from this analysis to implement the rule. The objective is the active outflow from a cohort entering one reversible wait, per unit of its original active input. Movement outside the wait is unchanged. Fixed, action-independent travel survival may be absorbed into the weights. We assume no response of future transport to arrival.
+
+Let $H>0$ be the full reversible wait in units of the baseline **activity half-life during the wait**. If the baseline loss rate is $k$, then $H=kT/\ln 2$. The clock is dimensionless. [Summers et al.](https://doi.org/10.1073/pnas.1806933115) measured protein turnover in a different system. That is insufficient to calibrate the loss of activity of waiting cargo in human motor neurons. A bright column of an image does not establish $H$ either.
+
+Suppose protection halves the subsequent loss rate, while a one-off cost leaves only a fraction $0<b\le1$ of the affected active material deliverable. Start with **immediate** action on all material. Put $X=2^{-H/2}$. Untreated and protected steady outputs per input are $P=E[X^2]$ and $bE[X]$. Protection improves delivery exactly when $b>b_*$, where
+
+$$
+b_*=\frac{E[X^2]}{E[X]}=E[X]+\frac{\operatorname{Var}(X)}{E[X]}
+\ \ge\ \sqrt P\ \ge\ 2^{-E[H]/2}.
+$$
+
+The bounds follow from nonnegative variance and Jensen's inequality. They are sharp at a fixed wait. If $b=0.9$, mean waiting must exceed $-2\log_2(0.9)\approx0.304$ activity half-lives and $P$ must be below $0.81$. Neither condition suffices alone. If mean waiting is only 1/60 of a half-life, even the most favorable distribution cannot tolerate a uniform loss of 0.576% or more (rounded boundary). This calculation also applies to a uniform reduction in initial loading for immediate action.
+
+### Selection without knowledge of the future
+
+If a one-off cost is paid **only at activation**, short waits can escape that cost. Assume that an effect starts after a delay $t$ only if the cargo is still waiting. Earlier losses cannot be reversed. A wait ending at the boundary is untreated. The output per original input is
+
+$$
+P_t=E[{\bf 1}_{H\le t}2^{-H}+{\bf 1}_{H>t}b\,2^{-(H+t)/2}].
+$$
+
+Conditional on $H>t$, define $R_t=H-t$ and $L_t(s)=E[e^{-sR_t}\mid H>t]$. Put $K=\ln 2$ and $q=K/2$. When any material is still waiting,
+
+$$
+P_t-P=\Pr(H>t)2^{-t}\left[bL_t(q)-L_t(K)\right].
+$$
+
+The **remaining** wait determines the sign. Time already spent waiting reduces the amount still available. The trigger has no access to the future departure time. If protection is costless ($b=1$), immediate protection is at least as good on every path. If the only cost is incurred upstream on every path regardless of whether the effect starts, delaying the same protection cannot improve on immediate action either. In particular, moving the trigger cannot undo a loss of loading at entry.
+
+| Distribution of waiting times | Baseline | Immediate | Fixed delay 0.5 | Random delay of mean 0.5 |
+| --- | ---: | ---: | ---: | ---: |
+| All wait 0.4 | 0.75786 | 0.78350 | 0.75786 | — |
+| 80% wait 0.1 and 20% wait 1.6 | 0.81240 | 0.79886 | 0.83336 | — |
+| Exponential, mean 0.4 | 0.78293 | 0.79042 | 0.78445 | 0.78581 |
+| Mixture of exponentials, same weights and class means as row 2 | 0.84297 | 0.81167 | 0.85357 | 0.84737 |
+
+All four rows have mean 0.4 and use $b=0.9$. Compare across columns **within** rows. In row 4 the random delay increases delivery by 0.4400 percentage points of the original input. A further uniform multiplier $g$ on initial loading removes that gain if $g\le0.842973/0.847373\approx0.99481$. These figures are stress tests based on chosen values, not effect-size predictions.
+
+### Continuous distributions and an imperfect clock
+
+For exponential classes of exit rate $r_j$ and weight $w_j$, memorylessness gives
+
+$$
+P_t-P=\sum_j w_j e^{-(r_j+K)t}
+\left[b\frac{r_j}{r_j+q}-\frac{r_j}{r_j+K}\right].
+$$
+
+With a single class, changing delay cannot change the sign. With several classes, short waits lose weight more quickly. In a two-class mixture with a negative fast component and a positive slow component, an initially negative change crosses zero once and approaches zero from above. This effect depends on heterogeneity and the sign of the component gains. For an independent exponentially distributed activation delay of mean $m$, replace the exponential prefactor by $1/[1+(r_j+K)m]$. The test suite also solves the two stationary pool balances directly for this case.
+
+A more general restriction follows from the density $f$ of $H$. If $f$ is log-concave on its support, later activation cannot turn an initially negative change positive. To see this, the break-even value $L_t(K)/L_t(q)$ is the mean of $e^{-q x}$ under a density proportional to $e^{-q x}f(t+x)$ for $x>0$. For $t_2>t_1$, the ratio $f(t_2+x)/f(t_1+x)$ is nonincreasing on the overlap, with any additional support at smaller $x$. Thus the tilted residual wait becomes stochastically smaller and the break-even value is nondecreasing. A positive mixture of exponential densities has **log-convex** density, with the reverse ordering. This restriction is about density shape, not simply the fraction of vesicles classified as paused.
+
+Only the model-level comparison is established. The images do not measure distributions of completed waits, enzyme activity loss in those waits, the activation cost or selectivity. The examples omit permanent trapping, changes of route, and feedback. The assumptions, thresholds and magnitudes should not be interpreted as clinical guidance.

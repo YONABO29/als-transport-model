@@ -1,4 +1,4 @@
-"""Reproduce the matched-output comparison and optional Figure 6 reanalysis."""
+"""Reproduce the matched-output comparison and optional Figure 6 and 7E reanalysis."""
 import argparse
 import csv
 from dataclasses import asdict
@@ -11,7 +11,9 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 from figure6 import analyze
+from multiple_pauses import two_stops
 from pause_model import PauseModel
+from selection import EXAMPLES, comparison, exponential
 
 
 def matched_example():
@@ -64,6 +66,70 @@ def _save(path, report):
     path.write_text(json.dumps(report, indent=2, allow_nan=False) + "\n", encoding="utf-8")
 
 
+def route_example(out):
+    """Save the two-stop calculation with one-sided limits at the jumps."""
+    route = two_stops()
+    windows = []
+    for lo, hi in [(0., 1.), (1., 3.), (0., 3.)]:
+        area = route.gap_area(lo, hi)
+        drop = route.flux(lo).s - route.flux(hi).s
+        windows.append(dict(start=lo, end=hi, area=area, drop=drop, ratio=drop/area))
+    _save(out / "two_stops.json", dict(
+        status="Illustrative, fixed routes. No biological time scale.",
+        stages=[asdict(s) for s in route.stages], windows=windows))
+    edges = [x for start, end, _ in route.windows for x in (start, end)]
+    times = sorted(set(np.linspace(0., 3., 601)) |
+                   {np.nextafter(t, 0.) for t in edges} | set(edges))
+    values = np.array([route.flux(t) for t in times])
+    fig, ax = plt.subplots(figsize=(8.8, 3.8), layout="constrained")
+    ax.axhline(route.baseline, color="#556780", linestyle=":", label="Baseline")
+    ax.plot(times, values[:, 0], color="#006F67", lw=2.7, label="S: less loss")
+    ax.plot(times, values[:, 1], "--", color="#A44022", lw=2.2, label="R: faster exit")
+    for (start, end, stage), label in zip(route.windows, ("Near outlet", "Near source")):
+        ax.axvspan(start, end, color="#E5F3F0", zorder=-1)
+        ax.text((start+end)/2, .53, f"{label}\nk = {stage.loss:g}", ha="center",
+                va="center", color="#235766", fontsize=9)
+    ax.set(xlim=(0, 3), ylim=(.1, .58), xlabel="Time since support ended (dimensionless)",
+           ylabel="Active outflow", title="Two waits separated by travel  |  Illustrative model")
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.legend(frameon=False, loc="upper right", fontsize=8.5)
+    fig.savefig(out / "two_stops.png", dpi=165)
+    plt.close(fig)
+
+
+def selection_example(out):
+    """Two exit-time populations with the same overall mean as a single class."""
+    report = comparison()
+    _save(out / "selection.json", report)
+    fig, axes = plt.subplots(1, 2, figsize=(9.7, 3.85), layout="constrained", sharey=True)
+    b = report["retained_at_trigger"]
+    ts = np.linspace(0, 1.6, 401)
+    for axis, key, title in zip(axes, ["one", "mixed"],
+                               ["One class, mean 0.4", "80% mean 0.1, 20% mean 1.6"]):
+        axis.axhline(0., color="#53647C", lw=1., linestyle=":")
+        for noisy, style, color, label in [(False, "-", "#006F67", "Fixed delay"),
+                                           (True, "--", "#9C3A1D", "Random delay")]:
+            vals = np.array([exponential(EXAMPLES[key], b, t, random_delay=noisy) for t in ts])
+            gains = 100*(vals[:, 1]-vals[:, 0])
+            axis.plot(ts, gains, style, color=color, lw=2.45, label=label)
+            t = report["delay"]
+            i = np.argmin(abs(ts-t))
+            axis.plot(t, gains[i], "o", color=color, ms=4.8)
+        axis.set_title(title, loc="left", fontsize=11)
+        axis.spines[["top", "right"]].set_visible(False)
+        axis.grid(axis="y", alpha=.14)
+        axis.set(xlim=(0., max(ts)), ylim=(-3.4, 1.6),
+                 xlabel="Mean time to activation (activity half-lives)")
+    axes[0].set_ylabel("Change in active arrivals (pp of input)")
+    axes[0].legend(frameon=False, loc="lower right", fontsize=9)
+    axes[1].text(.96, .09, "Dots mark delay 0.5", ha="right", va="bottom",
+                 transform=axes[1].transAxes, color="#53647C", fontsize=9)
+    fig.suptitle("Protect only cargo still waiting  |  Exponential waits, 90% retained at activation",
+                 fontsize=12.4)
+    fig.savefig(out / "selection.png", dpi=170)
+    plt.close(fig)
+
+
 def continuity_plot(path, images):
     """Show all five fields in each group, not just a difference in means."""
     fig, ax = plt.subplots(figsize=(9.2, 4.3), layout="constrained")
@@ -99,6 +165,8 @@ def generate(out, data=None, download=False):
     out.mkdir(parents=True, exist_ok=True)
     report = example(out)
     _save(out / "pause_model.json", report)
+    route_example(out)
+    selection_example(out)
     print("Dimensionless model:", report["stationary"])
     if data is not None or download:
         observations = analyze(data if data is not None else out / "inputs", download)
