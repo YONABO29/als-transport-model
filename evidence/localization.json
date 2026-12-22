@@ -1,0 +1,2034 @@
+{
+  "SLC5A7_relative_to": {
+    "ACHE": {
+      "RNA_S8": {
+        "axon": -0.257037161,
+        "axon_minus_soma": -0.078290614,
+        "relative_factor": 0.9471792532,
+        "soma": -0.178746547
+      },
+      "log2_Figshare": {
+        "axon": -1.508549575,
+        "axon_minus_soma": -2.44257504,
+        "relative_factor": 0.183955021,
+        "soma": 0.934025465
+      },
+      "log2_S6": {
+        "axon": -1.508549575,
+        "axon_minus_soma": -2.44257504,
+        "relative_factor": 0.183955021,
+        "soma": 0.934025465
+      },
+      "median_LFQ": {
+        "axon": -1.529533857,
+        "axon_minus_soma": -2.651288129,
+        "relative_factor": 0.1591778909,
+        "soma": 1.121754272
+      }
+    },
+    "CHAT": {
+      "RNA_S8": {
+        "axon": 0.592533819,
+        "axon_minus_soma": 1.522875013,
+        "relative_factor": 2.873631387,
+        "soma": -0.930341194
+      },
+      "log2_Figshare": {
+        "axon": -1.801311608,
+        "axon_minus_soma": -1.216251513,
+        "relative_factor": 0.4303995537,
+        "soma": -0.585060095
+      },
+      "log2_S6": {
+        "axon": -1.801311608,
+        "axon_minus_soma": -1.216251513,
+        "relative_factor": 0.4303995537,
+        "soma": -0.585060095
+      },
+      "median_LFQ": {
+        "axon": -1.828242629,
+        "axon_minus_soma": -1.604127039,
+        "relative_factor": 0.3289346651,
+        "soma": -0.22411559
+      }
+    },
+    "ELAVL4": {
+      "RNA_S8": {
+        "axon": -0.706233706,
+        "axon_minus_soma": -0.160386904,
+        "relative_factor": 0.894785074,
+        "soma": -0.545846802
+      },
+      "log2_Figshare": {
+        "axon": -1.558618063,
+        "axon_minus_soma": -2.328132441,
+        "relative_factor": 0.1991417418,
+        "soma": 0.769514378
+      },
+      "log2_S6": {
+        "axon": -1.558618063,
+        "axon_minus_soma": -2.328132441,
+        "relative_factor": 0.1991417418,
+        "soma": 0.769514378
+      },
+      "median_LFQ": {
+        "axon": -1.89519691,
+        "axon_minus_soma": -3.031452251,
+        "relative_factor": 0.1223043607,
+        "soma": 1.136255341
+      }
+    },
+    "EPHA4": {
+      "RNA_S8": {
+        "axon": -0.607790631,
+        "axon_minus_soma": -1.123237799,
+        "relative_factor": 0.4590624078,
+        "soma": 0.515447168
+      },
+      "log2_Figshare": {
+        "axon": -0.126471534,
+        "axon_minus_soma": -1.362454975,
+        "relative_factor": 0.3889199173,
+        "soma": 1.235983441
+      },
+      "log2_S6": {
+        "axon": -0.126471534,
+        "axon_minus_soma": -1.362454975,
+        "relative_factor": 0.3889199173,
+        "soma": 1.235983441
+      },
+      "median_LFQ": {
+        "axon": -0.223345263,
+        "axon_minus_soma": -1.775957617,
+        "relative_factor": 0.2920004268,
+        "soma": 1.552612354
+      }
+    },
+    "FUS": {
+      "RNA_S8": {
+        "axon": -0.406208316,
+        "axon_minus_soma": -0.123393875,
+        "relative_factor": 0.9180254949,
+        "soma": -0.282814441
+      },
+      "log2_Figshare": {
+        "axon": -1.030458643,
+        "axon_minus_soma": -2.107524159,
+        "relative_factor": 0.2320448914,
+        "soma": 1.077065516
+      },
+      "log2_S6": {
+        "axon": -1.030458643,
+        "axon_minus_soma": -2.107524159,
+        "relative_factor": 0.2320448914,
+        "soma": 1.077065516
+      },
+      "median_LFQ": {
+        "axon": -0.913741902,
+        "axon_minus_soma": -2.377170781,
+        "relative_factor": 0.1924865064,
+        "soma": 1.463428879
+      }
+    },
+    "GAP43": {
+      "RNA_S8": {
+        "axon": -0.160028638,
+        "axon_minus_soma": 0.029950847,
+        "relative_factor": 1.02097734,
+        "soma": -0.189979485
+      },
+      "log2_Figshare": {
+        "axon": -1.228312946,
+        "axon_minus_soma": -1.684765855,
+        "relative_factor": 0.3110533922,
+        "soma": 0.456452909
+      },
+      "log2_S6": {
+        "axon": -1.228312946,
+        "axon_minus_soma": -1.684765855,
+        "relative_factor": 0.3110533922,
+        "soma": 0.456452909
+      },
+      "median_LFQ": {
+        "axon": -1.287852587,
+        "axon_minus_soma": -2.047924132,
+        "relative_factor": 0.2418317994,
+        "soma": 0.760071545
+      }
+    },
+    "NEFL": {
+      "RNA_S8": {
+        "axon": -0.097921487,
+        "axon_minus_soma": 0.034012718,
+        "relative_factor": 1.023855926,
+        "soma": -0.131934205
+      },
+      "log2_Figshare": {
+        "axon": -1.2194587,
+        "axon_minus_soma": -1.36673057,
+        "relative_factor": 0.3877690141,
+        "soma": 0.14727187
+      },
+      "log2_S6": {
+        "axon": -1.2194587,
+        "axon_minus_soma": -1.36673057,
+        "relative_factor": 0.3877690141,
+        "soma": 0.14727187
+      },
+      "median_LFQ": {
+        "axon": -1.209521268,
+        "axon_minus_soma": -1.562309316,
+        "relative_factor": 0.3386086384,
+        "soma": 0.352788048
+      }
+    },
+    "NEFM": {
+      "RNA_S8": {
+        "axon": -0.130988856,
+        "axon_minus_soma": 0.078980805,
+        "relative_factor": 1.056271572,
+        "soma": -0.209969661
+      },
+      "log2_Figshare": {
+        "axon": -0.853926034,
+        "axon_minus_soma": -0.900791929,
+        "relative_factor": 0.5355926512,
+        "soma": 0.046865895
+      },
+      "log2_S6": {
+        "axon": -0.853926034,
+        "axon_minus_soma": -0.900791929,
+        "relative_factor": 0.5355926512,
+        "soma": 0.046865895
+      },
+      "median_LFQ": {
+        "axon": -0.809932905,
+        "axon_minus_soma": -1.083879277,
+        "relative_factor": 0.4717586,
+        "soma": 0.273946372
+      }
+    },
+    "NMNAT2": {
+      "RNA_S8": {
+        "axon": -0.401228167,
+        "axon_minus_soma": -0.387792817,
+        "relative_factor": 0.764298012,
+        "soma": -0.01343535
+      },
+      "log2_Figshare": {
+        "axon": -1.640541605,
+        "axon_minus_soma": -2.918408088,
+        "relative_factor": 0.1322731286,
+        "soma": 1.277866483
+      },
+      "log2_S6": {
+        "axon": -1.640541605,
+        "axon_minus_soma": -2.918408088,
+        "relative_factor": 0.1322731286,
+        "soma": 1.277866483
+      },
+      "median_LFQ": {
+        "axon": -0.842322377,
+        "axon_minus_soma": -2.377130227,
+        "relative_factor": 0.1924919172,
+        "soma": 1.53480785
+      }
+    },
+    "SLC18A3": {
+      "RNA_S8": {
+        "axon": -0.174067416,
+        "axon_minus_soma": 0.46531469,
+        "relative_factor": 1.38061847,
+        "soma": -0.639382106
+      },
+      "log2_Figshare": {
+        "axon": -1.43545123,
+        "axon_minus_soma": -1.217378175,
+        "relative_factor": 0.4300635676,
+        "soma": -0.218073055
+      },
+      "log2_S6": {
+        "axon": -1.43545123,
+        "axon_minus_soma": -1.217378175,
+        "relative_factor": 0.4300635676,
+        "soma": -0.218073055
+      },
+      "median_LFQ": {
+        "axon": -1.361416667,
+        "axon_minus_soma": -1.2609489,
+        "relative_factor": 0.4172694199,
+        "soma": -0.100467767
+      }
+    },
+    "SNAP25": {
+      "RNA_S8": {
+        "axon": -0.298708765,
+        "axon_minus_soma": 0.093113678,
+        "relative_factor": 1.066669826,
+        "soma": -0.391822443
+      },
+      "log2_Figshare": {
+        "axon": -1.441617095,
+        "axon_minus_soma": -1.700846872,
+        "relative_factor": 0.3076054838,
+        "soma": 0.259229777
+      },
+      "log2_S6": {
+        "axon": -1.441617095,
+        "axon_minus_soma": -1.700846872,
+        "relative_factor": 0.3076054838,
+        "soma": 0.259229777
+      },
+      "median_LFQ": {
+        "axon": -1.266363277,
+        "axon_minus_soma": -1.742507804,
+        "relative_factor": 0.2988497407,
+        "soma": 0.476144527
+      }
+    },
+    "STMN2": {
+      "RNA_S8": {
+        "axon": -0.180424578,
+        "axon_minus_soma": 0.056680223,
+        "relative_factor": 1.040069707,
+        "soma": -0.237104801
+      },
+      "log2_Figshare": {
+        "axon": -0.779470603,
+        "axon_minus_soma": -1.99561824,
+        "relative_factor": 0.2507604554,
+        "soma": 1.216147637
+      },
+      "log2_S6": {
+        "axon": -0.779470603,
+        "axon_minus_soma": -1.99561824,
+        "relative_factor": 0.2507604554,
+        "soma": 1.216147637
+      },
+      "median_LFQ": {
+        "axon": -0.721249264,
+        "axon_minus_soma": -2.107961054,
+        "relative_factor": 0.2319746313,
+        "soma": 1.38671179
+      }
+    },
+    "STX1A": {
+      "RNA_S8": {
+        "axon": 0.264356967,
+        "axon_minus_soma": 0.075747249,
+        "relative_factor": 1.053906769,
+        "soma": 0.188609718
+      },
+      "log2_Figshare": {
+        "axon": -0.434671433,
+        "axon_minus_soma": -0.85748468,
+        "relative_factor": 0.5519139744,
+        "soma": 0.422813247
+      },
+      "log2_S6": {
+        "axon": -0.434671433,
+        "axon_minus_soma": -0.85748468,
+        "relative_factor": 0.5519139744,
+        "soma": 0.422813247
+      },
+      "median_LFQ": {
+        "axon": -0.297805766,
+        "axon_minus_soma": -1.058139805,
+        "relative_factor": 0.4802508908,
+        "soma": 0.760334039
+      }
+    },
+    "STX1B": {
+      "RNA_S8": {
+        "axon": -0.407269048,
+        "axon_minus_soma": -0.382631241,
+        "relative_factor": 0.7670373628,
+        "soma": -0.024637807
+      },
+      "log2_Figshare": {
+        "axon": -1.023662145,
+        "axon_minus_soma": -1.287742043,
+        "relative_factor": 0.4095915782,
+        "soma": 0.264079898
+      },
+      "log2_S6": {
+        "axon": -1.023662145,
+        "axon_minus_soma": -1.287742043,
+        "relative_factor": 0.4095915782,
+        "soma": 0.264079898
+      },
+      "median_LFQ": {
+        "axon": -0.959780126,
+        "axon_minus_soma": -1.415867973,
+        "relative_factor": 0.3747841969,
+        "soma": 0.456087847
+      }
+    },
+    "SV2A": {
+      "RNA_S8": {
+        "axon": -0.906876713,
+        "axon_minus_soma": -0.303847872,
+        "relative_factor": 0.8100888906,
+        "soma": -0.603028841
+      },
+      "log2_Figshare": {
+        "axon": -1.64408688,
+        "axon_minus_soma": -1.247855699,
+        "relative_factor": 0.4210735912,
+        "soma": -0.396231181
+      },
+      "log2_S6": {
+        "axon": -1.64408688,
+        "axon_minus_soma": -1.247855699,
+        "relative_factor": 0.4210735912,
+        "soma": -0.396231181
+      },
+      "median_LFQ": {
+        "axon": -1.676117622,
+        "axon_minus_soma": -1.592175824,
+        "relative_factor": 0.3316708613,
+        "soma": -0.083941798
+      }
+    },
+    "SYN1": {
+      "RNA_S8": {
+        "axon": -0.212548234,
+        "axon_minus_soma": -0.048521379,
+        "relative_factor": 0.9669268265,
+        "soma": -0.164026855
+      },
+      "log2_Figshare": {
+        "axon": -1.170521866,
+        "axon_minus_soma": -1.455176478,
+        "relative_factor": 0.36471047,
+        "soma": 0.284654612
+      },
+      "log2_S6": {
+        "axon": -1.170521866,
+        "axon_minus_soma": -1.455176478,
+        "relative_factor": 0.36471047,
+        "soma": 0.284654612
+      },
+      "median_LFQ": {
+        "axon": -1.07435017,
+        "axon_minus_soma": -1.645923514,
+        "relative_factor": 0.3195417812,
+        "soma": 0.571573344
+      }
+    },
+    "SYN2": {
+      "RNA_S8": {
+        "axon": -0.110404853,
+        "axon_minus_soma": -0.045204939,
+        "relative_factor": 0.9691521363,
+        "soma": -0.065199914
+      },
+      "log2_Figshare": {
+        "axon": -0.523827783,
+        "axon_minus_soma": -0.913234413,
+        "relative_factor": 0.530993309,
+        "soma": 0.38940663
+      },
+      "log2_S6": {
+        "axon": -0.523827783,
+        "axon_minus_soma": -0.913234413,
+        "relative_factor": 0.530993309,
+        "soma": 0.38940663
+      },
+      "median_LFQ": {
+        "axon": -0.561593528,
+        "axon_minus_soma": -1.150163059,
+        "relative_factor": 0.4505743028,
+        "soma": 0.588569531
+      }
+    },
+    "SYN3": {
+      "RNA_S8": {
+        "axon": -1.55339107,
+        "axon_minus_soma": -0.307903847,
+        "relative_factor": 0.8078146152,
+        "soma": -1.245487223
+      },
+      "log2_Figshare": {
+        "axon": -2.485149228,
+        "axon_minus_soma": -1.673455222,
+        "relative_factor": 0.3135016145,
+        "soma": -0.811694006
+      },
+      "log2_S6": {
+        "axon": -2.485149228,
+        "axon_minus_soma": -1.673455222,
+        "relative_factor": 0.3135016145,
+        "soma": -0.811694006
+      },
+      "median_LFQ": {
+        "axon": -2.482928982,
+        "axon_minus_soma": -2.061578037,
+        "relative_factor": 0.2395538596,
+        "soma": -0.421350945
+      }
+    },
+    "SYP": {
+      "RNA_S8": {
+        "axon": -0.690363799,
+        "axon_minus_soma": -0.256869033,
+        "relative_factor": 0.8369022127,
+        "soma": -0.433494766
+      },
+      "log2_Figshare": {
+        "axon": -1.372688911,
+        "axon_minus_soma": -1.347848949,
+        "relative_factor": 0.3928773907,
+        "soma": -0.024839962
+      },
+      "log2_S6": {
+        "axon": -1.372688911,
+        "axon_minus_soma": -1.347848949,
+        "relative_factor": 0.3928773907,
+        "soma": -0.024839962
+      },
+      "median_LFQ": {
+        "axon": -1.618023383,
+        "axon_minus_soma": -1.906743953,
+        "relative_factor": 0.2666937734,
+        "soma": 0.28872057
+      }
+    },
+    "SYT1": {
+      "RNA_S8": {
+        "axon": -0.505365617,
+        "axon_minus_soma": -0.228303989,
+        "relative_factor": 0.8536378262,
+        "soma": -0.277061628
+      },
+      "log2_Figshare": {
+        "axon": -0.769334677,
+        "axon_minus_soma": -0.880629295,
+        "relative_factor": 0.5431304693,
+        "soma": 0.111294618
+      },
+      "log2_S6": {
+        "axon": -0.769334677,
+        "axon_minus_soma": -0.880629295,
+        "relative_factor": 0.5431304693,
+        "soma": 0.111294618
+      },
+      "median_LFQ": {
+        "axon": -0.775098413,
+        "axon_minus_soma": -1.115260594,
+        "relative_factor": 0.4616077676,
+        "soma": 0.340162181
+      }
+    },
+    "UNC13A": {
+      "RNA_S8": {
+        "axon": -0.350419809,
+        "axon_minus_soma": -0.287400034,
+        "relative_factor": 0.8193773772,
+        "soma": -0.063019775
+      },
+      "log2_Figshare": {
+        "axon": -1.345139888,
+        "axon_minus_soma": -1.543330886,
+        "relative_factor": 0.3430924096,
+        "soma": 0.198190998
+      },
+      "log2_S6": {
+        "axon": -1.345139888,
+        "axon_minus_soma": -1.543330886,
+        "relative_factor": 0.3430924096,
+        "soma": 0.198190998
+      },
+      "median_LFQ": {
+        "axon": -1.331918427,
+        "axon_minus_soma": -1.887448435,
+        "relative_factor": 0.2702846648,
+        "soma": 0.555530008
+      }
+    },
+    "UNC13B": {
+      "RNA_S8": {
+        "axon": -0.94550704,
+        "axon_minus_soma": -0.831163715,
+        "relative_factor": 0.5620756747,
+        "soma": -0.114343325
+      },
+      "log2_Figshare": {
+        "axon": -0.8817805,
+        "axon_minus_soma": -0.988743231,
+        "relative_factor": 0.5039165586,
+        "soma": 0.106962731
+      },
+      "log2_S6": {
+        "axon": -0.8817805,
+        "axon_minus_soma": -0.988743231,
+        "relative_factor": 0.5039165586,
+        "soma": 0.106962731
+      },
+      "median_LFQ": {
+        "axon": -0.985909143,
+        "axon_minus_soma": -1.41515854,
+        "relative_factor": 0.3749685392,
+        "soma": 0.429249397
+      }
+    },
+    "VAMP2": {
+      "RNA_S8": {
+        "axon": -0.556055173,
+        "axon_minus_soma": -0.251330457,
+        "relative_factor": 0.8401212959,
+        "soma": -0.304724716
+      },
+      "log2_Figshare": {
+        "axon": -1.751575183,
+        "axon_minus_soma": -1.177762635,
+        "relative_factor": 0.4420364873,
+        "soma": -0.573812548
+      },
+      "log2_S6": {
+        "axon": -1.751575183,
+        "axon_minus_soma": -1.177762635,
+        "relative_factor": 0.4420364873,
+        "soma": -0.573812548
+      },
+      "median_LFQ": {
+        "axon": -1.615416953,
+        "axon_minus_soma": -1.939204079,
+        "relative_factor": 0.2607602595,
+        "soma": 0.323787126
+      }
+    }
+  },
+  "protein": {
+    "SLC5A7_Figshare_total": {
+      "Delta_NS": -1.945734281,
+      "author_label": "becomes more Soma loc.",
+      "log2Ratio": -0.52281867,
+      "padj": 0.146094734
+    },
+    "axon_minus_soma_log2": {
+      "matched_genes": 4883,
+      "same_as_SLC5A7": 1,
+      "smaller_than_SLC5A7": 182
+    },
+    "by_gene": {
+      "ACHE": {
+        "axon": {
+          "id": "ENSG00000087085",
+          "log2_Figshare": -0.077348225,
+          "log2_S6": 0.318369475,
+          "median_LFQ_isogenic": -2.016823028,
+          "median_LFQ_mutant": -2.068852079,
+          "padj_both": 0.946072251
+        },
+        "soma": {
+          "id": "ENSG00000087085",
+          "log2_Figshare": -0.574188984,
+          "log2_S6": -0.574188984,
+          "median_LFQ_isogenic": 1.013835321,
+          "median_LFQ_mutant": 0.517177929,
+          "padj_both": 0.038278738
+        }
+      },
+      "AGRN": {
+        "axon": null,
+        "soma": null
+      },
+      "CHAT": {
+        "axon": {
+          "id": "ENSG00000070748",
+          "log2_Figshare": 0.215413808,
+          "log2_S6": 0.611131508,
+          "median_LFQ_isogenic": 2.19026374,
+          "median_LFQ_mutant": 2.436943461,
+          "padj_both": 0.41133361
+        },
+        "soma": {
+          "id": "ENSG00000070748",
+          "log2_Figshare": 0.944896576,
+          "log2_S6": 0.944896576,
+          "median_LFQ_isogenic": -0.477539985,
+          "median_LFQ_mutant": 0.371672485,
+          "padj_both": 0.010470722
+        }
+      },
+      "ELAVL4": {
+        "axon": {
+          "id": "ENSG00000162374",
+          "log2_Figshare": -0.027279737,
+          "log2_S6": 0.368437963,
+          "median_LFQ_isogenic": -1.446039623,
+          "median_LFQ_mutant": -1.132405621,
+          "padj_both": 0.952961923
+        },
+        "soma": {
+          "id": "ENSG00000162374",
+          "log2_Figshare": -0.409677897,
+          "log2_S6": -0.409677897,
+          "median_LFQ_isogenic": 4.956845216,
+          "median_LFQ_mutant": 4.445686755,
+          "padj_both": 0.108495349
+        }
+      },
+      "EPHA4": {
+        "axon": {
+          "id": "ENSG00000116106",
+          "log2_Figshare": -1.459426266,
+          "log2_S6": -1.063708566,
+          "median_LFQ_isogenic": 3.989831581,
+          "median_LFQ_mutant": 2.631613936,
+          "padj_both": 0.01410992
+        },
+        "soma": {
+          "id": "ENSG00000116106",
+          "log2_Figshare": -0.87614696,
+          "log2_S6": -0.87614696,
+          "median_LFQ_isogenic": 3.045331045,
+          "median_LFQ_mutant": 2.117815571,
+          "padj_both": 0.010470722
+        }
+      },
+      "FUS": {
+        "axon": {
+          "id": "ENSG00000089280",
+          "log2_Figshare": -0.555439157,
+          "log2_S6": -0.159721457,
+          "median_LFQ_isogenic": -2.687608064,
+          "median_LFQ_mutant": -3.35542907,
+          "padj_both": 0.699389014
+        },
+        "soma": {
+          "id": "ENSG00000089280",
+          "log2_Figshare": -0.717229035,
+          "log2_S6": -0.717229035,
+          "median_LFQ_isogenic": 3.507384738,
+          "median_LFQ_mutant": 2.669052739,
+          "padj_both": 0.045276659
+        }
+      },
+      "GAP43": {
+        "axon": {
+          "id": "ENSG00000172020",
+          "log2_Figshare": -0.357584854,
+          "log2_S6": 0.038132846,
+          "median_LFQ_isogenic": 7.758432466,
+          "median_LFQ_mutant": 7.464722145,
+          "padj_both": 0.529421534
+        },
+        "soma": {
+          "id": "ENSG00000172020",
+          "log2_Figshare": -0.096616428,
+          "log2_S6": -0.096616428,
+          "median_LFQ_isogenic": 5.947765228,
+          "median_LFQ_mutant": 5.812790563,
+          "padj_both": 0.651957575
+        }
+      },
+      "NEFL": {
+        "axon": {
+          "id": "ENSG00000277586",
+          "log2_Figshare": -0.3664391,
+          "log2_S6": 0.0292786,
+          "median_LFQ_isogenic": 9.071652787,
+          "median_LFQ_mutant": 8.699611147,
+          "padj_both": 0.263154029
+        },
+        "soma": {
+          "id": "ENSG00000277586",
+          "log2_Figshare": 0.212564611,
+          "log2_S6": 0.212564611,
+          "median_LFQ_isogenic": 7.488506325,
+          "median_LFQ_mutant": 7.760815157,
+          "padj_both": 0.278974301
+        }
+      },
+      "NEFM": {
+        "axon": {
+          "id": "ENSG00000104722",
+          "log2_Figshare": -0.731971766,
+          "log2_S6": -0.336254066,
+          "median_LFQ_isogenic": 9.959819506,
+          "median_LFQ_mutant": 9.188189503,
+          "padj_both": 0.063548724
+        },
+        "soma": {
+          "id": "ENSG00000104722",
+          "log2_Figshare": 0.312970586,
+          "log2_S6": 0.312970586,
+          "median_LFQ_isogenic": 8.069549305,
+          "median_LFQ_mutant": 8.420699813,
+          "padj_both": 0.164258544
+        }
+      },
+      "NMNAT2": {
+        "axon": {
+          "id": "ENSG00000157064",
+          "log2_Figshare": 0.054643805,
+          "log2_S6": 0.450361505,
+          "median_LFQ_isogenic": -3.05160938,
+          "median_LFQ_mutant": -3.790849911,
+          "padj_both": 0.965699112
+        },
+        "soma": {
+          "id": "ENSG00000157064",
+          "log2_Figshare": -0.918030002,
+          "log2_S6": -0.918030002,
+          "median_LFQ_isogenic": -1.376727526,
+          "median_LFQ_mutant": -2.286438496,
+          "padj_both": 0.020574426
+        }
+      },
+      "SLC18A3": {
+        "axon": {
+          "id": "ENSG00000187714",
+          "log2_Figshare": -0.15044657,
+          "log2_S6": 0.24527113,
+          "median_LFQ_isogenic": -0.387773815,
+          "median_LFQ_mutant": -0.607920056,
+          "padj_both": 0.566519092
+        },
+        "soma": {
+          "id": "ENSG00000187714",
+          "log2_Figshare": 0.577909536,
+          "log2_S6": 0.577909536,
+          "median_LFQ_isogenic": -1.021597473,
+          "median_LFQ_mutant": -0.296032826,
+          "padj_both": 0.065091095
+        }
+      },
+      "SLC5A7": {
+        "axon": {
+          "id": "ENSG00000115665",
+          "log2_Figshare": -1.5858978,
+          "log2_S6": -1.1901801,
+          "median_LFQ_isogenic": -1.636114905,
+          "median_LFQ_mutant": -3.217677813,
+          "padj_both": 0.031969017
+        },
+        "soma": {
+          "id": "ENSG00000115665",
+          "log2_Figshare": 0.359836481,
+          "log2_S6": 0.359836481,
+          "median_LFQ_isogenic": -2.915368487,
+          "median_LFQ_mutant": -2.290271607,
+          "padj_both": 0.455633074
+        }
+      },
+      "SLITRK2": {
+        "axon": null,
+        "soma": {
+          "id": "ENSG00000185985",
+          "log2_Figshare": -0.588029827,
+          "log2_S6": -0.588029827,
+          "median_LFQ_isogenic": -3.727871112,
+          "median_LFQ_mutant": -4.220610653,
+          "padj_both": 0.203044131
+        }
+      },
+      "SNAP25": {
+        "axon": {
+          "id": "ENSG00000132639",
+          "log2_Figshare": -0.144280705,
+          "log2_S6": 0.251436995,
+          "median_LFQ_isogenic": 4.096925764,
+          "median_LFQ_mutant": 3.781726133,
+          "padj_both": 0.666282049
+        },
+        "soma": {
+          "id": "ENSG00000132639",
+          "log2_Figshare": 0.100606704,
+          "log2_S6": 0.100606704,
+          "median_LFQ_isogenic": 2.449248855,
+          "median_LFQ_mutant": 2.598201208,
+          "padj_both": 0.687767958
+        }
+      },
+      "STMN2": {
+        "axon": {
+          "id": "ENSG00000104435",
+          "log2_Figshare": -0.806427197,
+          "log2_S6": -0.410709497,
+          "median_LFQ_isogenic": 4.252894097,
+          "median_LFQ_mutant": 3.392580453,
+          "padj_both": 0.032915186
+        },
+        "soma": {
+          "id": "ENSG00000104435",
+          "log2_Figshare": -0.856311156,
+          "log2_S6": -0.856311156,
+          "median_LFQ_isogenic": 3.646019612,
+          "median_LFQ_mutant": 2.884404702,
+          "padj_both": 0.01200388
+        }
+      },
+      "STX1A": {
+        "axon": {
+          "id": "ENSG00000106089",
+          "log2_Figshare": -1.151226367,
+          "log2_S6": -0.755508667,
+          "median_LFQ_isogenic": 2.806169672,
+          "median_LFQ_mutant": 1.52241253,
+          "padj_both": 0.032915186
+        },
+        "soma": {
+          "id": "ENSG00000106089",
+          "log2_Figshare": -0.062976766,
+          "log2_S6": -0.062976766,
+          "median_LFQ_isogenic": 1.63351995,
+          "median_LFQ_mutant": 1.498282791,
+          "padj_both": 0.793934038
+        }
+      },
+      "STX1B": {
+        "axon": {
+          "id": "ENSG00000099365",
+          "log2_Figshare": -0.562235655,
+          "log2_S6": -0.166517955,
+          "median_LFQ_isogenic": 4.360874347,
+          "median_LFQ_mutant": 3.739091565,
+          "padj_both": 0.060758107
+        },
+        "soma": {
+          "id": "ENSG00000099365",
+          "log2_Figshare": 0.095756583,
+          "log2_S6": 0.095756583,
+          "median_LFQ_isogenic": 2.568700246,
+          "median_LFQ_mutant": 2.737709279,
+          "padj_both": 0.675513333
+        }
+      },
+      "SV2A": {
+        "axon": {
+          "id": "ENSG00000159164",
+          "log2_Figshare": 0.05818908,
+          "log2_S6": 0.45390678,
+          "median_LFQ_isogenic": 1.979670325,
+          "median_LFQ_mutant": 2.074225039,
+          "padj_both": 0.889971837
+        },
+        "soma": {
+          "id": "ENSG00000159164",
+          "log2_Figshare": 0.756067662,
+          "log2_S6": 0.756067662,
+          "median_LFQ_isogenic": 1.242835814,
+          "median_LFQ_mutant": 1.951874492,
+          "padj_both": 0.039391707
+        }
+      },
+      "SYN1": {
+        "axon": {
+          "id": "ENSG00000008056",
+          "log2_Figshare": -0.415375934,
+          "log2_S6": -0.019658234,
+          "median_LFQ_isogenic": 4.570543261,
+          "median_LFQ_mutant": 4.063330523,
+          "padj_both": 0.236324563
+        },
+        "soma": {
+          "id": "ENSG00000008056",
+          "log2_Figshare": 0.075181869,
+          "log2_S6": 0.075181869,
+          "median_LFQ_isogenic": 3.030862663,
+          "median_LFQ_mutant": 3.084386199,
+          "padj_both": 0.713466054
+        }
+      },
+      "SYN2": {
+        "axon": {
+          "id": "ENSG00000157152",
+          "log2_Figshare": -1.062070017,
+          "log2_S6": -0.666352317,
+          "median_LFQ_isogenic": 2.4146848,
+          "median_LFQ_mutant": 1.39471542,
+          "padj_both": 0.020156588
+        },
+        "soma": {
+          "id": "ENSG00000157152",
+          "log2_Figshare": -0.029570149,
+          "log2_S6": -0.029570149,
+          "median_LFQ_isogenic": 0.643786443,
+          "median_LFQ_mutant": 0.680313792,
+          "padj_both": 0.919662487
+        }
+      },
+      "SYN3": {
+        "axon": {
+          "id": "ENSG00000185666",
+          "log2_Figshare": 0.899251428,
+          "log2_S6": 1.294969128,
+          "median_LFQ_isogenic": 0.447959623,
+          "median_LFQ_mutant": 1.349325697,
+          "padj_both": 0.032915186
+        },
+        "soma": {
+          "id": "ENSG00000185666",
+          "log2_Figshare": 1.171530487,
+          "log2_S6": 1.171530487,
+          "median_LFQ_isogenic": -0.651951313,
+          "median_LFQ_mutant": 0.394496512,
+          "padj_both": 0.006935781
+        }
+      },
+      "SYP": {
+        "axon": {
+          "id": "ENSG00000102003",
+          "log2_Figshare": -0.213208889,
+          "log2_S6": 0.182508811,
+          "median_LFQ_isogenic": 2.984331483,
+          "median_LFQ_mutant": 3.020791958,
+          "padj_both": 0.771417666
+        },
+        "soma": {
+          "id": "ENSG00000102003",
+          "log2_Figshare": 0.384676443,
+          "log2_S6": 0.384676443,
+          "median_LFQ_isogenic": 2.266982655,
+          "median_LFQ_mutant": 2.603358965,
+          "padj_both": 0.349658904
+        }
+      },
+      "SYT1": {
+        "axon": {
+          "id": "ENSG00000067715",
+          "log2_Figshare": -0.816563123,
+          "log2_S6": -0.420845423,
+          "median_LFQ_isogenic": 5.402919469,
+          "median_LFQ_mutant": 4.596454974,
+          "padj_both": 0.048148998
+        },
+        "soma": {
+          "id": "ENSG00000067715",
+          "log2_Figshare": 0.248541863,
+          "log2_S6": 0.248541863,
+          "median_LFQ_isogenic": 3.862011043,
+          "median_LFQ_mutant": 4.146945742,
+          "padj_both": 0.321090029
+        }
+      },
+      "UNC13A": {
+        "axon": {
+          "id": "ENSG00000130477",
+          "log2_Figshare": -0.240757912,
+          "log2_S6": 0.154959788,
+          "median_LFQ_isogenic": 0.584320792,
+          "median_LFQ_mutant": 0.334676311,
+          "padj_both": 0.421676935
+        },
+        "soma": {
+          "id": "ENSG00000130477",
+          "log2_Figshare": 0.161645483,
+          "log2_S6": 0.161645483,
+          "median_LFQ_isogenic": -1.988154382,
+          "median_LFQ_mutant": -1.91858751,
+          "padj_both": 0.694133063
+        }
+      },
+      "UNC13B": {
+        "axon": {
+          "id": "ENSG00000198722",
+          "log2_Figshare": -0.7041173,
+          "log2_S6": -0.3083996,
+          "median_LFQ_isogenic": 1.720971351,
+          "median_LFQ_mutant": 1.125317586,
+          "padj_both": 0.060021843
+        },
+        "soma": {
+          "id": "ENSG00000198722",
+          "log2_Figshare": 0.25287375,
+          "log2_S6": 0.25287375,
+          "median_LFQ_isogenic": 1.142549978,
+          "median_LFQ_mutant": 1.338397461,
+          "padj_both": 0.229254516
+        }
+      },
+      "UNC13C": {
+        "axon": null,
+        "soma": null
+      },
+      "VAMP2": {
+        "axon": {
+          "id": "ENSG00000220205",
+          "log2_Figshare": 0.165677383,
+          "log2_S6": 0.561395083,
+          "median_LFQ_isogenic": 3.479617613,
+          "median_LFQ_mutant": 3.513471658,
+          "padj_both": 0.549472989
+        },
+        "soma": {
+          "id": "ENSG00000220205",
+          "log2_Figshare": 0.933649029,
+          "log2_S6": 0.933649029,
+          "median_LFQ_isogenic": 3.451337848,
+          "median_LFQ_mutant": 3.752647602,
+          "padj_both": 0.279303806
+        }
+      }
+    },
+    "source_comparison": {
+      "axon": {
+        "Figshare_above_zero": 1154,
+        "S6_above_zero": 2533,
+        "S6_minus_Figshare_log2_min_max": [
+          0.3957177,
+          0.3957177
+        ],
+        "matched": 5067,
+        "median_log2_Figshare": -0.395717735,
+        "median_log2_S6": -3.500000001e-08,
+        "opposite_signs": 1379,
+        "padj_identical": 5067
+      },
+      "soma": {
+        "Figshare_above_zero": 4604,
+        "S6_above_zero": 4604,
+        "S6_minus_Figshare_log2_min_max": [
+          0.0,
+          0.0
+        ],
+        "matched": 8227,
+        "median_log2_Figshare": 0.073328545,
+        "median_log2_S6": 0.073328545,
+        "opposite_signs": 0,
+        "padj_identical": 8227
+      }
+    }
+  },
+  "source": [
+    "activity",
+    "full_protein",
+    "axonal"
+  ],
+  "transcripts": {
+    "R244RR_S8": {
+      "ACHE": {
+        "axon": {
+          "baseMean": 279.4941309,
+          "log2FoldChange": -0.088677128,
+          "padj": 0.999762552,
+          "pvalue": 0.847571772
+        },
+        "soma": {
+          "baseMean": 3696.581792,
+          "log2FoldChange": -0.041620591,
+          "padj": 0.805127392,
+          "pvalue": 0.534581605
+        }
+      },
+      "AGRN": {
+        "axon": {
+          "baseMean": 575.4190878,
+          "log2FoldChange": -0.123000104,
+          "padj": 0.999762552,
+          "pvalue": 0.720408098
+        },
+        "soma": {
+          "baseMean": 3091.892112,
+          "log2FoldChange": -0.271540671,
+          "padj": 0.273541178,
+          "pvalue": 0.078672841
+        }
+      },
+      "CHAT": {
+        "axon": {
+          "baseMean": 26.19463476,
+          "log2FoldChange": -0.938248108,
+          "padj": 0.999762552,
+          "pvalue": 0.458445772
+        },
+        "soma": {
+          "baseMean": 401.643851,
+          "log2FoldChange": 0.709974056,
+          "padj": 5.2e-09,
+          "pvalue": 1.74e-10
+        }
+      },
+      "ELAVL4": {
+        "axon": {
+          "baseMean": 483.9754296,
+          "log2FoldChange": 0.360519417,
+          "padj": 0.999762552,
+          "pvalue": 0.353227495
+        },
+        "soma": {
+          "baseMean": 3150.88704,
+          "log2FoldChange": 0.325479664,
+          "padj": 4e-08,
+          "pvalue": 1.51e-09
+        }
+      },
+      "EPHA4": {
+        "axon": {
+          "baseMean": 323.5441063,
+          "log2FoldChange": 0.262076342,
+          "padj": 0.999762552,
+          "pvalue": 0.54751511
+        },
+        "soma": {
+          "baseMean": 7562.581461,
+          "log2FoldChange": -0.735814306,
+          "padj": 2.51e-74,
+          "pvalue": 5.62e-77
+        }
+      },
+      "FUS": {
+        "axon": {
+          "baseMean": 714.7773405,
+          "log2FoldChange": 0.060494027,
+          "padj": 0.999762552,
+          "pvalue": 0.834030197
+        },
+        "soma": {
+          "baseMean": 4714.286473,
+          "log2FoldChange": 0.062447303,
+          "padj": 0.417859027,
+          "pvalue": 0.151233889
+        }
+      },
+      "GAP43": {
+        "axon": {
+          "baseMean": 24960.59192,
+          "log2FoldChange": -0.185685651,
+          "padj": 0.999762552,
+          "pvalue": 0.267102038
+        },
+        "soma": {
+          "baseMean": 30072.27167,
+          "log2FoldChange": -0.030387653,
+          "padj": 0.730384258,
+          "pvalue": 0.431096518
+        }
+      },
+      "NEFL": {
+        "axon": {
+          "baseMean": 147068.8648,
+          "log2FoldChange": -0.247792802,
+          "padj": 0.955577029,
+          "pvalue": 0.14572711
+        },
+        "soma": {
+          "baseMean": 62991.22843,
+          "log2FoldChange": -0.088432933,
+          "padj": 0.021438756,
+          "pvalue": 0.002851812
+        }
+      },
+      "NEFM": {
+        "axon": {
+          "baseMean": 39377.68957,
+          "log2FoldChange": -0.214725433,
+          "padj": 0.999762552,
+          "pvalue": 0.268309701
+        },
+        "soma": {
+          "baseMean": 100384.1972,
+          "log2FoldChange": -0.010397477,
+          "padj": 0.921110648,
+          "pvalue": 0.761485708
+        }
+      },
+      "NMNAT2": {
+        "axon": {
+          "baseMean": 711.3579919,
+          "log2FoldChange": 0.055513878,
+          "padj": 0.999762552,
+          "pvalue": 0.852253706
+        },
+        "soma": {
+          "baseMean": 4519.227876,
+          "log2FoldChange": -0.206931788,
+          "padj": 1.19e-05,
+          "pvalue": 6.5e-07
+        }
+      },
+      "SLC18A3": {
+        "axon": {
+          "baseMean": 100.2552349,
+          "log2FoldChange": -0.171646873,
+          "padj": 0.999762552,
+          "pvalue": 0.812100534
+        },
+        "soma": {
+          "baseMean": 813.1404103,
+          "log2FoldChange": 0.419014968,
+          "padj": 0.000588801,
+          "pvalue": 4.68e-05
+        }
+      },
+      "SLC5A7": {
+        "axon": {
+          "baseMean": 54.6198923,
+          "log2FoldChange": -0.345714289,
+          "padj": 0.999762552,
+          "pvalue": 0.715826419
+        },
+        "soma": {
+          "baseMean": 1051.111259,
+          "log2FoldChange": -0.220367138,
+          "padj": 0.025559118,
+          "pvalue": 0.00355989
+        }
+      },
+      "SLITRK2": {
+        "axon": {
+          "baseMean": 51.52361186,
+          "log2FoldChange": -0.255061677,
+          "padj": 0.999762552,
+          "pvalue": 0.787773583
+        },
+        "soma": {
+          "baseMean": 1326.111846,
+          "log2FoldChange": -0.546809699,
+          "padj": 1.27e-15,
+          "pvalue": 2.23e-17
+        }
+      },
+      "SNAP25": {
+        "axon": {
+          "baseMean": 3056.504327,
+          "log2FoldChange": -0.047005524,
+          "padj": 0.999762552,
+          "pvalue": 0.838230548
+        },
+        "soma": {
+          "baseMean": 4581.601659,
+          "log2FoldChange": 0.171455305,
+          "padj": 0.000552257,
+          "pvalue": 4.36e-05
+        }
+      },
+      "STMN2": {
+        "axon": {
+          "baseMean": 31740.17366,
+          "log2FoldChange": -0.165289711,
+          "padj": 0.999762552,
+          "pvalue": 0.344937987
+        },
+        "soma": {
+          "baseMean": 35141.50988,
+          "log2FoldChange": 0.016737663,
+          "padj": 0.870674306,
+          "pvalue": 0.647836818
+        }
+      },
+      "STX1A": {
+        "axon": {
+          "baseMean": 268.2901662,
+          "log2FoldChange": -0.610071256,
+          "padj": 0.964125861,
+          "pvalue": 0.151998961
+        },
+        "soma": {
+          "baseMean": 915.8551518,
+          "log2FoldChange": -0.408976856,
+          "padj": 1.44e-06,
+          "pvalue": 6.58e-08
+        }
+      },
+      "STX1B": {
+        "axon": {
+          "baseMean": 443.6666341,
+          "log2FoldChange": 0.061554759,
+          "padj": 0.999762552,
+          "pvalue": 0.89020337
+        },
+        "soma": {
+          "baseMean": 1540.016384,
+          "log2FoldChange": -0.195729331,
+          "padj": 0.010861941,
+          "pvalue": 0.001274536
+        }
+      },
+      "SV2A": {
+        "axon": {
+          "baseMean": 536.7509929,
+          "log2FoldChange": 0.561162424,
+          "padj": 0.79727223,
+          "pvalue": 0.088077366
+        },
+        "soma": {
+          "baseMean": 7339.611281,
+          "log2FoldChange": 0.382661703,
+          "padj": 3.69e-21,
+          "pvalue": 4.7e-23
+        }
+      },
+      "SYN1": {
+        "axon": {
+          "baseMean": 437.3890605,
+          "log2FoldChange": -0.133166055,
+          "padj": 0.999762552,
+          "pvalue": 0.707258395
+        },
+        "soma": {
+          "baseMean": 1208.87526,
+          "log2FoldChange": -0.056340283,
+          "padj": 0.735103569,
+          "pvalue": 0.437631873
+        }
+      },
+      "SYN2": {
+        "axon": {
+          "baseMean": 213.8539666,
+          "log2FoldChange": -0.235309436,
+          "padj": 0.999762552,
+          "pvalue": 0.613206068
+        },
+        "soma": {
+          "baseMean": 1089.082343,
+          "log2FoldChange": -0.155167224,
+          "padj": 0.120007396,
+          "pvalue": 0.024974367
+        }
+      },
+      "SYN3": {
+        "axon": {
+          "baseMean": 42.14850446,
+          "log2FoldChange": 1.207676781,
+          "padj": 0.999762552,
+          "pvalue": 0.248715008
+        },
+        "soma": {
+          "baseMean": 406.4531177,
+          "log2FoldChange": 1.025120085,
+          "padj": 1.52e-14,
+          "pvalue": 2.95e-16
+        }
+      },
+      "SYP": {
+        "axon": {
+          "baseMean": 1885.11576,
+          "log2FoldChange": 0.34464951,
+          "padj": 0.868991283,
+          "pvalue": 0.109642438
+        },
+        "soma": {
+          "baseMean": 12376.31847,
+          "log2FoldChange": 0.213127628,
+          "padj": 6.99e-06,
+          "pvalue": 3.67e-07
+        }
+      },
+      "SYT1": {
+        "axon": {
+          "baseMean": 501.9218818,
+          "log2FoldChange": 0.159651328,
+          "padj": 0.999762552,
+          "pvalue": 0.724545284
+        },
+        "soma": {
+          "baseMean": 9972.674552,
+          "log2FoldChange": 0.05669449,
+          "padj": 0.489581075,
+          "pvalue": 0.199298275
+        }
+      },
+      "UNC13A": {
+        "axon": {
+          "baseMean": 1165.441663,
+          "log2FoldChange": 0.00470552,
+          "padj": 0.999762552,
+          "pvalue": 0.98572516
+        },
+        "soma": {
+          "baseMean": 7431.819054,
+          "log2FoldChange": -0.157347363,
+          "padj": 0.000706364,
+          "pvalue": 5.76e-05
+        }
+      },
+      "UNC13B": {
+        "axon": {
+          "baseMean": 545.2053791,
+          "log2FoldChange": 0.599792751,
+          "padj": 0.774243567,
+          "pvalue": 0.081223367
+        },
+        "soma": {
+          "baseMean": 3022.739521,
+          "log2FoldChange": -0.106023813,
+          "padj": 0.106110477,
+          "pvalue": 0.021293938
+        }
+      },
+      "UNC13C": {
+        "axon": {
+          "baseMean": 566.6549032,
+          "log2FoldChange": -2.676656837,
+          "padj": 9.58e-08,
+          "pvalue": 2.16e-11
+        },
+        "soma": {
+          "baseMean": 286.7049071,
+          "log2FoldChange": -2.483296308,
+          "padj": 9.07e-52,
+          "pvalue": 3.66e-54
+        }
+      },
+      "VAMP2": {
+        "axon": {
+          "baseMean": 4047.88101,
+          "log2FoldChange": 0.210340884,
+          "padj": 0.999762552,
+          "pvalue": 0.359602101
+        },
+        "soma": {
+          "baseMean": 5688.991952,
+          "log2FoldChange": 0.084357578,
+          "padj": 0.29433338,
+          "pvalue": 0.087639167
+        }
+      }
+    },
+    "de_Jongh_axons": {
+      "DEG_Axon_FUS-ALS-vs-FUS-iso": {
+        "ACHE": null,
+        "AGRN": {
+          "baseMean": 5.141621238,
+          "log2FoldChange": -0.1639363143,
+          "padj": 0.9999848769,
+          "pvalue": 0.9024355062,
+          "row": 14
+        },
+        "CHAT": null,
+        "ELAVL4": {
+          "baseMean": 446.5161094,
+          "log2FoldChange": -0.1776186342,
+          "padj": 0.9999848769,
+          "pvalue": 0.5660770225,
+          "row": 464
+        },
+        "EPHA4": {
+          "baseMean": 84.7422062,
+          "log2FoldChange": -0.637719853,
+          "padj": 0.9999848769,
+          "pvalue": 0.1655551512,
+          "row": 2786
+        },
+        "FUS": {
+          "baseMean": 81.07485926,
+          "log2FoldChange": 0.3594526856,
+          "padj": 0.9999848769,
+          "pvalue": 0.4463869725,
+          "row": 13883
+        },
+        "GAP43": {
+          "baseMean": 3636.831451,
+          "log2FoldChange": 0.3137821373,
+          "padj": 0.9999848769,
+          "pvalue": 0.3254839536,
+          "row": 3487
+        },
+        "NEFL": {
+          "baseMean": 1772.968032,
+          "log2FoldChange": -0.105694267,
+          "padj": 0.9999848769,
+          "pvalue": 0.7856626955,
+          "row": 8138
+        },
+        "NEFM": {
+          "baseMean": 2812.132225,
+          "log2FoldChange": -0.2456401783,
+          "padj": 0.9999848769,
+          "pvalue": 0.5272078848,
+          "row": 8137
+        },
+        "NMNAT2": {
+          "baseMean": 73.55649496,
+          "log2FoldChange": -0.01483546288,
+          "padj": 0.9999848769,
+          "pvalue": 0.9699288675,
+          "row": 1252
+        },
+        "SLC18A3": null,
+        "SLC5A7": {
+          "baseMean": 84.35946102,
+          "log2FoldChange": 0.06763170248,
+          "padj": 0.9999848769,
+          "pvalue": 0.8854181144,
+          "row": 2234
+        },
+        "SLITRK2": {
+          "baseMean": 10.118514,
+          "log2FoldChange": 2.240213456,
+          "padj": 0.9999848769,
+          "pvalue": 0.02330773085,
+          "row": 7963
+        },
+        "SNAP25": {
+          "baseMean": 272.4961827,
+          "log2FoldChange": 0.3958741277,
+          "padj": 0.9999848769,
+          "pvalue": 0.299542183,
+          "row": 15539
+        },
+        "STMN2": {
+          "baseMean": 3608.228144,
+          "log2FoldChange": 0.3453198362,
+          "padj": 0.9999848769,
+          "pvalue": 0.2760034444,
+          "row": 8404
+        },
+        "STX1A": {
+          "baseMean": 10.91926704,
+          "log2FoldChange": 0.3725953065,
+          "padj": 0.9999848769,
+          "pvalue": 0.6473568644,
+          "row": 6995
+        },
+        "STX1B": {
+          "baseMean": 1.567397204,
+          "log2FoldChange": 1.545120182,
+          "padj": 0.9999848769,
+          "pvalue": 0.4264188059,
+          "row": 13874
+        },
+        "SV2A": {
+          "baseMean": 188.4451734,
+          "log2FoldChange": 0.2567501429,
+          "padj": 0.9999848769,
+          "pvalue": 0.5116340545,
+          "row": 929
+        },
+        "SYN1": {
+          "baseMean": 15.7615187,
+          "log2FoldChange": 1.696845519,
+          "padj": 0.9999848769,
+          "pvalue": 0.04895688649,
+          "row": 7631
+        },
+        "SYN2": {
+          "baseMean": 7.719540893,
+          "log2FoldChange": 0.001499401442,
+          "padj": 0.9999848769,
+          "pvalue": 0.9987288166,
+          "row": 2969
+        },
+        "SYN3": {
+          "baseMean": 9.304460174,
+          "log2FoldChange": 1.316778702,
+          "padj": 0.9999848769,
+          "pvalue": 0.1914247375,
+          "row": 17007
+        },
+        "SYP": {
+          "baseMean": 81.77953049,
+          "log2FoldChange": -0.2330220457,
+          "padj": 0.9999848769,
+          "pvalue": 0.5210967402,
+          "row": 7663
+        },
+        "SYT1": {
+          "baseMean": 302.576726,
+          "log2FoldChange": -0.05921269459,
+          "padj": 0.9999848769,
+          "pvalue": 0.8582815352,
+          "row": 11586
+        },
+        "UNC13A": {
+          "baseMean": 26.15693789,
+          "log2FoldChange": -0.0119426864,
+          "padj": 0.9999848769,
+          "pvalue": 0.982612442,
+          "row": 16194
+        },
+        "UNC13B": {
+          "baseMean": 16.0575317,
+          "log2FoldChange": 0.1191781884,
+          "padj": 0.9999848769,
+          "pvalue": 0.8553871178,
+          "row": 8853
+        },
+        "UNC13C": {
+          "baseMean": 14.52737053,
+          "log2FoldChange": 0.5694621725,
+          "padj": 0.9999848769,
+          "pvalue": 0.440577846,
+          "row": 13196
+        },
+        "VAMP2": {
+          "baseMean": 744.5511719,
+          "log2FoldChange": -0.3562763475,
+          "padj": 0.9999848769,
+          "pvalue": 0.5525254728,
+          "row": 14381
+        }
+      },
+      "DEG_Axon_FUS-ALS-vs-HC": {
+        "ACHE": null,
+        "AGRN": null,
+        "CHAT": null,
+        "ELAVL4": {
+          "baseMean": 427.1544845,
+          "log2FoldChange": -0.04350618559,
+          "padj": 0.9995438811,
+          "pvalue": 0.8126529752,
+          "row": 16605
+        },
+        "EPHA4": {
+          "baseMean": 80.88279479,
+          "log2FoldChange": 0.08791365194,
+          "padj": 0.9995438811,
+          "pvalue": 0.8106486563,
+          "row": 16559
+        },
+        "FUS": {
+          "baseMean": 91.09456587,
+          "log2FoldChange": -0.06202732043,
+          "padj": 0.9995438811,
+          "pvalue": 0.8229303251,
+          "row": 16828
+        },
+        "GAP43": {
+          "baseMean": 3599.257161,
+          "log2FoldChange": -0.02546140122,
+          "padj": 0.9995438811,
+          "pvalue": 0.9185784426,
+          "row": 19021
+        },
+        "NEFL": {
+          "baseMean": 1589.750527,
+          "log2FoldChange": -0.1906657421,
+          "padj": 0.9995438811,
+          "pvalue": 0.4673507428,
+          "row": 8828
+        },
+        "NEFM": {
+          "baseMean": 2832.472993,
+          "log2FoldChange": -0.3927055913,
+          "padj": 0.9995438811,
+          "pvalue": 0.2767172663,
+          "row": 4971
+        },
+        "NMNAT2": {
+          "baseMean": 62.45309654,
+          "log2FoldChange": 0.1852735595,
+          "padj": 0.9995438811,
+          "pvalue": 0.4529722665,
+          "row": 8514
+        },
+        "SLC18A3": {
+          "baseMean": 3.00208857,
+          "log2FoldChange": 2.008651898,
+          "padj": 0.9995438811,
+          "pvalue": 0.5549735845,
+          "row": 10751
+        },
+        "SLC5A7": {
+          "baseMean": 113.0969875,
+          "log2FoldChange": 0.3500708783,
+          "padj": 0.9995438811,
+          "pvalue": 0.2869665632,
+          "row": 5174
+        },
+        "SLITRK2": {
+          "baseMean": 14.04109657,
+          "log2FoldChange": 2.419432681,
+          "padj": 0.04195663315,
+          "pvalue": 8.016935731e-06,
+          "row": 5
+        },
+        "SNAP25": {
+          "baseMean": 293.5640566,
+          "log2FoldChange": 0.07228025298,
+          "padj": 0.9995438811,
+          "pvalue": 0.8144708179,
+          "row": 16645
+        },
+        "STMN2": {
+          "baseMean": 3237.075766,
+          "log2FoldChange": 0.02929151235,
+          "padj": 0.9995438811,
+          "pvalue": 0.9100048628,
+          "row": 18824
+        },
+        "STX1A": {
+          "baseMean": 10.22839069,
+          "log2FoldChange": -0.1076162089,
+          "padj": 0.9995438811,
+          "pvalue": 0.8584501177,
+          "row": 17621
+        },
+        "STX1B": {
+          "baseMean": 1.716875658,
+          "log2FoldChange": 0.1212634303,
+          "padj": 0.9995438811,
+          "pvalue": 0.9205617737,
+          "row": 19062
+        },
+        "SV2A": {
+          "baseMean": 256.6137034,
+          "log2FoldChange": -0.5648773526,
+          "padj": 0.9995438811,
+          "pvalue": 0.2081418885,
+          "row": 3602
+        },
+        "SYN1": {
+          "baseMean": 1.967076092,
+          "log2FoldChange": -1.025095754,
+          "padj": 0.9995438811,
+          "pvalue": 0.4251202417,
+          "row": 7939
+        },
+        "SYN2": {
+          "baseMean": 7.821854102,
+          "log2FoldChange": 0.3070467551,
+          "padj": 0.9995438811,
+          "pvalue": 0.6643183842,
+          "row": 13214
+        },
+        "SYN3": {
+          "baseMean": 14.99261771,
+          "log2FoldChange": -0.1452728574,
+          "padj": 0.9995438811,
+          "pvalue": 0.8232517992,
+          "row": 16834
+        },
+        "SYP": {
+          "baseMean": 105.0842725,
+          "log2FoldChange": -1.404298528,
+          "padj": 0.04195663315,
+          "pvalue": 7.925890944e-06,
+          "row": 4
+        },
+        "SYT1": {
+          "baseMean": 311.2097565,
+          "log2FoldChange": 0.04491126834,
+          "padj": 0.9995438811,
+          "pvalue": 0.8512680308,
+          "row": 17453
+        },
+        "UNC13A": {
+          "baseMean": 28.75385178,
+          "log2FoldChange": -0.5127746501,
+          "padj": 0.9995438811,
+          "pvalue": 0.23257997,
+          "row": 4092
+        },
+        "UNC13B": {
+          "baseMean": 22.21401759,
+          "log2FoldChange": -0.3524839659,
+          "padj": 0.9995438811,
+          "pvalue": 0.3359602658,
+          "row": 6152
+        },
+        "UNC13C": {
+          "baseMean": 17.65845563,
+          "log2FoldChange": 0.1404075481,
+          "padj": 0.9995438811,
+          "pvalue": 0.7506658975,
+          "row": 15182
+        },
+        "VAMP2": {
+          "baseMean": 548.8456925,
+          "log2FoldChange": -1.212115367,
+          "padj": 0.9995438811,
+          "pvalue": 0.0363124712,
+          "row": 566
+        }
+      },
+      "DEG_Axon_P525LKnockin-vs-WT": {
+        "ACHE": null,
+        "AGRN": {
+          "baseMean": 9.92263758,
+          "log2FoldChange": -0.6909656526,
+          "padj": 0.9999408445,
+          "pvalue": 0.5973342871,
+          "row": 7618
+        },
+        "CHAT": null,
+        "ELAVL4": {
+          "baseMean": 961.4841597,
+          "log2FoldChange": -0.06080210908,
+          "padj": 0.9999408445,
+          "pvalue": 0.8971462737,
+          "row": 14706
+        },
+        "EPHA4": {
+          "baseMean": 115.6428648,
+          "log2FoldChange": -0.4504614633,
+          "padj": 0.9999408445,
+          "pvalue": 0.4286426296,
+          "row": 4368
+        },
+        "FUS": {
+          "baseMean": 135.7536276,
+          "log2FoldChange": -0.1092698563,
+          "padj": 0.9999408445,
+          "pvalue": 0.8447343036,
+          "row": 13378
+        },
+        "GAP43": {
+          "baseMean": 9085.761523,
+          "log2FoldChange": 0.5299957062,
+          "padj": 0.9999408445,
+          "pvalue": 0.2399971404,
+          "row": 1780
+        },
+        "NEFL": {
+          "baseMean": 3615.010021,
+          "log2FoldChange": 0.3483545252,
+          "padj": 0.9999408445,
+          "pvalue": 0.442190377,
+          "row": 4592
+        },
+        "NEFM": {
+          "baseMean": 4823.81707,
+          "log2FoldChange": 1.017300895,
+          "padj": 0.9999408445,
+          "pvalue": 0.02419807473,
+          "row": 162
+        },
+        "NMNAT2": {
+          "baseMean": 121.2559739,
+          "log2FoldChange": 0.2954276726,
+          "padj": 0.9999408445,
+          "pvalue": 0.6136620222,
+          "row": 7977
+        },
+        "SLC18A3": null,
+        "SLC5A7": {
+          "baseMean": 186.5418295,
+          "log2FoldChange": 0.04801088843,
+          "padj": 0.9999408445,
+          "pvalue": 0.92681427,
+          "row": 15452
+        },
+        "SLITRK2": {
+          "baseMean": 42.53335485,
+          "log2FoldChange": 4.712843847,
+          "padj": 0.02516784414,
+          "pvalue": 1.518307467e-05,
+          "row": 9
+        },
+        "SNAP25": {
+          "baseMean": 403.9623443,
+          "log2FoldChange": 0.4633086465,
+          "padj": 0.9999408445,
+          "pvalue": 0.3378421464,
+          "row": 2964
+        },
+        "STMN2": {
+          "baseMean": 7561.463496,
+          "log2FoldChange": 0.3876653696,
+          "padj": 0.9999408445,
+          "pvalue": 0.405003072,
+          "row": 3998
+        },
+        "STX1A": {
+          "baseMean": 22.23580945,
+          "log2FoldChange": 0.4359388935,
+          "padj": 0.9999408445,
+          "pvalue": 0.6437078952,
+          "row": 8639
+        },
+        "STX1B": {
+          "baseMean": 4.640561645,
+          "log2FoldChange": -1.453936641,
+          "padj": "NA",
+          "pvalue": 0.440228354,
+          "row": 4556
+        },
+        "SV2A": {
+          "baseMean": 503.1387836,
+          "log2FoldChange": 0.1195544403,
+          "padj": 0.9999408445,
+          "pvalue": 0.8109285467,
+          "row": 12539
+        },
+        "SYN1": {
+          "baseMean": 45.43920616,
+          "log2FoldChange": -0.1357459261,
+          "padj": 0.9999408445,
+          "pvalue": 0.8477425594,
+          "row": 13455
+        },
+        "SYN2": {
+          "baseMean": 12.76167189,
+          "log2FoldChange": 1.217513023,
+          "padj": 0.9999408445,
+          "pvalue": 0.300655539,
+          "row": 2495
+        },
+        "SYN3": {
+          "baseMean": 24.90290804,
+          "log2FoldChange": -0.03962597573,
+          "padj": 0.9999408445,
+          "pvalue": 0.9656696922,
+          "row": 16424
+        },
+        "SYP": {
+          "baseMean": 309.6032803,
+          "log2FoldChange": 0.73129337,
+          "padj": 0.9999408445,
+          "pvalue": 0.1489504442,
+          "row": 917
+        },
+        "SYT1": {
+          "baseMean": 668.7164449,
+          "log2FoldChange": 0.5289297393,
+          "padj": 0.9999408445,
+          "pvalue": 0.2603480554,
+          "row": 1994
+        },
+        "UNC13A": {
+          "baseMean": 54.6273284,
+          "log2FoldChange": -0.6692419585,
+          "padj": 0.9999408445,
+          "pvalue": 0.3369203498,
+          "row": 2950
+        },
+        "UNC13B": {
+          "baseMean": 30.75855531,
+          "log2FoldChange": 0.2569913276,
+          "padj": 0.9999408445,
+          "pvalue": 0.7434383985,
+          "row": 10940
+        },
+        "UNC13C": {
+          "baseMean": 9.636350218,
+          "log2FoldChange": 0.7193864975,
+          "padj": 0.9999408445,
+          "pvalue": 0.5552153278,
+          "row": 6773
+        },
+        "VAMP2": {
+          "baseMean": 1842.109129,
+          "log2FoldChange": 0.2538144641,
+          "padj": 0.9999408445,
+          "pvalue": 0.5789578366,
+          "row": 7220
+        }
+      }
+    },
+    "ids": {
+      "ACHE": "ENSG00000087085",
+      "AGRN": "ENSG00000188157",
+      "CHAT": "ENSG00000070748",
+      "ELAVL4": "ENSG00000162374",
+      "EPHA4": "ENSG00000116106",
+      "FUS": "ENSG00000089280",
+      "GAP43": "ENSG00000172020",
+      "NEFL": "ENSG00000277586",
+      "NEFM": "ENSG00000104722",
+      "NMNAT2": "ENSG00000157064",
+      "SLC18A3": "ENSG00000187714",
+      "SLC5A7": "ENSG00000115665",
+      "SLITRK2": "ENSG00000185985",
+      "SNAP25": "ENSG00000132639",
+      "STMN2": "ENSG00000104435",
+      "STX1A": "ENSG00000106089",
+      "STX1B": "ENSG00000099365",
+      "SV2A": "ENSG00000159164",
+      "SYN1": "ENSG00000008056",
+      "SYN2": "ENSG00000157152",
+      "SYN3": "ENSG00000185666",
+      "SYP": "ENSG00000102003",
+      "SYT1": "ENSG00000067715",
+      "UNC13A": "ENSG00000130477",
+      "UNC13B": "ENSG00000198722",
+      "UNC13C": "ENSG00000137766",
+      "VAMP2": "ENSG00000220205"
+    }
+  },
+  "unit": "Published log2 ratios and adjusted p values. No tests of between-compartment differences."
+}

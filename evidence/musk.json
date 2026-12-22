@@ -1,0 +1,219 @@
+{
+  "drawn_marks": 92,
+  "mouse_bounds_7E": [
+    {
+      "group": "GFP",
+      "mice": 8,
+      "mouse_mean_max": 92.93718932,
+      "mouse_mean_min": 91.77816824,
+      "mouse_sem_max": 2.09151627,
+      "mouse_sem_min": 0.4070783908,
+      "one_muscle_per_mouse_max": 96.39371182,
+      "one_muscle_per_mouse_min": 88.47325561,
+      "tissues": 15
+    },
+    {
+      "group": "GR",
+      "mice": 9,
+      "mouse_mean_max": 87.08427235,
+      "mouse_mean_min": 85.70449275,
+      "mouse_sem_max": 2.435270135,
+      "mouse_sem_min": 0.5332144165,
+      "one_muscle_per_mouse_max": 90.82836717,
+      "one_muscle_per_mouse_min": 82.48581349,
+      "tissues": 17
+    },
+    {
+      "group": "GR_X17",
+      "mice": 6,
+      "mouse_mean_max": 92.78723524,
+      "mouse_mean_min": 92.78723524,
+      "mouse_sem_max": 0.8166606356,
+      "mouse_sem_min": 0.3113200048,
+      "one_muscle_per_mouse_max": 94.14756987,
+      "one_muscle_per_mouse_min": 91.4269006,
+      "tissues": 12
+    },
+    {
+      "group": "GR_ISRIB",
+      "mice": 6,
+      "mouse_mean_max": 95.41555957,
+      "mouse_mean_min": 95.41555957,
+      "mouse_sem_max": 1.38722989,
+      "mouse_sem_min": 0.2844080569,
+      "one_muscle_per_mouse_max": 98.04045279,
+      "one_muscle_per_mouse_min": 92.79066635,
+      "tissues": 12
+    }
+  ],
+  "panels": [
+    {
+      "bar_est": 7.459542462,
+      "group": "GFP",
+      "leave_one_max": 7.495593784,
+      "leave_one_min": 7.432532338,
+      "mark_sem_est": 0.05093160745,
+      "marks": 6,
+      "mean_est": 7.461062298,
+      "median_est": 7.468581011,
+      "mice": 6,
+      "panel": "3B",
+      "sem_mark_est": 0.04952969806
+    },
+    {
+      "bar_est": 6.162297865,
+      "group": "GR",
+      "leave_one_max": 6.250564171,
+      "leave_one_min": 6.099215233,
+      "mark_sem_est": 0.1053819972,
+      "marks": 6,
+      "mean_est": 6.163780015,
+      "median_est": 6.175797631,
+      "mice": 6,
+      "panel": "3B",
+      "sem_mark_est": 0.1081366493
+    },
+    {
+      "bar_est": 7.054097251,
+      "group": "GR_X17",
+      "leave_one_max": 7.243349425,
+      "leave_one_min": 6.778488336,
+      "mark_sem_est": 0.3990031956,
+      "marks": 6,
+      "mean_est": 7.0496598,
+      "median_est": 6.590188703,
+      "mice": 6,
+      "panel": "3B",
+      "sem_mark_est": 0.4009076031
+    },
+    {
+      "bar_est": 144.5527064,
+      "group": "GFP",
+      "leave_one_max": 148.0783386,
+      "leave_one_min": 139.6173495,
+      "mark_sem_est": 6.55367429,
+      "marks": 6,
+      "mean_est": 144.5499226,
+      "median_est": 143.0194427,
+      "mice": 6,
+      "panel": "3C",
+      "sem_mark_est": 6.570495283
+    },
+    {
+      "bar_est": 118.26801,
+      "group": "GR",
+      "leave_one_max": 121.3633682,
+      "leave_one_min": 114.234662,
+      "mark_sem_est": 5.485704217,
+      "marks": 6,
+      "mean_est": 118.2969725,
+      "median_est": 118.7168052,
+      "mice": 6,
+      "panel": "3C",
+      "sem_mark_est": 5.490696211
+    },
+    {
+      "bar_est": 128.1682458,
+      "group": "GR_X17",
+      "leave_one_max": 137.6368663,
+      "leave_one_min": 124.3154279,
+      "mark_sem_est": 10.26195356,
+      "marks": 6,
+      "mean_est": 128.1378571,
+      "median_est": 135.7289168,
+      "mice": 6,
+      "panel": "3C",
+      "sem_mark_est": 10.26016876
+    },
+    {
+      "bar_est": 92.52331901,
+      "group": "GFP",
+      "leave_one_max": 93.33992684,
+      "leave_one_min": 92.01533132,
+      "mark_sem_est": 1.329249979,
+      "marks": 15,
+      "mean_est": 92.50698892,
+      "median_est": 91.33090566,
+      "mice": 8,
+      "panel": "7E",
+      "sem_mark_est": 1.336327313
+    },
+    {
+      "bar_est": 86.56090266,
+      "group": "GR",
+      "leave_one_max": 87.54542335,
+      "leave_one_min": 85.9931713,
+      "mark_sem_est": 1.55073302,
+      "marks": 17,
+      "mean_est": 86.57081303,
+      "median_est": 88.12380438,
+      "mice": 9,
+      "panel": "7E",
+      "sem_mark_est": 1.562543141
+    },
+    {
+      "bar_est": 92.77007221,
+      "group": "GR_X17",
+      "leave_one_max": 93.10280266,
+      "leave_one_min": 92.5607697,
+      "mark_sem_est": 0.5678124185,
+      "marks": 12,
+      "mean_est": 92.78723524,
+      "median_est": 93.7156965,
+      "mice": 6,
+      "panel": "7E",
+      "sem_mark_est": 0.5551991721
+    },
+    {
+      "bar_est": 95.40201067,
+      "group": "GR_ISRIB",
+      "leave_one_max": 95.90651471,
+      "leave_one_min": 95.01680689,
+      "mark_sem_est": 0.9688550992,
+      "marks": 12,
+      "mean_est": 95.41555957,
+      "median_est": 95.85423167,
+      "mice": 6,
+      "panel": "7E",
+      "sem_mark_est": 0.9664126643
+    }
+  ],
+  "source": "musk",
+  "tenth_over_first_40Hz_estimates": [
+    {
+      "GFP": 92.51799083,
+      "GR": 86.32081753,
+      "GR_ISRIB": 93.54193888,
+      "GR_X17": 92.69452009,
+      "panel": "7C",
+      "x17_minus_gr_pp": 6.373702561
+    },
+    {
+      "GFP": 94.76005151,
+      "GR": 88.63358404,
+      "GR_ISRIB": 95.43097673,
+      "GR_X17": 94.17746482,
+      "panel": "7D",
+      "x17_minus_gr_pp": 5.543880779
+    },
+    {
+      "GFP": 92.50698892,
+      "GR": 86.57081303,
+      "GR_ISRIB": 95.41555957,
+      "GR_X17": 92.78723524,
+      "panel": "7E",
+      "x17_minus_gr_pp": 6.216422202
+    }
+  ],
+  "unit": "Grip per weight, rotarod seconds and 10th to 1st CMAP ratio in percent",
+  "x17_minus_gr": {
+    "mouse_mean": [
+      5.702962885,
+      7.082742482
+    ],
+    "one_muscle_per_mouse": [
+      0.5985334254,
+      11.66175638
+    ]
+  }
+}

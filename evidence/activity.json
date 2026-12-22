@@ -1,0 +1,511 @@
+{
+  "contractions": {
+    "by_myoD_day": {
+      "45": {
+        "FUSR244RR": {
+          "bins": 64,
+          "frames": 16,
+          "max_column_per_frame_per_min": 9.1875,
+          "mean_per_positive_bin_per_min": 6.072580645,
+          "median_frame_per_min": 22.5,
+          "positive_bins": 62,
+          "sum_per_min": 23.53125,
+          "total_count": 753,
+          "twitch_tags": {
+            "both": 5,
+            "single": 10,
+            "synchronized": 1
+          },
+          "zero_frames": 0
+        },
+        "Isogenic": {
+          "bins": 64,
+          "frames": 16,
+          "max_column_per_frame_per_min": 16.375,
+          "mean_per_positive_bin_per_min": 10.3015873,
+          "median_frame_per_min": 38.5,
+          "positive_bins": 63,
+          "sum_per_min": 40.5625,
+          "total_count": 1298,
+          "twitch_tags": {
+            "(blank)": 1,
+            "both": 5,
+            "mostly single": 1,
+            "synchronized": 9
+          },
+          "zero_frames": 0
+        },
+        "comparisons": {
+          "cap_count_in_two_minutes": 67,
+          "control_if_fully_overlapping": 524,
+          "gap_drop_one_frame_each": [
+            14.66666667,
+            19.7
+          ],
+          "hypothetical_distinct_events_gap_per_min": [
+            -7.15625,
+            31.375
+          ],
+          "minimum_extra_distinct_control_counts": 230,
+          "mutant_if_disjoint": 753,
+          "needed_mean_count_per_zero_in_two_minutes": 272.5,
+          "observed_control_gap_per_min": 17.03125,
+          "positive_only_control_gap_per_min_by_column": [
+            5.741666667,
+            4.8125,
+            5.15625,
+            1.40625
+          ],
+          "positive_only_gap_drop_one_frame_each": [
+            3.620835769,
+            4.912185856
+          ],
+          "possible_extra_control_counts": 774,
+          "replace_with_day_max": [
+            {
+              "altered_bins": 2,
+              "filled_rate_per_min": 27.71875,
+              "gap_drop_one_frame_each_fixed_cap": [
+                10.2,
+                15.33333333
+              ],
+              "remaining_control_gap_per_min": 12.84375,
+              "replace_counts_leq": 0
+            },
+            {
+              "altered_bins": 3,
+              "filled_rate_per_min": 29.78125,
+              "gap_drop_one_frame_each_fixed_cap": [
+                8.0,
+                15.33333333
+              ],
+              "remaining_control_gap_per_min": 10.78125,
+              "replace_counts_leq": 1
+            },
+            {
+              "altered_bins": 5,
+              "filled_rate_per_min": 33.84375,
+              "gap_drop_one_frame_each_fixed_cap": [
+                4.3,
+                11.0
+              ],
+              "remaining_control_gap_per_min": 6.71875,
+              "replace_counts_leq": 2
+            },
+            {
+              "altered_bins": 8,
+              "filled_rate_per_min": 39.84375,
+              "gap_drop_one_frame_each_fixed_cap": [
+                -2.1,
+                4.6
+              ],
+              "remaining_control_gap_per_min": 0.71875,
+              "replace_counts_leq": 3
+            },
+            {
+              "altered_bins": 9,
+              "filled_rate_per_min": 41.8125,
+              "gap_drop_one_frame_each_fixed_cap": [
+                -4.2,
+                3.933333333
+              ],
+              "remaining_control_gap_per_min": -1.25,
+              "replace_counts_leq": 4
+            }
+          ]
+        },
+        "myoDalone": {
+          "bins": 64,
+          "frames": 16,
+          "max_column_per_frame_per_min": 0.0,
+          "mean_per_positive_bin_per_min": null,
+          "median_frame_per_min": 0.0,
+          "positive_bins": 0,
+          "sum_per_min": 0.0,
+          "total_count": 0,
+          "twitch_tags": {
+            "(blank)": 16
+          },
+          "zero_frames": 16
+        }
+      },
+      "49": {
+        "FUSR244RR": {
+          "bins": 76,
+          "frames": 19,
+          "max_column_per_frame_per_min": 10.52631579,
+          "mean_per_positive_bin_per_min": 6.485507246,
+          "median_frame_per_min": 20.0,
+          "positive_bins": 69,
+          "sum_per_min": 23.55263158,
+          "total_count": 895,
+          "twitch_tags": {
+            "(blank)": 1,
+            "mostly single": 6,
+            "single": 11,
+            "single/synchronized": 1
+          },
+          "zero_frames": 1
+        },
+        "Isogenic": {
+          "bins": 76,
+          "frames": 19,
+          "max_column_per_frame_per_min": 22.31578947,
+          "mean_per_positive_bin_per_min": 12.625,
+          "median_frame_per_min": 44.5,
+          "positive_bins": 68,
+          "sum_per_min": 45.18421053,
+          "total_count": 1717,
+          "twitch_tags": {
+            "both": 3,
+            "mainly synchronized": 2,
+            "mostly synchronized": 4,
+            "single": 5,
+            "synchronized": 4,
+            "synchronized (3x indivudual)": 1
+          },
+          "zero_frames": 0
+        },
+        "comparisons": {
+          "cap_count_in_two_minutes": 78,
+          "control_if_fully_overlapping": 848,
+          "gap_drop_one_frame_each": [
+            17.52777778,
+            25.36111111
+          ],
+          "hypothetical_distinct_events_gap_per_min": [
+            -1.236842105,
+            34.65789474
+          ],
+          "minimum_extra_distinct_control_counts": 48,
+          "mutant_if_disjoint": 895,
+          "needed_mean_count_per_zero_in_two_minutes": 117.4285714,
+          "observed_control_gap_per_min": 21.63157895,
+          "positive_only_control_gap_per_min_by_column": [
+            10.67927632,
+            5.611111111,
+            5.144444444,
+            2.509287926
+          ],
+          "positive_only_gap_drop_one_frame_each": [
+            5.179450758,
+            6.838461538
+          ],
+          "possible_extra_control_counts": 869,
+          "replace_with_day_max": [
+            {
+              "altered_bins": 7,
+              "filled_rate_per_min": 37.92105263,
+              "gap_drop_one_frame_each_fixed_cap": [
+                3.055555556,
+                16.25
+              ],
+              "remaining_control_gap_per_min": 7.263157895,
+              "replace_counts_leq": 0
+            },
+            {
+              "altered_bins": 9,
+              "filled_rate_per_min": 41.97368421,
+              "gap_drop_one_frame_each_fixed_cap": [
+                -1.222222222,
+                11.97222222
+              ],
+              "remaining_control_gap_per_min": 3.210526316,
+              "replace_counts_leq": 1
+            },
+            {
+              "altered_bins": 14,
+              "filled_rate_per_min": 51.97368421,
+              "gap_drop_one_frame_each_fixed_cap": [
+                -11.69444444,
+                1.416666667
+              ],
+              "remaining_control_gap_per_min": -6.789473684,
+              "replace_counts_leq": 2
+            },
+            {
+              "altered_bins": 14,
+              "filled_rate_per_min": 51.97368421,
+              "gap_drop_one_frame_each_fixed_cap": [
+                -11.69444444,
+                1.416666667
+              ],
+              "remaining_control_gap_per_min": -6.789473684,
+              "replace_counts_leq": 3
+            },
+            {
+              "altered_bins": 20,
+              "filled_rate_per_min": 63.65789474,
+              "gap_drop_one_frame_each_fixed_cap": [
+                -23.72222222,
+                -10.91666667
+              ],
+              "remaining_control_gap_per_min": -18.47368421,
+              "replace_counts_leq": 4
+            }
+          ]
+        },
+        "myoDalone": {
+          "bins": 80,
+          "frames": 20,
+          "max_column_per_frame_per_min": 0.0,
+          "mean_per_positive_bin_per_min": null,
+          "median_frame_per_min": 0.0,
+          "positive_bins": 0,
+          "sum_per_min": 0.0,
+          "total_count": 0,
+          "twitch_tags": {
+            "(blank)": 20
+          },
+          "zero_frames": 20
+        }
+      },
+      "51": {
+        "FUSR244RR": {
+          "bins": 76,
+          "frames": 19,
+          "max_column_per_frame_per_min": 6.842105263,
+          "mean_per_positive_bin_per_min": 4.179245283,
+          "median_frame_per_min": 10.0,
+          "positive_bins": 53,
+          "sum_per_min": 11.65789474,
+          "total_count": 443,
+          "twitch_tags": {
+            "(blank)": 1,
+            "mostly single": 2,
+            "single": 15,
+            "single/synchronized": 1
+          },
+          "zero_frames": 1
+        },
+        "Isogenic": {
+          "bins": 76,
+          "frames": 19,
+          "max_column_per_frame_per_min": 11.31578947,
+          "mean_per_positive_bin_per_min": 6.881355932,
+          "median_frame_per_min": 22.0,
+          "positive_bins": 59,
+          "sum_per_min": 21.36842105,
+          "total_count": 812,
+          "twitch_tags": {
+            "(blank)": 3,
+            "mostly single": 9,
+            "single": 3,
+            "synchronized": 4
+          },
+          "zero_frames": 3
+        },
+        "comparisons": {
+          "cap_count_in_two_minutes": 75,
+          "control_if_fully_overlapping": 430,
+          "gap_drop_one_frame_each": [
+            7.861111111,
+            11.66666667
+          ],
+          "hypothetical_distinct_events_gap_per_min": [
+            -0.3421052632,
+            14.52631579
+          ],
+          "minimum_extra_distinct_control_counts": 14,
+          "mutant_if_disjoint": 443,
+          "needed_mean_count_per_zero_in_two_minutes": 16.04347826,
+          "observed_control_gap_per_min": 9.710526316,
+          "positive_only_control_gap_per_min_by_column": [
+            4.672727273,
+            2.3,
+            3.025,
+            0.6380952381
+          ],
+          "positive_only_gap_drop_one_frame_each": [
+            2.094387755,
+            3.270909091
+          ],
+          "possible_extra_control_counts": 382,
+          "replace_with_day_max": [
+            {
+              "altered_bins": 23,
+              "filled_rate_per_min": 57.05263158,
+              "gap_drop_one_frame_each_fixed_cap": [
+                -39.69444444,
+                -29.33333333
+              ],
+              "remaining_control_gap_per_min": -35.68421053,
+              "replace_counts_leq": 0
+            },
+            {
+              "altered_bins": 30,
+              "filled_rate_per_min": 70.68421053,
+              "gap_drop_one_frame_each_fixed_cap": [
+                -53.58333333,
+                -43.72222222
+              ],
+              "remaining_control_gap_per_min": -49.31578947,
+              "replace_counts_leq": 1
+            },
+            {
+              "altered_bins": 33,
+              "filled_rate_per_min": 76.44736842,
+              "gap_drop_one_frame_each_fixed_cap": [
+                -59.66666667,
+                -49.80555556
+              ],
+              "remaining_control_gap_per_min": -55.07894737,
+              "replace_counts_leq": 2
+            },
+            {
+              "altered_bins": 42,
+              "filled_rate_per_min": 93.5,
+              "gap_drop_one_frame_each_fixed_cap": [
+                -75.66666667,
+                -67.80555556
+              ],
+              "remaining_control_gap_per_min": -72.13157895,
+              "replace_counts_leq": 3
+            },
+            {
+              "altered_bins": 44,
+              "filled_rate_per_min": 97.23684211,
+              "gap_drop_one_frame_each_fixed_cap": [
+                -79.61111111,
+                -71.75
+              ],
+              "remaining_control_gap_per_min": -75.86842105,
+              "replace_counts_leq": 4
+            }
+          ]
+        },
+        "myoDalone": {
+          "bins": 80,
+          "frames": 20,
+          "max_column_per_frame_per_min": 0.0,
+          "mean_per_positive_bin_per_min": null,
+          "median_frame_per_min": 0.0,
+          "positive_bins": 0,
+          "sum_per_min": 0.0,
+          "total_count": 0,
+          "twitch_tags": {
+            "(blank)": 20
+          },
+          "zero_frames": 20
+        }
+      }
+    },
+    "matching_frame_rows": 164
+  },
+  "ldh_separate_cultures_day": {
+    "21": {
+      "FUSR244RR": {
+        "mean": 1.0,
+        "median": 0.9447513812,
+        "n": 3
+      },
+      "Isogenic": {
+        "mean": 1.0,
+        "median": 1.0,
+        "n": 2
+      }
+    },
+    "28": {
+      "FUSR244RR": {
+        "mean": 1.361878453,
+        "median": 1.334254144,
+        "n": 6
+      },
+      "Isogenic": {
+        "mean": 1.205357143,
+        "median": 1.205357143,
+        "n": 6
+      }
+    },
+    "35": {
+      "FUSR244RR": {
+        "mean": 1.08839779,
+        "median": 1.077348066,
+        "n": 3
+      },
+      "Isogenic": {
+        "mean": 1.226190476,
+        "median": 1.321428571,
+        "n": 3
+      }
+    },
+    "42": {
+      "FUSR244RR": {
+        "mean": 1.649171271,
+        "median": 1.574585635,
+        "n": 6
+      },
+      "Isogenic": {
+        "mean": 1.6875,
+        "median": 1.678571429,
+        "n": 6
+      }
+    },
+    "49": {
+      "FUSR244RR": {
+        "mean": 1.737569061,
+        "median": 1.756906077,
+        "n": 6
+      },
+      "Isogenic": {
+        "mean": 1.529761905,
+        "median": 1.5,
+        "n": 6
+      }
+    },
+    "56": {
+      "FUSR244RR": {
+        "mean": 2.005524862,
+        "median": 2.005524862,
+        "n": 3
+      },
+      "Isogenic": {
+        "mean": 1.851190476,
+        "median": 1.892857143,
+        "n": 3
+      }
+    },
+    "63": {
+      "FUSR244RR": {
+        "mean": 3.491712707,
+        "median": 3.497237569,
+        "n": 6
+      },
+      "Isogenic": {
+        "mean": 2.37202381,
+        "median": 2.392857143,
+        "n": 6
+      }
+    },
+    "70": {
+      "FUSR244RR": {
+        "mean": 6.28839779,
+        "median": 5.668508287,
+        "n": 5
+      },
+      "Isogenic": {
+        "mean": 2.857142857,
+        "median": 2.767857143,
+        "n": 5
+      }
+    },
+    "77": {
+      "FUSR244RR": {
+        "mean": 6.308287293,
+        "median": 6.298342541,
+        "n": 5
+      },
+      "Isogenic": {
+        "mean": 3.032738095,
+        "median": 2.901785714,
+        "n": 6
+      }
+    }
+  },
+  "source": [
+    "activity",
+    "twitch",
+    "ldh"
+  ],
+  "unit": "Two-minute counts in four sub_frame entries per frame. LDH is separate."
+}

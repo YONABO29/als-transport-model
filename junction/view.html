@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>筋肉へ届く指令を追う ｜ ALS 研究ノート 03</title>
+<style>
+:root{--ink:#102c40;--teal:#006d67;--blue:#3656a3;--rust:#a54321;--quiet:#445f70;--rule:#d5e1e3;--pale:#e3f4ee;--bg:#f2f6f5;--mono:Consolas,"SFMono-Regular",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Yu Gothic UI","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;line-height:1.8;font-size:16px;font-feature-settings:"palt" 1;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+header,footer{background:#112f41;color:#fff}
+.wrap,main{width:min(100% - 64px,1030px);margin:auto}
+.hero{display:grid;grid-template-columns:1.65fr 1fr;align-items:center;gap:1em;padding:48px 0 32px}
+.hero svg{width:100%;max-height:235px}
+.kicker,.id{letter-spacing:.12em;font:700 13px/1.4 var(--mono)}
+.kicker{color:#91e6ce}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(28px,3.65vw,44px);line-height:1.4;letter-spacing:.025em;margin:13px 0 15px}
+.lead{color:#dfecf1;font-size:17px;max-width:34em}
+nav{border-top:1px solid #406071;display:flex;flex-wrap:wrap;gap:12px 28px;padding:16px 0}
+nav a,footer a{color:#c0f0e2;font-weight:600}nav a{text-decoration:none;font-size:14px}
+nav a:hover{text-decoration:underline}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px}
+:focus-visible{outline:3px solid #c55d1a;outline-offset:4px}
+a:focus-visible{outline-color:#d48232}
+main{padding:26px 0 12px}
+.control.top{margin-top:0}#dayLabel{font-weight:650}.counts{background:#eff5fb;color:#234d68;padding:9px 14px;margin:15px 0;font-size:14px;border-radius:6px;font-weight:600}#simchart .endrow{margin:15px 0}#simchart .endrow:nth-child(2) .track span{background:repeating-linear-gradient(135deg,#a04621,#a04621 4px,#f4c6af 4px,#f4c6af 8px)}
+.disclaimer{font-size:14px;line-height:1.7;color:var(--quiet);margin:0 0 24px}
+section{background:white;margin-bottom:28px;border:1px solid var(--rule);border-radius:16px;padding:clamp(20px,3.3vw,40px);box-shadow:0 6px 21px #355a6411;scroll-margin-top:16px}
+h2{text-wrap:balance;font-size:clamp(21px,2.35vw,29px);line-height:1.45;margin:8px 0 12px}
+h3{font-size:17px;line-height:1.6;margin-bottom:8px}
+.id{color:var(--teal);display:flex;gap:12px;align-items:center}
+.id:before{content:"";width:30px;height:3px;background:currentColor}
+p.intro{max-width:51em;margin-bottom:24px}
+p+p{margin-top:12px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(245px,.58fr);gap:36px;align-items:start}
+.plot{min-width:0}
+aside{background:#f0f6f5;padding:20px 22px;border-radius:12px;font-size:15px}
+aside b{color:var(--teal)}
+aside p+p{padding-top:13px;border-top:1px solid var(--rule)}
+.cap,.source,details,.minor{font-size:13px;color:var(--quiet);line-height:1.7}
+.cap{font-weight:600;margin-bottom:10px}
+.source{margin-top:24px;padding-top:14px;border-top:1px solid var(--rule)}
+details{margin-top:14px}
+summary{cursor:pointer;color:var(--teal);font-weight:700}
+details p{margin-top:8px}
+.control{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:16px}
+label{font-size:15px;font-weight:650}
+input[type=range]{width:100%;display:block;margin:4px 0;height:32px;accent-color:var(--teal);cursor:pointer}
+.ticks{display:flex;justify-content:space-between;gap:8px;color:var(--quiet);font-size:13px}
+output{font-weight:700;color:var(--teal)}
+.endrow{display:grid;grid-template-columns:135px 1fr 70px;align-items:center;column-gap:12px;margin:9px 0;font-size:15px;line-height:1.55}
+.endrow small{display:block;font-size:12px;color:var(--quiet)}
+.track{background:#e9f0ef;border-radius:4px;height:22px;overflow:hidden}
+.track span{display:block;height:100%;background:#447897;border-radius:4px}
+.endrow:last-child .track span{background:var(--teal)}
+.endrow:first-child .track span{background:#687c87}
+.endrow b{text-align:right;font-family:var(--mono);font-size:18px}
+.big{color:var(--teal);font-size:29px;font-weight:700;line-height:1.35;margin-bottom:8px}
+.big small{font-size:15px}
+.controls{display:inline-flex;gap:4px;flex-wrap:wrap}
+button{min-width:48px;min-height:38px;border:1px solid #b7c8cc;border-radius:8px;background:#fff;line-height:1.45;font-family:inherit;font-size:14px;font-weight:600;color:var(--ink);padding:7px 13px;cursor:pointer}
+button:hover{background:#eaf2ef}button[aria-pressed=true]{color:white;border-color:var(--teal);background:var(--teal)}
+#chart{width:100%;height:auto;display:block;overflow:visible;touch-action:pan-y;cursor:crosshair}
+#chart text{font:13px var(--mono);fill:var(--quiet)}
+.results{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+.results>div{padding:10px 10px 5px 0;border-top:3px solid currentColor;font:600 14px/1.5 var(--mono)}
+.results strong{display:block;font-size:clamp(19px,2.1vw,26px);line-height:1.35}
+.results>div:nth-child(1){color:var(--teal)}.results>div:nth-child(2){color:var(--blue);border-top-style:dashed}.results>div:nth-child(3){color:var(--rust);border-top-style:dotted}
+.hint{font-weight:650;padding:12px 16px;margin-top:16px;background:var(--pale);border-radius:8px;color:#114d4a;font-size:15px}
+.rust{color:var(--rust)}
+table{font-size:15px;text-align:right;border-collapse:collapse;width:100%;margin-top:14px}
+th:first-child,td:first-child{text-align:left}
+td,th{padding:10px 7px;border-bottom:1px solid var(--rule)}
+td{font:600 17px var(--mono)}
+thead th{font-size:13px;color:var(--quiet);background:#f0f5f7}
+.seq{display:grid;grid-template-columns:repeat(24,1fr);height:164px;border-bottom:1px solid #8aa6ac;gap:clamp(2px,.35vw,5px);align-items:end;margin:16px 0 34px}
+.cell{align-self:end;position:relative;background:#4e879e;border-radius:3px 3px 0 0}
+.cell:after{white-space:nowrap;content:attr(data-order);position:absolute;left:50%;top:100%;transform:translateX(-50%);font:12px/2 var(--mono)}
+.cell.zero{outline:2px solid var(--rust);outline-offset:-2px;background:#fff5ec;color:var(--rust);height:5px}
+.cell.sel{box-shadow:0 0 0 2px var(--ink);background:#008274;font-weight:700}
+.cell.zero.sel{background:var(--rust);box-shadow:0 0 0 2px var(--rust)}
+#motionInfo{margin-top:12px;font-size:16px}
+footer .wrap{padding:32px 0 38px;font-size:14px;line-height:1.8;color:#d0e1e6}
+footer h2{color:white;font-size:22px}
+footer p{max-width:55em}
+.dotbox{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:clamp(2px,.4vw,6px);margin:8px 0 18px}.dotbox i{aspect-ratio:1;border:1px solid #9facb2;border-radius:50%;background:#eef1f3}.dotbox .solid{background:var(--teal);border-color:var(--teal)}#coverage .minor{font-size:14px;line-height:1.75;color:var(--quiet)}.measureRow{display:flex;gap:0 10px;flex-wrap:wrap;justify-content:space-between;align-items:baseline;margin-top:8px}.measureRow strong{font:700 17px/1.4 var(--mono);color:var(--teal)}#coverage .cap{margin-top:20px}
+@media(max-width:820px){
+.cols{grid-template-columns:1fr;gap:20px}.wrap,main{width:min(100% - 32px,670px)}
+.hero{grid-template-columns:1fr;padding:32px 0 22px}.hero svg{display:none}
+section{padding:24px}nav{gap:8px 20px;display:grid;grid-template-columns:1fr 1fr}.lead{font-size:16px}
+}
+@media(max-width:500px){
+body{font-size:15px}.wrap,main{width:calc(100% - 24px)}.hero,nav,footer .wrap{padding-left:6px;padding-right:6px}
+section{padding:19px 15px;border-radius:11px;margin-bottom:16px}.id{font-size:12px;letter-spacing:.05em}.hero h1{font-size:clamp(24px,7vw,30px)}
+.endrow{grid-template-columns:112px 1fr 55px;column-gap:8px;font-size:14px}.endrow b{font-size:15px}
+.results{gap:8px}.results>div{padding-right:0}.seq{height:122px}.cell:after{font-size:11px}.cell:nth-child(odd):not(:first-child):after{display:none}
+#chart text{font-size:16px}aside{padding:16px}
+td,th{padding:9px 4px}td{font-size:15px}thead th{font-size:12px}
+button{padding:7px 10px}.cap,.source,details,.minor{font-size:13px}
+}
+@media print{
+body{background:white;font-size:11pt}.wrap,main{width:100%}nav,.hero svg,input,button,.ticks{display:none!important}
+header,footer{background:white}.hero,footer .wrap{display:block;padding:0 0 18px}.hero *,.wrap *{color:var(--ink)!important}
+section{break-inside:avoid;padding:10pt;box-shadow:none;margin-bottom:16pt}
+*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="hero"><div>
+<div class="kicker">ALS　/　RESEARCH NOTE 03　·　2026.12.23</div>
+<h1>筋肉へ届く指令を追う</h1>
+<p class="lead">コップを持ち上げる。置いて、もう一度持ち上げる。その動きのどこまでを、ALS研究の公開データで確かめられるだろう。</p>
+</div>
+<svg viewBox="0 0 380 208" aria-hidden="true">
+<g fill="none" stroke-linecap="round">
+<path stroke="#447589" stroke-width="54" d="M52 163H339"/>
+<path stroke="#7fbfc3" stroke-width="1.7" d="M34 149H355 M28 161H363 M30 173H358 M45 185H345"/>
+<path stroke="#98cbc9" stroke-width="42" stroke-dasharray="2 11" opacity=".36" d="M55 163H341"/>
+<path stroke="#92e4cb" stroke-width="8" d="M60 13C79 52 139 22 182 55S161 80 136 99 M181 56Q202 80 213 100 M179 53C208 69 277 57 287 99"/>
+<path stroke="#c5f5df" stroke-width="2" d="M59 10C79 49 140 18 185 53"/>
+<path stroke="#ffb681" stroke-width="5" d="M111 128l4 7 4-7m13 0 4 7 4-7m13 0 4 7 4-7m25 0 4 7 4-7m14 0 4 7 4-7m14 0 4 7 4-7m23 0 4 7 4-7m13 0 4 7 4-7m13 0 4 7 4-7"/>
+</g>
+<g fill="#92e4cb"><ellipse cx="135" cy="99" rx="26" ry="11"/><ellipse cx="212" cy="99" rx="26" ry="11"/><ellipse cx="287" cy="99" rx="26" ry="11"/></g>
+<g fill="#fff5da"><circle cx="123" cy="117" r="3"/><circle cx="138" cy="121" r="3"/><circle cx="156" cy="115" r="3"/><circle cx="204" cy="117" r="3"/><circle cx="220" cy="121" r="3"/><circle cx="279" cy="117" r="3"/><circle cx="302" cy="119" r="3"/></g>
+</svg></div>
+<nav aria-label="研究ごとに移動"><a href="#activity">01　動いた回数</a><a href="#structure">02　受け取り口</a><a href="#time">03　信号の時間</a><a href="#control">04　自発運動</a><a href="#repeat">05　反復する動き</a><a href="#coverage">06　ヒトの脊髄</a></nav>
+</div></header>
+<main>
+<p class="disclaimer">公開論文の図・波形・映像を独自に再集計した、未査読の探索的研究です。各研究の試料や測定条件は異なります。個人の治療判断や薬の有効性・安全性の評価には使えません。</p>
+<noscript>図を表示するには、JavaScriptを有効にしてこのファイルを開いてください。原著へのリンクと解説はそのまま読めます。</noscript>
+<section id="activity">
+<div class="id">01　/　FUS R244RR　·　筋管の自発収縮</div>
+<h2>動きがゼロの記録だけを変えたら</h2>
+<p class="intro">運動神経にFUSの変異がある群と、変異を修正した群で筋管の動きを比べます。原表の1行には2分間の記録が4欄あります。変異群のゼロの欄を、同日に記録された最大の回数で埋めると、差はどこまで縮むでしょう。</p>
+<div class="cols">
+<div class="plot">
+<div class="control top"><span id="dayLabel">筋の培養日</span><div class="controls" role="group" aria-labelledby="dayLabel"><button data-day="45" aria-pressed="false">45日</button><button data-day="49" aria-pressed="true">49日</button><button data-day="51" aria-pressed="false">51日</button></div></div>
+<div class="counts" id="activeCount"></div>
+<div class="cap" id="rangeCap">1行あたりの平均収縮回数（回/分）</div>
+<div id="simchart"></div>
+<div class="control"><label for="cutoff">置き換える対象の範囲</label><output for="cutoff" id="cutRange"></output></div>
+<input id="cutoff" type="range" min="0" max="4" step="1" value="0">
+<div class="ticks"><span>ゼロだけ</span><span>2分で4回以下まで</span></div>
+<div class="hint" id="resultFill" aria-live="polite"></div>
+</div>
+<aside>
+<h3>動きがあっても回数は違う</h3>
+<p>49日目、変異群で動いた記録は<b>76欄のうち69欄</b>。修正群は68欄でした。それでも、動きがあった欄の平均は毎分約6.49回と12.63回です。</p>
+<p>49日目はゼロだけを埋めても差が残ります。51日目は同じ仮定で修正群を超え得ます。</p>
+<p><b>置換は計算上の仮定です。</b> 治療したときの変化や、患者さんの回復量を予測する図ではありません。</p>
+</aside>
+</div>
+<details><summary>4欄の合計と神経の指令の違い</summary><p>各行の4欄を足し、記録時間の2分で割り、群ごとに平均しました。45日は各群16行、49・51日は各群19行です。筋だけの別群は56行で全てゼロ。1欄は1本の筋線維や1つの運動単位を意味しません。同時に動く部分を重ねて数え得るため、独立した指令の回数も分かりません。</p>
+<p id="fillDetail"></p></details>
+<div class="source"><a href="https://doi.org/10.1093/narmme/ugaf005" target="_blank" rel="noreferrer">von Kügelgenら（2025）図5C・補足表S5 ↗</a>　<a href="https://doi.org/10.6084/m9.figshare.28418357.v1" target="_blank" rel="noreferrer">集計ファイル ↗</a>　以下のFUS研究とは別の細胞と変異です。</div>
+</section>
+<section id="structure">
+<div class="id">02　/　FUS　·　終板の形</div>
+<h2>神経と筋肉、どちらの変異を修正したか</h2>
+<p class="intro">筋肉が神経の信号を受け取る場所を「終板」と呼びます。FUS変異のある患者由来の細胞と、変異を修正した細胞を使い、神経と筋肉を4通りに組み合わせた実験です。</p>
+<div class="cols">
+<div class="plot">
+<div class="cap" id="unit">最も未熟な「散在型」を除いた終板の推定割合</div>
+<div id="endbars"></div>
+<div class="control"><label for="weight">中間の「整列型」を数える重み</label><output for="weight" id="w"></output></div>
+<input type="range" id="weight" min="0" max="100" step="5" value="100">
+<div class="ticks"><span>0　密集型・複雑型のみ</span><span>1　整列型を全て含む</span></div>
+<div class="hint" id="gap" aria-live="polite"></div>
+</div>
+<aside><h3>どれを数えても残る差</h3>
+<p>重みを左端から右端まで変えても、<b>両方を修正した組み合わせが最も高い</b>ままです。</p>
+<p>別々に作った各3培養の比較です。終板の数から、力の回復量や治療の相乗効果は求められません。変異を直すことと、FUS全体を減らすことも異なります。</p></aside>
+</div>
+<details><summary>計算と読み取り誤差</summary><p>100 − 散在型の割合 −（1 − 重み）× 整列型の割合。中間の重みでは100点満点の仮の指標です。原図の合計は100%に届きません。下2区分から引いた概算で、上側の印字を直接読むと図の順に約0.5、4、9、44%です。各表示に±1ポイントのずれを許した場合、両方修正と高い方の片側修正との差は全範囲で約30ポイント以上です。培養間のばらつきは含みません。</p></details>
+<div class="source"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6858880/" target="_blank" rel="noreferrer">Picchiarelliら（2019）図6e・補足表4 ↗</a>　同じ遺伝的背景のFUS1とCNTL3。次の研究のFUS-1とは別の細胞株です。</div>
+</section>
+<section id="time">
+<div class="id">03　/　FUS　·　筋のカルシウム</div>
+<h2>10秒と60秒で変わる見え方</h2>
+<p class="intro">患者由来の運動神経と健康な人由来の筋管を使い、神経を1回刺激した実験です。神経のSLITRK2を減らす目的の処置をした群から、対照処置群の値を引きました。</p>
+<div class="cols">
+<div class="plot">
+<div class="cap">蛍光の群差（F/F₀）　横軸は刺激後の集計時間（秒、概算）</div>
+<svg id="chart" viewBox="0 0 510 253" role="img" aria-label="刺激後の集計時間と系統別の群差。選択した時点の値はグラフ下に表示"></svg>
+<div class="results" id="results" aria-live="polite"></div>
+<div class="control"><label for="duration">刺激からどこまでを平均するか</label><output for="duration" id="seconds"></output></div>
+<input id="duration" type="range" min="1" max="60" value="10">
+<div class="ticks"><span>1秒</span><span>60秒</span></div>
+<div class="control"><div class="controls" role="group" aria-label="記録をまとめる方法"><button id="mean" aria-pressed="true">平均値</button><button id="median" aria-pressed="false">中央値</button></div>
+<div class="controls"><button id="ten">10秒</button><button id="sixty">60秒</button></div></div>
+<div class="hint" id="timeHint"></div>
+</div>
+<aside><h3>一瞬と、もう一度の違い</h3>
+<p>公開表の整数秒で群平均を比べると、最初の10秒は3系統で正です。FUS-3は16秒で負に変わり、60秒でも負です。中央値では14秒で負になります。</p>
+<p><b>途中で筋肉が疲れたとは判断できません。</b> 正常に緩んでも信号は下がります。もう一度力を出せるかを確かめるには、次の指令に対する応答と力の記録が要ります。</p></aside>
+</div>
+<details><summary>選ばれた筋束と集計の単位</summary>
+<p>刺激に応答する筋束から選ばれた領域です。公開69列のうち、対照処置と標的処置の21列ずつを比較。系統順に各群9、6、6列です。未処置27列はこの図に含めていません。各列で刺激前60秒の平均を引き、刺激後の指定時間内の平均を求め、系統・群ごとに平均値か中央値でまとめます。選択した秒の瞬間値ではありません。</p>
+<p>初期から処置した別々の培養を比べています。蛍光の差から、収縮力・神経支配を取り戻した筋の割合・患者での効果は分かりません。</p></details>
+<div class="source"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13759529/" target="_blank" rel="noreferrer">de Jonghら（2026）図9F ↗</a>　原著のグラフとは集計範囲が異なります。</div>
+</section>
+<section id="control">
+<div class="id">04　/　C9orf72　·　自発収縮と刺激中の収縮</div>
+<h2>上乗せが増えても、回数が減る例</h2>
+<p class="intro">患者由来の神経と筋肉を含む立体組織の別研究です。処置した群と溶媒対照群の差を、刺激の前と刺激中に分けました。AとBが正なら処置群の回数が多いことを表します。B−Aは刺激による上乗せの群差です。</p>
+<div class="cols">
+<div class="plot">
+<div class="control"><label id="tlabel">原図の処置条件</label><div class="controls" role="group" aria-labelledby="tlabel"><button data-c="1" aria-pressed="false">第1</button><button data-c="2" aria-pressed="true">第2</button><button data-c="3" aria-pressed="false">第3</button></div></div>
+<table><caption class="cap" id="ccap">群差の概算（回/分）</caption><thead><tr><th scope="col">期間</th><th scope="col">自発 A</th><th scope="col">刺激中 B</th><th scope="col">上乗せ B−A</th></tr></thead>
+<tbody id="ctable"></tbody></table>
+<p class="minor">Aは薬剤などへの曝露後、Glu刺激を加える前の測定です。差は丸める前の値で計算しました。</p>
+<div class="hint" id="ctext" aria-live="polite"></div></div>
+<aside><h3>基準の動きも変わる</h3><p>第2条件の5日では、自発収縮の減少が刺激中の減少を上回るため、<b>引き算した値だけが正</b>になります。18時間と5日の群で同じ個体を追うこともできません。</p><p>回数には同時に動いた複数の場所も含みます。収縮評価時に自発的に動かない標本を除いており、どの程度の力が戻ったかは分かりません。</p></aside>
+</div>
+<div class="source"><a href="https://doi.org/10.1016/j.celrep.2024.113892" target="_blank" rel="noreferrer">Gaoら（2024）図5H〜K ↗</a>　各条件はGSK2606414を用いた原図の左からの順。棒の高さの読取値です。Gluは原図の表記に合わせました。</div>
+</section>
+<section id="repeat">
+<div class="id">05　/　ヒト由来の神経筋モデル</div>
+<h2>24回の合図を、1回ずつ見比べる</h2>
+<p class="intro">ALS患者1人由来の運動神経と、別のヒトiPS細胞系統から作った筋組織を組み合わせた別の研究です。未処置の代表映像で、青い枠が表示されるたびに、筋組織を支える柱の輪郭がどれほど動いたかを測りました。</p>
+<div class="cols">
+<div class="plot">
+<div class="cap">合図ごとの輪郭位置の変化（ピクセル）　最大6.5</div>
+<div class="seq" id="seq" role="img" aria-label="24回のうち14、24回目に測定精度内で輪郭の変化がゼロ"></div>
+<div class="control"><label for="cue">青枠の表示順</label><output for="cue" id="cueNum"></output></div>
+<input type="range" id="cue" min="1" max="24" value="14">
+<div class="controls"><button id="prev">前へ</button><button id="next">次へ</button><button id="to14">14回目</button><button id="to24">24回目</button></div>
+<div class="hint" id="motionInfo" aria-live="polite"></div>
+</div>
+<aside><h3>前後の動きも見る</h3><p>13回目、14回目、15回目は順に約2.5、0、4.5ピクセルです。切り出し範囲や測り方を変えた36通りで、14・24回目が最小でした。</p><p><b>輪郭変化が見えない理由は特定できません。</b> 表示と刺激のずれ、解像度などの影響も残ります。映像1本から治療効果や失敗率は推定できません。</p></aside>
+</div>
+<div class="source"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6179377/" target="_blank" rel="noreferrer">Osakiら（2018）動画S4 ↗</a>　ピクセル単位での独自の観察です。原著の力測定とは別の指標です。</div>
+</section>
+<section id="coverage">
+<div class="id">06　/　ヒトの脊髄　·　単一運動神経細胞</div>
+<h2>補給に関わるタンパク質を、どこまで測れたか</h2>
+<p class="intro">筋肉に指令を伝えるアセチルコリン。その原料を取り込むのがCHT、合成するのがChATです。FUSの培養モデルで気になったこの2つを、別の研究で死後の脊髄から選ばれた100細胞について調べました。</p>
+<div class="cols"><div class="plot">
+<div class="controls" role="group" aria-label="数値のある細胞を数える対象">
+<button data-protein="CHT" aria-pressed="false">CHT</button>
+<button data-protein="ChAT" aria-pressed="false">ChAT</button>
+<button data-protein="both" aria-pressed="true">両方そろう</button>
+</div>
+<div class="cap">1点は1細胞。色付きは数値あり、白抜きは欠測を含む。</div>
+<div class="measureRow">対照　2人由来<strong id="nCTL"></strong></div><div class="dotbox" id="dotsCTL" aria-hidden="true"></div>
+<div class="measureRow">ALS　3人由来<strong id="nALS"></strong></div><div class="dotbox" id="dotsALS" aria-hidden="true"></div>
+<div class="hint" id="measureHint" aria-live="polite"></div>
+</div><aside><h3>空欄が多いのはなぜか</h3>
+<p>この2種以外でも、1細胞あたり数値のあるタンパク質は対照が平均1,946種類、ALSは1,637種類。測定条件や細胞の状態に左右されます。</p>
+<p>CHT量の差は原著で統計的に確認されていません（p＝0.133）。<b>測れた割合から、輸送能力の低下率は計算できません。</b></p>
+</aside></div>
+<div class="source"><a href="https://doi.org/10.1016/j.celrep.2023.113636" target="_blank" rel="noreferrer">Guiseら（2024）補足表S2・S5 ↗</a>　点は数を表すために並べたものです。個々の点は選択間で対応しません。FUS型に限った研究ではありません。</div>
+</section>
+</main>
+<footer><div class="wrap">
+<h2>治療研究で最後に確かめたいこと</h2>
+<p>FUSへの介入後も弱さが残る場合、神経の指令、筋の受け取り、筋そのものの力のどこに問題が残るか。失われた力が戻り、力を抜いた後の次の指令にも応えられ、運動神経と接点が保たれるか。これらを同じ条件で確かめる必要があります。</p>
+<p>本ページはオフラインで動作します。外部リンクを開くと原著・公開リポジトリへ移動します。</p>
+<p><a href="https://github.com/YONABO29/als-transport-model/blob/main/JUNCTION.md" target="_blank" rel="noreferrer">仮説と限界 ↗</a>　　<a href="https://github.com/YONABO29/als-transport-model/blob/main/ACTIVITY.md" target="_blank" rel="noreferrer">動きと分子を結ぶ仮説 ↗</a>　　<a href="https://github.com/YONABO29/als-transport-model/blob/main/JUNCTION_METHODS.md" target="_blank" rel="noreferrer">出典・計算方法 ↗</a>　　<a href="#activity">冒頭の図へ ↑</a></p>
+</div></footer>
+<script type="application/json" id="data">__RESEARCH_DATA__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), D=JSON.parse($('data').textContent);
+const set=(id,x)=>{$(id).textContent=x};
+const signed=(x,n=3)=>Math.abs(x)<.5/10**n?(n===2?"約0":"0.000"):(x>0?"+":"−")+Math.abs(x).toFixed(n);
+const pct=x=>Number(x.toFixed(2)).toString();
+const listen=(id,fn)=>{$(id).addEventListener('input',fn);fn()};
+const put=(id,x)=>{$(id).value=x;$(id).dispatchEvent(new Event('input'))};
+let day="49";
+function updateFill(){
+ const l=D.activity[day], x=l.FUSR244RR, y=l.Isogenic, c=l.comparisons, t=+$('cutoff').value, z=c.replace_with_day_max[t];
+ const gap=z.remaining_control_gap_per_min;
+ const labels=['変異株の記録','計算上の置換後','修正株の記録'];
+ const vals=[x.sum_per_min,z.filled_rate_per_min,y.sum_per_min];
+ set('activeCount',day+'日目　動きのある欄は変異株 '+x.positive_bins+' / '+x.bins+'、修正株 '+y.positive_bins+' / '+y.bins);
+ set('rangeCap','1行あたりの平均収縮回数（回/分）　横軸 0〜100');
+ $('simchart').innerHTML=vals.map((n,i)=>'<div class="endrow"><span>'+labels[i]+'</span><div class="track"><span style="width:'+n+'%"></span></div><b>'+n.toFixed(2)+'</b></div>').join('');
+ set('cutRange',t===0?'ゼロだけ':'2分で'+t+'回以下');
+ set('resultFill',z.altered_bins+'欄を同日の最大値（2分で'+c.cap_count_in_two_minutes+'回）に置き換えると、修正株の平均を毎分約'+Math.abs(gap).toFixed(2)+'回'+(gap>0?'下回ります。':'上回ります。'));
+ set('fillDetail','元の変異株は合計'+x.total_count+'回、修正株は'+y.total_count+'回。この差をゼロの欄だけで埋めるには、1欄あたり2分間で平均'+c.needed_mean_count_per_zero_in_two_minutes.toFixed(2)+'回が必要です。同日の最大値を上限とする仮定を外せば結果は変わります。');
+}
+document.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{
+ day=b.dataset.day;
+ document.querySelectorAll('[data-day]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.day===day)));
+ updateFill();
+});
+listen('cutoff',updateFill);
+
+const names=['両方に変異あり','神経だけ修正','筋肉だけ修正','両方を修正'];
+$('endbars').innerHTML=D.endplates.map((r,i)=>'<div class="endrow"><span>'+names[i]+'<small>終板 '+r.endplates+' 個</small></span><div class="track"><span id="bar'+i+'"></span></div><b id="value'+i+'"></b></div>').join('');
+listen('weight',()=>{
+ const w=$('weight').value/100, weighted=w!==0&&w!==1;
+ set('w',w.toFixed(2));
+ set('unit',weighted?'重みを付けた形の指標（100点満点）':w===1?'散在型を除いた終板の推定割合':'密集型・複雑型に限った推定割合');
+ const vals=D.endplates.map((r,i)=>{
+  const a=100-r.diffuse_label-(1-w)*r.aligned_label;
+  $('bar'+i).style.width=a+'%';
+  set('value'+i,pct(a)+(weighted?'':'%'));
+  return a;
+ });
+ set('gap','両方を修正した群と、片側だけを修正した2群のうち高い方との差は約'+pct(vals[3]-Math.max(vals[1],vals[2]))+(weighted?'点':'ポイント')+'です。');
+});
+let method='mean';
+const colors=['#006d67','#3656a3','#a54321'], patterns=['none','10 5','2 5'];
+const X=s=>54+(s-1)/59*442,Y=v=>13+(.45-v)/.75*205;
+function draw(){
+ const dur=+($('duration').value), row=D.calcium[dur-1][method];
+ const word=method==='mean'?'平均値':'中央値';
+ set('seconds',dur+' 秒');
+ let str='';
+ for(let t=-2;t<=4;t++){
+  const v=t/10,y=Y(v);
+  str+='<path d="M54 '+y+' H496" stroke="'+(t===0?'#7596a6':'#d7e5e7')+'" stroke-width="'+(t===0?1.6:1)+'"/><text text-anchor="end" x="43" y="'+(y+5)+'">'+(t===0?'0':signed(v,1))+'</text>';
+ }
+ for(const s of [1,10,20,30,40,50,60]){
+  str+='<text x="'+X(s)+'" y="239" text-anchor="middle">'+s+'</text>';
+ }
+ str+='<path d="M'+X(dur)+' 9 V220" stroke="#526b7d" stroke-width="1.4" stroke-dasharray="4 3"/>';
+ for(let i=0;i<3;i++){
+  const path=D.calcium.map(v=>X(v.duration).toFixed(2)+','+Y(v[method][i]).toFixed(2)).join(' ');
+  str+='<polyline points="'+path+'" stroke="'+colors[i]+'" fill="none" stroke-width="3" stroke-dasharray="'+patterns[i]+'" stroke-linecap="round" stroke-linejoin="round"/>';
+ }
+ for(let i=0;i<3;i++){
+  str+='<circle cx="'+X(dur)+'" cy="'+Y(row[i])+'" r="5.2" fill="'+colors[i]+'" stroke="white" stroke-width="1.7"/>';
+ }
+ $('chart').innerHTML=str;
+ $('results').innerHTML=row.map((a,i)=>'<div>FUS-'+(i+1)+'<strong>'+signed(a)+'</strong></div>').join('');
+ set('timeHint','最初の'+dur+'秒を使い、各群を'+word+'で比較。3系統を均等に扱った差は '+signed(row.reduce((a,b)=>a+b,0)/3)+' です。');
+}
+['mean','median'].forEach(k=>$(k).onclick=()=>{
+ method=k;for(const z of ['mean','median']) $(z).setAttribute('aria-pressed',String(method===z));draw();
+});
+$('ten').onclick=()=>put('duration',10);
+$('sixty').onclick=()=>put('duration',60);
+$('chart').onclick=e=>{
+ const b=$('chart').getBoundingClientRect();
+ put('duration',Math.round(1+((e.clientX-b.left)/b.width*510-54)/442*59));
+};
+listen('duration',draw);
+function compare(c){
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.c===c)));
+ const rows=D.c9.filter(r=>r.group==='G6414_'+c);
+ set('ccap','第'+c+'条件の群差の概算（回/分）');
+ $('ctable').innerHTML=rows.map(r=>'<tr><th scope="row">'+(r.duration==='18h'?'18時間':'5日')+'</th>'+[r.baseline_minus_vehicle_est,r.glu_minus_vehicle_est,r.increment_minus_vehicle_increment_est].map(x=>'<td class="'+(x<-.005?'rust':'')+'">'+signed(x,2)+'</td>').join('')+'</tr>').join('');
+ set('ctext',['18時間での差の大部分は、自発収縮の差と重なります。','5日では、刺激中の回数が対照より少なく、上乗せは対照より大きくなります。','18時間での刺激中の差はほぼゼロです。5日では自発・刺激中とも対照を下回ります。'][c-1]);
+}
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>compare(+b.dataset.c));compare(2);
+$('seq').innerHTML=D.markers.map((r,i)=>'<div data-order="'+(i+1)+'" class="cell'+(r.edge_change_px===0?' zero':'')+'" '+(r.edge_change_px>0?'style="height:'+100*r.edge_change_px/7+'%"':'')+'></div>').join('');
+$('prev').onclick=()=>put('cue',+$('cue').value-1);
+$('next').onclick=()=>put('cue',+$('cue').value+1);
+$('to14').onclick=()=>put('cue',14);
+$('to24').onclick=()=>put('cue',24);
+listen('cue',()=>{
+ const n=+$('cue').value,r=D.markers[n-1];
+ set('cueNum',n+' / 24');
+ document.querySelectorAll('.cell').forEach((c,i)=>c.classList.toggle('sel',i===n-1));
+ $('prev').disabled=n===1;$('next').disabled=n===24;
+ set('motionInfo',n+'回目（映像の'+r.time_s.toFixed(2)+'秒）　'+(r.edge_change_px===0?'測定精度内で 0':'約 '+r.edge_change_px.toFixed(1))+' ピクセル');
+});
+function showCoverage(key){
+ const paired=key==='both';
+ document.querySelectorAll('[data-protein]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.protein===key)));
+ const ns=['CTL','ALS'].map(k=>{
+  const block=D.coverage[k].all, n=block[key], total=block.cells;
+  set('n'+k,n+' / '+total+'　'+pct(100*n/total)+'%');
+  $('dots'+k).innerHTML='<i class="solid"></i>'.repeat(n)+'<i></i>'.repeat(total-n);
+  return n;
+ });
+ set('measureHint',(paired?'両方の値がそろう':key+'の値がある')+'細胞は、対照で'+ns[0]+'個、ALSで'+ns[1]+'個。'+(paired?'この細胞だけの比較には選択の偏りがあります。':'欠測値にゼロは入れていません。'));
+}
+document.querySelectorAll('[data-protein]').forEach(b=>b.onclick=()=>showCoverage(b.dataset.protein));
+showCoverage('both');
+</script>
+</body>
+</html>

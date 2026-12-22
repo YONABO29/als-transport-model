@@ -1,0 +1,219 @@
+{
+  "bars": {
+    "6d": [
+      {
+        "aligned_label": 15,
+        "cultures": 3,
+        "dense_or_complex_by_complement": 73,
+        "dense_or_complex_raster": 72.86585366,
+        "diffuse_label": 12,
+        "endplates": 99,
+        "muscle": "CNTL1",
+        "neuron": "CNTL1",
+        "non_diffuse": 88,
+        "non_diffuse_raster": 88.1097561
+      },
+      {
+        "aligned_label": 50,
+        "cultures": 3,
+        "dense_or_complex_by_complement": 34,
+        "dense_or_complex_raster": 33.84146341,
+        "diffuse_label": 16,
+        "endplates": 74,
+        "muscle": "CNTL1",
+        "neuron": "FUS1",
+        "non_diffuse": 84,
+        "non_diffuse_raster": 83.84146341
+      },
+      {
+        "aligned_label": 18,
+        "cultures": 3,
+        "dense_or_complex_by_complement": 32,
+        "dense_or_complex_raster": 32.31707317,
+        "diffuse_label": 50,
+        "endplates": 226,
+        "muscle": "FUS1",
+        "neuron": "CNTL1",
+        "non_diffuse": 50,
+        "non_diffuse_raster": 50.0
+      },
+      {
+        "aligned_label": 29,
+        "cultures": 3,
+        "dense_or_complex_by_complement": 2,
+        "dense_or_complex_raster": 1.981707317,
+        "diffuse_label": 69,
+        "endplates": 52,
+        "muscle": "FUS1",
+        "neuron": "FUS1",
+        "non_diffuse": 31,
+        "non_diffuse_raster": 30.79268293
+      },
+      {
+        "aligned_label": 6,
+        "cultures": 3,
+        "dense_or_complex_by_complement": 65,
+        "dense_or_complex_raster": 65.85365854,
+        "diffuse_label": 29,
+        "endplates": 35,
+        "muscle": "CNTL1",
+        "neuron": "FUS2",
+        "non_diffuse": 71,
+        "non_diffuse_raster": 71.64634146
+      },
+      {
+        "aligned_label": 16,
+        "cultures": 3,
+        "dense_or_complex_by_complement": 42,
+        "dense_or_complex_raster": 42.22560976,
+        "diffuse_label": 42,
+        "endplates": 19,
+        "muscle": "FUS2",
+        "neuron": "CNTL1",
+        "non_diffuse": 58,
+        "non_diffuse_raster": 57.92682927
+      },
+      {
+        "aligned_label": 23,
+        "cultures": 3,
+        "dense_or_complex_by_complement": 39,
+        "dense_or_complex_raster": 39.93902439,
+        "diffuse_label": 38,
+        "endplates": 93,
+        "muscle": "FUS2",
+        "neuron": "FUS2",
+        "non_diffuse": 62,
+        "non_diffuse_raster": 62.5
+      }
+    ],
+    "6e": [
+      {
+        "aligned_label": 30,
+        "all_displayed_sum": 99,
+        "cultures": 3,
+        "dense_or_complex_by_complement": 45,
+        "dense_or_complex_raster": 44.41087613,
+        "diffuse_label": 25,
+        "endplates": 273,
+        "muscle": "CNTL3",
+        "neuron": "CNTL3",
+        "non_diffuse": 75,
+        "non_diffuse_raster": 74.9244713,
+        "upper_printed_sum": 44
+      },
+      {
+        "aligned_label": 28,
+        "all_displayed_sum": 98,
+        "cultures": 3,
+        "dense_or_complex_by_complement": 11,
+        "dense_or_complex_raster": 9.365558912,
+        "diffuse_label": 61,
+        "endplates": 73,
+        "muscle": "CNTL3",
+        "neuron": "FUS1",
+        "non_diffuse": 39,
+        "non_diffuse_raster": 38.36858006,
+        "upper_printed_sum": 9
+      },
+      {
+        "aligned_label": 29,
+        "all_displayed_sum": 98,
+        "cultures": 3,
+        "dense_or_complex_by_complement": 6,
+        "dense_or_complex_raster": 4.531722054,
+        "diffuse_label": 65,
+        "endplates": 381,
+        "muscle": "FUS1",
+        "neuron": "CNTL3",
+        "non_diffuse": 35,
+        "non_diffuse_raster": 34.44108761,
+        "upper_printed_sum": 4
+      },
+      {
+        "aligned_label": 8,
+        "all_displayed_sum": 98.5,
+        "cultures": 3,
+        "dense_or_complex_by_complement": 2,
+        "dense_or_complex_raster": null,
+        "diffuse_label": 90,
+        "endplates": 285,
+        "muscle": "FUS1",
+        "neuron": "FUS1",
+        "non_diffuse": 10,
+        "non_diffuse_raster": 9.063444109,
+        "upper_printed_sum": 0.5
+      }
+    ]
+  },
+  "contrasts": {
+    "6d_FUS1": {
+      "dense_or_complex_by_complement": {
+        "additive_interaction_pp": 9,
+        "both_control": 73,
+        "both_minus_higher_mixed_pp": 39,
+        "both_mutant": 2,
+        "lower_gap_label_stress_pp": 35,
+        "only_muscle_control": 34,
+        "only_neuron_control": 32
+      },
+      "min_gap_under_any_aligned_weight_pp": 2,
+      "non_diffuse": {
+        "additive_interaction_pp": -15,
+        "both_control": 88,
+        "both_minus_higher_mixed_pp": 4,
+        "both_mutant": 31,
+        "lower_gap_label_stress_pp": 2,
+        "only_muscle_control": 84,
+        "only_neuron_control": 50
+      }
+    },
+    "6d_FUS2": {
+      "dense_or_complex_by_complement": {
+        "additive_interaction_pp": 5,
+        "both_control": 73,
+        "both_minus_higher_mixed_pp": 8,
+        "both_mutant": 39,
+        "lower_gap_label_stress_pp": 4,
+        "only_muscle_control": 65,
+        "only_neuron_control": 42
+      },
+      "min_gap_under_any_aligned_weight_pp": 4,
+      "non_diffuse": {
+        "additive_interaction_pp": 21,
+        "both_control": 88,
+        "both_minus_higher_mixed_pp": 17,
+        "both_mutant": 62,
+        "lower_gap_label_stress_pp": 15,
+        "only_muscle_control": 71,
+        "only_neuron_control": 58
+      }
+    },
+    "6e_FUS1": {
+      "dense_or_complex_by_complement": {
+        "additive_interaction_pp": 30,
+        "both_control": 45,
+        "both_minus_higher_mixed_pp": 34,
+        "both_mutant": 2,
+        "lower_gap_label_stress_pp": 30,
+        "only_muscle_control": 11,
+        "only_neuron_control": 6
+      },
+      "min_gap_under_any_aligned_weight_pp": 30,
+      "non_diffuse": {
+        "additive_interaction_pp": 11,
+        "both_control": 75,
+        "both_minus_higher_mixed_pp": 36,
+        "both_mutant": 10,
+        "lower_gap_label_stress_pp": 34,
+        "only_muscle_control": 39,
+        "only_neuron_control": 35
+      },
+      "upper_printed_gap_pp": 35
+    }
+  },
+  "source": [
+    "endplate",
+    "endplate_notes"
+  ],
+  "unit": "approximate percent of endplates"
+}

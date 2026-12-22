@@ -1,0 +1,163 @@
+{
+  "input_proteins": 3368,
+  "measurement_coverage": {
+    "ALS": {
+      "all": {
+        "CHT": 12,
+        "ChAT": 27,
+        "STMN2": 4,
+        "both": 4,
+        "both_donors": 3,
+        "cells": 75,
+        "conditional_median_signal_ratio": 0.4336934599,
+        "donors": 3,
+        "mean_other_recorded_rows": 1637.093333
+      },
+      "by_other_recorded_rows_lower_inclusive": {
+        "0": {
+          "CHT": 0,
+          "ChAT": 2,
+          "both": 0,
+          "both_donors": 0,
+          "cells": 6,
+          "conditional_median_signal_ratio": null,
+          "donors": 3
+        },
+        "1000": {
+          "CHT": 0,
+          "ChAT": 3,
+          "both": 0,
+          "both_donors": 0,
+          "cells": 13,
+          "conditional_median_signal_ratio": null,
+          "donors": 3
+        },
+        "1500": {
+          "CHT": 6,
+          "ChAT": 18,
+          "both": 1,
+          "both_donors": 1,
+          "cells": 48,
+          "conditional_median_signal_ratio": 0.3532712767,
+          "donors": 3
+        },
+        "2000": {
+          "CHT": 6,
+          "ChAT": 4,
+          "both": 3,
+          "both_donors": 2,
+          "cells": 8,
+          "conditional_median_signal_ratio": 0.5141156432,
+          "donors": 2
+        },
+        "2500": {
+          "CHT": 0,
+          "ChAT": 0,
+          "both": 0,
+          "both_donors": 0,
+          "cells": 0,
+          "conditional_median_signal_ratio": null,
+          "donors": 0
+        }
+      }
+    },
+    "CTL": {
+      "all": {
+        "CHT": 16,
+        "ChAT": 16,
+        "STMN2": 11,
+        "both": 15,
+        "both_donors": 2,
+        "cells": 25,
+        "conditional_median_signal_ratio": 0.4091633601,
+        "donors": 2,
+        "mean_other_recorded_rows": 1946.08
+      },
+      "by_other_recorded_rows_lower_inclusive": {
+        "0": {
+          "CHT": 0,
+          "ChAT": 0,
+          "both": 0,
+          "both_donors": 0,
+          "cells": 2,
+          "conditional_median_signal_ratio": null,
+          "donors": 1
+        },
+        "1000": {
+          "CHT": 1,
+          "ChAT": 1,
+          "both": 0,
+          "both_donors": 0,
+          "cells": 7,
+          "conditional_median_signal_ratio": null,
+          "donors": 2
+        },
+        "1500": {
+          "CHT": 0,
+          "ChAT": 0,
+          "both": 0,
+          "both_donors": 0,
+          "cells": 0,
+          "conditional_median_signal_ratio": null,
+          "donors": 0
+        },
+        "2000": {
+          "CHT": 8,
+          "ChAT": 8,
+          "both": 8,
+          "both_donors": 2,
+          "cells": 9,
+          "conditional_median_signal_ratio": 0.7056856214,
+          "donors": 2
+        },
+        "2500": {
+          "CHT": 7,
+          "ChAT": 7,
+          "both": 7,
+          "both_donors": 2,
+          "cells": 7,
+          "conditional_median_signal_ratio": 0.3187260109,
+          "donors": 2
+        }
+      }
+    }
+  },
+  "other_rows_with_same_CTL_count": {
+    "fewer_ALS_than_CHT": 20,
+    "median_ALS": 31,
+    "n": 141,
+    "same_ALS_as_CHT": 5
+  },
+  "published_ALS_vs_CTL": {
+    "CHAT": {
+      "BH_sig_as_listed": false,
+      "log2_FC": -0.07384282354,
+      "p_value": 0.2661023187
+    },
+    "SLC5A7": {
+      "BH_sig_as_listed": false,
+      "log2_FC": -0.657629226,
+      "p_value": 0.1333108731
+    },
+    "STMN2": {
+      "BH_sig_as_listed": false,
+      "log2_FC": 0.6806675088,
+      "p_value": 0.9138484381
+    }
+  },
+  "separate_iPSC_slope_screen": {
+    "SLC5A7": {
+      "in_fast_control": false,
+      "in_prognostic_overlap": false,
+      "in_slow_control": false,
+      "larger_abs_in_fast_slow": 23,
+      "neg_vs_pos_log2_FC": -7.792761,
+      "p_val_as_listed": 0.023297
+    },
+    "fast_control": 87,
+    "fast_slow": 84,
+    "prognostic_overlap": 41,
+    "shared_control": 21,
+    "slow_control": 180
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "fus": {
+    "name": "41467_2026_78419_MOESM11_ESM.xlsx",
+    "bytes": 4876456,
+    "sha256": "55de1948c1ae6bdb6dfeafc8aeea6dc93a40ec7ce077399aa7dbda4c94c614ae",
+    "article": "https://doi.org/10.1038/s41467-026-78419-7",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13759529.1/41467_2026_78419_MOESM11_ESM.xlsx",
+    "source": "de Jongh et al. 2026, Source Data"
+  },
+  "expression": {
+    "name": "41467_2025_59679_MOESM6_ESM.xlsx",
+    "bytes": 20623178,
+    "sha256": "e98f7191a01db1689520bfb63bf7bd24ab7befcba1205252ebda35fd80d24159",
+    "article": "https://doi.org/10.1038/s41467-025-59679-1",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12089458.1/41467_2025_59679_MOESM6_ESM.xlsx",
+    "source": "Schweingruber et al. 2025, Supplementary Data 4"
+  },
+  "organoids": {
+    "name": "gao_mmc4.pdf",
+    "bytes": 10432632,
+    "sha256": "e44e6fac7c3e5ebe32d8c2217880604acc6fe26e53294322780b3174ad10529d",
+    "article": "https://doi.org/10.1016/j.celrep.2024.113892",
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2211124724002201-mmc4.pdf",
+    "source": "Gao et al. 2024, Document S2, Figs. 2, 5, S3"
+  },
+  "s4": {
+    "name": "aat5847_Movie_S4.mp4",
+    "bytes": 6927192,
+    "sha256": "9a52c213670112cb60a67b21eb5664794fac67a8cd21643c015b7048399250d7",
+    "article": "https://doi.org/10.1126/sciadv.aat5847",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6179377.1/aat5847_Movie_S4.mp4",
+    "source": "Osaki et al. 2018, Movie S4"
+  },
+  "s5": {
+    "name": "aat5847_Movie_S5.mp4",
+    "bytes": 12750833,
+    "sha256": "c0bfa56d22af8b5cb445b44a629fe34764e0cfcf37f501c399dea7136c7e04e7",
+    "article": "https://doi.org/10.1126/sciadv.aat5847",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6179377.1/aat5847_Movie_S5.mp4",
+    "source": "Osaki et al. 2018, Movie S5"
+  },
+  "s6": {
+    "name": "aat5847_Movie_S6.mp4",
+    "bytes": 28606314,
+    "sha256": "bd6dfd80a2b67766099d1d7da9649238f5bbc34985591a9fa0c0d2b561e0dd35",
+    "article": "https://doi.org/10.1126/sciadv.aat5847",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6179377.1/aat5847_Movie_S6.mp4",
+    "source": "Osaki et al. 2018, Movie S6"
+  },
+  "local": {
+    "name": "41467_2021_27221_MOESM12_ESM.xlsx",
+    "bytes": 27798405,
+    "sha256": "451c069dd94aef0ff9c972ec472c403aabca77e6f625d95fbb202c677420937e",
+    "article": "https://doi.org/10.1038/s41467-021-27221-8",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8617040.1/41467_2021_27221_MOESM12_ESM.xlsx",
+    "source": "Altman et al. 2021, Source Data"
+  },
+  "evoked": {
+    "name": "41586_2026_11256_MOESM7_ESM.xlsx",
+    "bytes": 126052,
+    "sha256": "7a01e468d3eaf89a2af9bd0c3fb16434f815e3020033df771d9872799cba3eb7",
+    "article": "https://doi.org/10.1038/s41586-026-11256-2",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11256-2/MediaObjects/41586_2026_11256_MOESM7_ESM.xlsx",
+    "source": "Keuss et al. 2026, Fig. 4"
+  },
+  "spontaneous": {
+    "name": "41586_2026_11256_MOESM16_ESM.xlsx",
+    "bytes": 122004,
+    "sha256": "26a4f77575147fb30594d600d8636d52001e7d5a8fec6f4fdc55dbae26849564",
+    "article": "https://doi.org/10.1038/s41586-026-11256-2",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11256-2/MediaObjects/41586_2026_11256_MOESM16_ESM.xlsx",
+    "source": "Keuss et al. 2026, Extended Data Fig. 10"
+  },
+  "motor": {
+    "name": "seno_2.docx",
+    "bytes": 124234,
+    "sha256": "8fb7a465846f3df9720f2ecdcacf50be067872b20ae704a9ab3557246521952b",
+    "article": "https://doi.org/10.1016/j.nbd.2026.107610",
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0969996126003554-mmc2.docx",
+    "source": "Viteri et al. 2026, Supplement 2, Fig. 2 tables"
+  },
+  "endplate": {
+    "name": "PMC6858880.1.pdf",
+    "bytes": 3727738,
+    "sha256": "65c8883cc8c2eae25266886341a1b44d816bfae1b45d672f02df4ef19451ba06",
+    "article": "https://doi.org/10.1038/s41593-019-0498-9",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6858880.1/PMC6858880.1.pdf",
+    "source": "Picchiarelli et al. 2019, Fig. 6d,e"
+  },
+  "endplate_notes": {
+    "name": "EMS84086-supplement-Supplementary_Info_2.pdf",
+    "bytes": 582665,
+    "sha256": "12c20d35f72d27232d6c29b727666c9328a8fdba395e0912ecdad82947ef1157",
+    "article": "https://doi.org/10.1038/s41593-019-0498-9",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6858880.1/EMS84086-supplement-Supplementary_Info_2.pdf",
+    "source": "Picchiarelli et al. 2019, Supplementary Table 4, Fig. 6"
+  },
+  "activity": {
+    "name": "ugaf005_Supplemental_Files.zip",
+    "bytes": 12554664,
+    "sha256": "4024aab29ee6139ce42f4e1a1bc3e598ababde9001121411141f25f89bbabb2e",
+    "article": "https://doi.org/10.1093/narmme/ugaf005",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12429959.1/ugaf005_Supplemental_Files.zip",
+    "source": "von Kügelgen et al. 2025, Tables S5, S6 and S8"
+  },
+  "axonal": {
+    "name": "41467_2026_78419_MOESM4_ESM.xlsx",
+    "bytes": 5200774,
+    "sha256": "a06f341feea86449ad714f9ccf624cc74bb1683caf501c51c6992741f2a8bbae",
+    "article": "https://doi.org/10.1038/s41467-026-78419-7",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13759529.1/41467_2026_78419_MOESM4_ESM.xlsx",
+    "source": "de Jongh et al. 2026, axonal RNA contrasts"
+  },
+  "hud": {
+    "name": "41467_2024_54004_MOESM8_ESM.xlsx",
+    "bytes": 79232,
+    "sha256": "20a15e7b2fc0f4cce9d20c04e614a68bb37246f32eb90aeb3546aa020f214162",
+    "article": "https://doi.org/10.1038/s41467-024-54004-8",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11544248.1/41467_2024_54004_MOESM8_ESM.xlsx",
+    "source": "Silvestri et al. 2024, Figs. 1E, 5C, 5D and S8B"
+  },
+  "musk": {
+    "name": "c9_26_mmc2.pdf",
+    "bytes": 25157496,
+    "sha256": "b78da1762c50e2d5c95798d0f5cf22b3e30da57a17d9b706f61f6703f94b8bd4",
+    "article": "https://doi.org/10.1016/j.ymthe.2026.07.002",
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S1525001626005678-mmc2.pdf",
+    "source": "Tan et al. 2026, Document S2, Figs. 3 and 7"
+  },
+  "full_protein": {
+    "name": "MS.full.results_noP525L.csv",
+    "bytes": 14376891,
+    "sha256": "bbe8bcd02c3894ac21cb7bd5a68388becd9579018e97f1debb88688c9f419971",
+    "article": "https://doi.org/10.1093/narmme/ugaf005",
+    "url": "https://ndownloader.figshare.com/files/52369199",
+    "source": "von Kügelgen et al. 2025, Figshare 28418357 v1, MS.full.results_noP525L.csv"
+  },
+  "twitch": {
+    "name": "MyoD.Twitch.Count.csv",
+    "bytes": 6819,
+    "sha256": "72c80d3a18eb5812afb58d3491e4e581d9a22ed6800130f13be8578e540b0ef1",
+    "article": "https://doi.org/10.1093/narmme/ugaf005",
+    "url": "https://ndownloader.figshare.com/files/52369205",
+    "source": "von Kügelgen et al. 2025, Figshare 28418357 v1, MyoD.Twitch.Count.csv"
+  },
+  "ldh": {
+    "name": "LDH_273_277.xlsx",
+    "bytes": 11482,
+    "sha256": "ffa9f5d6416094ac5b1012b81220d2e428440d3c613bb9810382ea1fb97cbd8d",
+    "article": "https://doi.org/10.1093/narmme/ugaf005",
+    "url": "https://ndownloader.figshare.com/files/52369208",
+    "source": "von Kügelgen et al. 2025, Figshare 28418357 v1, LDH_273_277.xlsx"
+  },
+  "motor_cells": {
+    "name": "NIHMS1961509-supplement-3.xlsx",
+    "bytes": 3284665,
+    "sha256": "cf9dae8aa456369956b36a25542352a13f68c2309c38c6e172d7877010d94bcf",
+    "article": "https://doi.org/10.1016/j.celrep.2023.113636",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10926001.1/NIHMS1961509-supplement-3.xlsx",
+    "source": "Guise et al. 2024, Table S2"
+  },
+  "motor_contrast": {
+    "name": "NIHMS1961509-supplement-6.xlsx",
+    "bytes": 690108,
+    "sha256": "1a0d8f75ff2c6bdbc6853077ba95c667adbbc85dc0ccda470afc81c98aef5aca",
+    "article": "https://doi.org/10.1016/j.celrep.2023.113636",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10926001.1/NIHMS1961509-supplement-6.xlsx",
+    "source": "Guise et al. 2024, Table S5"
+  },
+  "slope": {
+    "name": "ACN3-10-150-s002.xlsx",
+    "bytes": 63257,
+    "sha256": "b68e789ea743043c4f608b851c3fa7ac3d180553b9a09d116f5138e8df785479",
+    "article": "https://doi.org/10.1002/acn3.51697",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9930436.1/ACN3-10-150-s002.xlsx",
+    "source": "Huber et al. 2023, Table S2, ALSFRS-R Slope"
+  }
+}

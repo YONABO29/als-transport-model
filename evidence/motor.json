@@ -1,0 +1,644 @@
+{
+  "panels": {
+    "25": {
+      "final_minus_baseline": {
+        "Control-Vehicle": 0.0,
+        "TDP43-Senolytic": 0.0146,
+        "TDP43-Vehicle": 0.0042
+      },
+      "name": "Cranial MEP",
+      "reported_adjusted_p_for_pair": {
+        "Baseline": "0.9089",
+        "Final time point": "0.0032"
+      },
+      "reported_omnibus_interaction_p": "0.0046",
+      "statistic": "Mean",
+      "summary": {
+        "Baseline": {
+          "Control-Vehicle": {
+            "n": 21,
+            "sd": "0.0099",
+            "value": "0.0172"
+          },
+          "TDP43-Senolytic": {
+            "n": 20,
+            "sd": "0.0055",
+            "value": "0.0043"
+          },
+          "TDP43-Vehicle": {
+            "n": 19,
+            "sd": "0.0057",
+            "value": "0.0030"
+          }
+        },
+        "Final time point": {
+          "Control-Vehicle": {
+            "n": 17,
+            "sd": "0.0059",
+            "value": "0.0172"
+          },
+          "TDP43-Senolytic": {
+            "n": 15,
+            "sd": "0.0179",
+            "value": "0.0189"
+          },
+          "TDP43-Vehicle": {
+            "n": 14,
+            "sd": "0.0073",
+            "value": "0.0072"
+          }
+        }
+      },
+      "treated_minus_disease": {
+        "Baseline": 0.0013,
+        "Final time point": 0.0117
+      }
+    },
+    "26": {
+      "final_minus_baseline": {
+        "Control-Vehicle": 0.017,
+        "TDP43-Senolytic": 0.0524,
+        "TDP43-Vehicle": 0.0537
+      },
+      "name": "Cervical MEP",
+      "reported_adjusted_p_for_pair": {
+        "Baseline": "0.8202",
+        "Final time point": "0.8155"
+      },
+      "reported_omnibus_interaction_p": "0.0782",
+      "statistic": "Mean",
+      "summary": {
+        "Baseline": {
+          "Control-Vehicle": {
+            "n": 21,
+            "sd": "0.0199",
+            "value": "0.0550"
+          },
+          "TDP43-Senolytic": {
+            "n": 20,
+            "sd": "0.0341",
+            "value": "0.0379"
+          },
+          "TDP43-Vehicle": {
+            "n": 19,
+            "sd": "0.0254",
+            "value": "0.0454"
+          }
+        },
+        "Final time point": {
+          "Control-Vehicle": {
+            "n": 17,
+            "sd": "0.0258",
+            "value": "0.0720"
+          },
+          "TDP43-Senolytic": {
+            "n": 15,
+            "sd": "0.0487",
+            "value": "0.0903"
+          },
+          "TDP43-Vehicle": {
+            "n": 14,
+            "sd": "0.0703",
+            "value": "0.0991"
+          }
+        }
+      },
+      "treated_minus_disease": {
+        "Baseline": -0.0075,
+        "Final time point": -0.0088
+      }
+    },
+    "27": {
+      "final_minus_baseline": {
+        "Control-Vehicle": -4.18,
+        "TDP43-Senolytic": -3.3,
+        "TDP43-Vehicle": -11.52
+      },
+      "name": "CMAP",
+      "reported_adjusted_p_for_pair": {
+        "Baseline": "0.4828",
+        "Final time point": "0.0085"
+      },
+      "reported_omnibus_interaction_p": "0.2407",
+      "statistic": "Predicted Mean",
+      "summary": {
+        "Baseline": {
+          "Control-Vehicle": {
+            "n": 21,
+            "sd": "12.90",
+            "value": "89.58"
+          },
+          "TDP43-Senolytic": {
+            "n": 20,
+            "sd": "10.40",
+            "value": "58.48"
+          },
+          "TDP43-Vehicle": {
+            "n": 19,
+            "sd": "12.10",
+            "value": "54.48"
+          }
+        },
+        "Final time point": {
+          "Control-Vehicle": {
+            "n": 17,
+            "sd": "10.90",
+            "value": "85.40"
+          },
+          "TDP43-Senolytic": {
+            "n": 15,
+            "sd": "7.40",
+            "value": "55.18"
+          },
+          "TDP43-Vehicle": {
+            "n": 14,
+            "sd": "9.20",
+            "value": "42.96"
+          }
+        }
+      },
+      "treated_minus_disease": {
+        "Baseline": 4.0,
+        "Final time point": 12.22
+      }
+    },
+    "28": {
+      "final_minus_baseline": {
+        "Control-Vehicle": -17.0,
+        "TDP43-Senolytic": -12.6,
+        "TDP43-Vehicle": -51.5
+      },
+      "name": "SMUP",
+      "reported_adjusted_p_for_pair": {
+        "Baseline": "0.6860",
+        "Final time point": "0.0023"
+      },
+      "reported_omnibus_interaction_p": "0.0017",
+      "statistic": "Predicted Mean",
+      "summary": {
+        "Baseline": {
+          "Control-Vehicle": {
+            "n": 21,
+            "sd": "18.40",
+            "value": "206.70"
+          },
+          "TDP43-Senolytic": {
+            "n": 20,
+            "sd": "34.50",
+            "value": "225.50"
+          },
+          "TDP43-Vehicle": {
+            "n": 19,
+            "sd": "27.80",
+            "value": "232.20"
+          }
+        },
+        "Final time point": {
+          "Control-Vehicle": {
+            "n": 17,
+            "sd": "16.40",
+            "value": "189.70"
+          },
+          "TDP43-Senolytic": {
+            "n": 15,
+            "sd": "32.80",
+            "value": "212.90"
+          },
+          "TDP43-Vehicle": {
+            "n": 14,
+            "sd": "18.00",
+            "value": "180.70"
+          }
+        }
+      },
+      "treated_minus_disease": {
+        "Baseline": -6.7,
+        "Final time point": 32.2
+      }
+    },
+    "29": {
+      "final_minus_baseline": {
+        "Control-Vehicle": 1.9,
+        "TDP43-Senolytic": 65.5,
+        "TDP43-Vehicle": 18.7
+      },
+      "name": "MUNE",
+      "reported_adjusted_p_for_pair": {
+        "Baseline": "0.8365",
+        "Final time point": "0.0202"
+      },
+      "reported_omnibus_interaction_p": "0.0526",
+      "statistic": "Predicted Mean",
+      "summary": {
+        "Baseline": {
+          "Control-Vehicle": {
+            "n": 21,
+            "sd": "66.60",
+            "value": "434.90"
+          },
+          "TDP43-Senolytic": {
+            "n": 20,
+            "sd": "44.80",
+            "value": "249.20"
+          },
+          "TDP43-Vehicle": {
+            "n": 19,
+            "sd": "42.50",
+            "value": "238.90"
+          }
+        },
+        "Final time point": {
+          "Control-Vehicle": {
+            "n": 17,
+            "sd": "59.60",
+            "value": "436.80"
+          },
+          "TDP43-Senolytic": {
+            "n": 15,
+            "sd": "48.20",
+            "value": "314.70"
+          },
+          "TDP43-Vehicle": {
+            "n": 14,
+            "sd": "71.80",
+            "value": "257.60"
+          }
+        }
+      },
+      "treated_minus_disease": {
+        "Baseline": 10.3,
+        "Final time point": 57.1
+      }
+    },
+    "30": {
+      "final_minus_baseline": {
+        "Control-Vehicle": 0.0318,
+        "TDP43-Senolytic": 0.0168,
+        "TDP43-Vehicle": -0.0157
+      },
+      "name": "Twitch",
+      "reported_adjusted_p_for_pair": {
+        "Baseline": "0.9110",
+        "Final time point": "0.0371"
+      },
+      "reported_omnibus_interaction_p": "0.0735",
+      "statistic": "Predicted Mean",
+      "summary": {
+        "Baseline": {
+          "Control-Vehicle": {
+            "n": 21,
+            "sd": "0.0400",
+            "value": "0.1095"
+          },
+          "TDP43-Senolytic": {
+            "n": 20,
+            "sd": "0.0200",
+            "value": "0.0805"
+          },
+          "TDP43-Vehicle": {
+            "n": 19,
+            "sd": "0.0100",
+            "value": "0.0790"
+          }
+        },
+        "Final time point": {
+          "Control-Vehicle": {
+            "n": 17,
+            "sd": "0.0600",
+            "value": "0.1413"
+          },
+          "TDP43-Senolytic": {
+            "n": 15,
+            "sd": "0.0700",
+            "value": "0.0973"
+          },
+          "TDP43-Vehicle": {
+            "n": 14,
+            "sd": "0.0300",
+            "value": "0.0633"
+          }
+        }
+      },
+      "treated_minus_disease": {
+        "Baseline": 0.0015,
+        "Final time point": 0.034
+      }
+    },
+    "31": {
+      "final_minus_baseline": {
+        "Control-Vehicle": -0.0076,
+        "TDP43-Senolytic": -0.0588,
+        "TDP43-Vehicle": -0.1155
+      },
+      "name": "Tetanic",
+      "reported_adjusted_p_for_pair": {
+        "Baseline": "0.9453",
+        "Final time point": "0.0173"
+      },
+      "reported_omnibus_interaction_p": "0.0016",
+      "statistic": "Predicted Mean",
+      "summary": {
+        "Baseline": {
+          "Control-Vehicle": {
+            "n": 21,
+            "sd": "0.0700",
+            "value": "0.4686"
+          },
+          "TDP43-Senolytic": {
+            "n": 20,
+            "sd": "0.0700",
+            "value": "0.3120"
+          },
+          "TDP43-Vehicle": {
+            "n": 19,
+            "sd": "0.0500",
+            "value": "0.3058"
+          }
+        },
+        "Final time point": {
+          "Control-Vehicle": {
+            "n": 17,
+            "sd": "0.0500",
+            "value": "0.4610"
+          },
+          "TDP43-Senolytic": {
+            "n": 15,
+            "sd": "0.0500",
+            "value": "0.2532"
+          },
+          "TDP43-Vehicle": {
+            "n": 14,
+            "sd": "0.0500",
+            "value": "0.1903"
+          }
+        }
+      },
+      "treated_minus_disease": {
+        "Baseline": 0.0062,
+        "Final time point": 0.0629
+      }
+    },
+    "32": {
+      "final_minus_baseline": {
+        "Control-Vehicle": 5.06,
+        "TDP43-Senolytic": 18.08,
+        "TDP43-Vehicle": 25.87
+      },
+      "name": "RNS",
+      "reported_adjusted_p_for_pair": {
+        "Baseline": "0.5795",
+        "Final time point": "0.6714"
+      },
+      "reported_omnibus_interaction_p": "0.0030",
+      "statistic": "Predicted Mean",
+      "summary": {
+        "Baseline": {
+          "Control-Vehicle": {
+            "n": 21,
+            "sd": "9.70",
+            "value": "-18.75"
+          },
+          "TDP43-Senolytic": {
+            "n": 20,
+            "sd": "14.50",
+            "value": "-34.86"
+          },
+          "TDP43-Vehicle": {
+            "n": 19,
+            "sd": "18.70",
+            "value": "-38.77"
+          }
+        },
+        "Final time point": {
+          "Control-Vehicle": {
+            "n": 17,
+            "sd": "11.20",
+            "value": "-13.69"
+          },
+          "TDP43-Senolytic": {
+            "n": 15,
+            "sd": "6.60",
+            "value": "-16.78"
+          },
+          "TDP43-Vehicle": {
+            "n": 14,
+            "sd": "11.20",
+            "value": "-12.90"
+          }
+        }
+      },
+      "treated_minus_disease": {
+        "Baseline": 3.91,
+        "Final time point": -3.88
+      }
+    },
+    "33": {
+      "final_minus_baseline": {
+        "Control-Vehicle": -1.24,
+        "TDP43-Senolytic": -1.34,
+        "TDP43-Vehicle": -1.55
+      },
+      "name": "Grip strength",
+      "reported_adjusted_p_for_pair": {
+        "Baseline": "0.8532",
+        "Final time point": "0.4902",
+        "Mid-time point": "0.0009"
+      },
+      "reported_omnibus_interaction_p": "0.1266",
+      "statistic": "Predicted Mean",
+      "summary": {
+        "Baseline": {
+          "Control-Vehicle": {
+            "n": 20,
+            "sd": "0.84",
+            "value": "5.57"
+          },
+          "TDP43-Senolytic": {
+            "n": 20,
+            "sd": "1.27",
+            "value": "4.86"
+          },
+          "TDP43-Vehicle": {
+            "n": 20,
+            "sd": "1.46",
+            "value": "4.71"
+          }
+        },
+        "Final time point": {
+          "Control-Vehicle": {
+            "n": 20,
+            "sd": "0.78",
+            "value": "4.33"
+          },
+          "TDP43-Senolytic": {
+            "n": 15,
+            "sd": "0.59",
+            "value": "3.52"
+          },
+          "TDP43-Vehicle": {
+            "n": 14,
+            "sd": "0.69",
+            "value": "3.16"
+          }
+        },
+        "Mid-time point": {
+          "Control-Vehicle": {
+            "n": 17,
+            "sd": "0.69",
+            "value": "4.65"
+          },
+          "TDP43-Senolytic": {
+            "n": 15,
+            "sd": "0.64",
+            "value": "4.37"
+          },
+          "TDP43-Vehicle": {
+            "n": 14,
+            "sd": "0.79",
+            "value": "3.14"
+          }
+        }
+      },
+      "treated_minus_disease": {
+        "Baseline": 0.15,
+        "Final time point": 0.36,
+        "Mid-time point": 1.23
+      }
+    },
+    "34": {
+      "final_minus_baseline": {
+        "Control-Vehicle": -0.59,
+        "TDP43-Senolytic": 0.85,
+        "TDP43-Vehicle": -0.09
+      },
+      "name": "Rotarod",
+      "reported_adjusted_p_for_pair": {
+        "Baseline": "0.9732",
+        "Final time point": "0.0324",
+        "Mid-time point": "0.0385"
+      },
+      "reported_omnibus_interaction_p": "0.0200",
+      "statistic": "Mean",
+      "summary": {
+        "Baseline": {
+          "Control-Vehicle": {
+            "n": 20,
+            "sd": "0.72",
+            "value": "3.67"
+          },
+          "TDP43-Senolytic": {
+            "n": 20,
+            "sd": "0.78",
+            "value": "1.94"
+          },
+          "TDP43-Vehicle": {
+            "n": 20,
+            "sd": "0.81",
+            "value": "2.07"
+          }
+        },
+        "Final time point": {
+          "Control-Vehicle": {
+            "n": 17,
+            "sd": "0.82",
+            "value": "3.08"
+          },
+          "TDP43-Senolytic": {
+            "n": 15,
+            "sd": "0.75",
+            "value": "2.79"
+          },
+          "TDP43-Vehicle": {
+            "n": 14,
+            "sd": "0.68",
+            "value": "1.98"
+          }
+        },
+        "Mid-time point": {
+          "Control-Vehicle": {
+            "n": 17,
+            "sd": "0.90",
+            "value": "4.10"
+          },
+          "TDP43-Senolytic": {
+            "n": 15,
+            "sd": "0.81",
+            "value": "3.02"
+          },
+          "TDP43-Vehicle": {
+            "n": 14,
+            "sd": "0.73",
+            "value": "1.93"
+          }
+        }
+      },
+      "treated_minus_disease": {
+        "Baseline": -0.13,
+        "Final time point": 0.81,
+        "Mid-time point": 1.09
+      }
+    }
+  },
+  "rotarod_population_SD": {
+    "Final time point": {
+      "TDP43-Senolytic": [
+        0.3867800387,
+        1.313219961
+      ],
+      "TDP43-Vehicle": [
+        -0.6335427416,
+        0.4535427416
+      ],
+      "difference_of_changes": [
+        -0.06676270294,
+        1.946762703
+      ]
+    },
+    "Mid-time point": {
+      "TDP43-Senolytic": [
+        0.6167800387,
+        1.543219961
+      ],
+      "TDP43-Vehicle": [
+        -0.6835427416,
+        0.4035427416
+      ],
+      "difference_of_changes": [
+        0.2132372971,
+        2.226762703
+      ]
+    }
+  },
+  "rotarod_sample_SD": {
+    "Final time point": {
+      "TDP43-Senolytic": [
+        0.3982558244,
+        1.301744176
+      ],
+      "TDP43-Vehicle": [
+        -0.6200331377,
+        0.4400331377
+      ],
+      "difference_of_changes": [
+        -0.04177731327,
+        1.921777313
+      ]
+    },
+    "Mid-time point": {
+      "TDP43-Senolytic": [
+        0.6282558244,
+        1.531744176
+      ],
+      "TDP43-Vehicle": [
+        -0.6700331377,
+        0.3900331377
+      ],
+      "difference_of_changes": [
+        0.2382226867,
+        2.201777313
+      ]
+    }
+  },
+  "source": "motor",
+  "subset_assumption": "ordinary means, retained subsets, +/- 0.005 rounding, s/g"
+}

@@ -1,0 +1,1035 @@
+{
+  "input": "junction/movies.json",
+  "movies": 32,
+  "settings": [
+    {
+      "block_s": 1,
+      "excess_overlap_drop_one_movie": [
+        364.9838947,
+        417.0622897
+      ],
+      "expected_occupied_times_under_shifts": 5702.06229,
+      "extra_overlap_per_occupied_region_slot": 0.06025170323,
+      "kept_slots": 35027,
+      "mask_global": true,
+      "metric": "sd",
+      "occupied_region_slots": 6922,
+      "occupied_times": 5285,
+      "threshold": 1,
+      "times_multiple": 1363
+    },
+    {
+      "block_s": 2,
+      "excess_overlap_drop_one_movie": [
+        420.1922571,
+        481.606958
+      ],
+      "expected_occupied_times_under_shifts": 5766.556958,
+      "extra_overlap_per_occupied_region_slot": 0.06956904911,
+      "kept_slots": 35027,
+      "mask_global": true,
+      "metric": "sd",
+      "occupied_region_slots": 6922,
+      "occupied_times": 5285,
+      "threshold": 1,
+      "times_multiple": 1363
+    },
+    {
+      "block_s": 5,
+      "excess_overlap_drop_one_movie": [
+        490.1224704,
+        560.9667271
+      ],
+      "expected_occupied_times_under_shifts": 5845.639958,
+      "extra_overlap_per_occupied_region_slot": 0.08099392635,
+      "kept_slots": 35027,
+      "mask_global": true,
+      "metric": "sd",
+      "occupied_region_slots": 6922,
+      "occupied_times": 5285,
+      "threshold": 1,
+      "times_multiple": 1363
+    },
+    {
+      "block_s": 10,
+      "excess_overlap_drop_one_movie": [
+        547.1943037,
+        628.3663562
+      ],
+      "expected_occupied_times_under_shifts": 5912.477171,
+      "extra_overlap_per_occupied_region_slot": 0.09064969239,
+      "kept_slots": 35027,
+      "mask_global": true,
+      "metric": "sd",
+      "occupied_region_slots": 6922,
+      "occupied_times": 5285,
+      "threshold": 1,
+      "times_multiple": 1363
+    },
+    {
+      "block_s": 1,
+      "excess_overlap_drop_one_movie": [
+        160.9442513,
+        189.5180291
+      ],
+      "expected_occupied_times_under_shifts": 2819.878029,
+      "extra_overlap_per_occupied_region_slot": 0.05971483689,
+      "kept_slots": 35027,
+      "mask_global": true,
+      "metric": "sd",
+      "occupied_region_slots": 3163,
+      "occupied_times": 2631,
+      "threshold": 2,
+      "times_multiple": 472
+    },
+    {
+      "block_s": 2,
+      "excess_overlap_drop_one_movie": [
+        187.1254615,
+        218.6141554
+      ],
+      "expected_occupied_times_under_shifts": 2847.976655,
+      "extra_overlap_per_occupied_region_slot": 0.06859837351,
+      "kept_slots": 35027,
+      "mask_global": true,
+      "metric": "sd",
+      "occupied_region_slots": 3163,
+      "occupied_times": 2631,
+      "threshold": 2,
+      "times_multiple": 472
+    },
+    {
+      "block_s": 5,
+      "excess_overlap_drop_one_movie": [
+        214.7010855,
+        253.4844267
+      ],
+      "expected_occupied_times_under_shifts": 2881.40875,
+      "extra_overlap_per_occupied_region_slot": 0.07916811557,
+      "kept_slots": 35027,
+      "mask_global": true,
+      "metric": "sd",
+      "occupied_region_slots": 3163,
+      "occupied_times": 2631,
+      "threshold": 2,
+      "times_multiple": 472
+    },
+    {
+      "block_s": 10,
+      "excess_overlap_drop_one_movie": [
+        225.0536408,
+        277.7411283
+      ],
+      "expected_occupied_times_under_shifts": 2905.509905,
+      "extra_overlap_per_occupied_region_slot": 0.08678782958,
+      "kept_slots": 35027,
+      "mask_global": true,
+      "metric": "sd",
+      "occupied_region_slots": 3163,
+      "occupied_times": 2631,
+      "threshold": 2,
+      "times_multiple": 472
+    },
+    {
+      "block_s": 1,
+      "excess_overlap_drop_one_movie": [
+        79.16292438,
+        98.01192438
+      ],
+      "expected_occupied_times_under_shifts": 1608.811924,
+      "extra_overlap_per_occupied_region_slot": 0.05637574892,
+      "kept_slots": 35027,
+      "mask_global": true,
+      "metric": "sd",
+      "occupied_region_slots": 1735,
+      "occupied_times": 1511,
+      "threshold": 3,
+      "times_multiple": 210
+    },
+    {
+      "block_s": 2,
+      "excess_overlap_drop_one_movie": [
+        93.09901251,
+        114.1565125
+      ],
+      "expected_occupied_times_under_shifts": 1624.756513,
+      "extra_overlap_per_occupied_region_slot": 0.06556571326,
+      "kept_slots": 35027,
+      "mask_global": true,
+      "metric": "sd",
+      "occupied_region_slots": 1735,
+      "occupied_times": 1511,
+      "threshold": 3,
+      "times_multiple": 210
+    },
+    {
+      "block_s": 5,
+      "excess_overlap_drop_one_movie": [
+        101.0899777,
+        126.7339899
+      ],
+      "expected_occupied_times_under_shifts": 1637.105044,
+      "extra_overlap_per_occupied_region_slot": 0.07268302271,
+      "kept_slots": 35027,
+      "mask_global": true,
+      "metric": "sd",
+      "occupied_region_slots": 1735,
+      "occupied_times": 1511,
+      "threshold": 3,
+      "times_multiple": 210
+    },
+    {
+      "block_s": 10,
+      "excess_overlap_drop_one_movie": [
+        104.1648794,
+        138.6787873
+      ],
+      "expected_occupied_times_under_shifts": 1649.040255,
+      "extra_overlap_per_occupied_region_slot": 0.07956210655,
+      "kept_slots": 35027,
+      "mask_global": true,
+      "metric": "sd",
+      "occupied_region_slots": 1735,
+      "occupied_times": 1511,
+      "threshold": 3,
+      "times_multiple": 210
+    },
+    {
+      "block_s": 1,
+      "excess_overlap_drop_one_movie": [
+        45.82231481,
+        57.51231481
+      ],
+      "expected_occupied_times_under_shifts": 1005.222315,
+      "extra_overlap_per_occupied_region_slot": 0.05352882583,
+      "kept_slots": 35027,
+      "mask_global": true,
+      "metric": "sd",
+      "occupied_region_slots": 1069,
+      "occupied_times": 948,
+      "threshold": 4,
+      "times_multiple": 113
+    },
+    {
+      "block_s": 2,
+      "excess_overlap_drop_one_movie": [
+        54.17643457,
+        69.82393457
+      ],
+      "expected_occupied_times_under_shifts": 1017.426435,
+      "extra_overlap_per_occupied_region_slot": 0.06494521476,
+      "kept_slots": 35027,
+      "mask_global": true,
+      "metric": "sd",
+      "occupied_region_slots": 1069,
+      "occupied_times": 948,
+      "threshold": 4,
+      "times_multiple": 113
+    },
+    {
+      "block_s": 5,
+      "excess_overlap_drop_one_movie": [
+        57.121286,
+        77.12550722
+      ],
+      "expected_occupied_times_under_shifts": 1024.500453,
+      "extra_overlap_per_occupied_region_slot": 0.07156263112,
+      "kept_slots": 35027,
+      "mask_global": true,
+      "metric": "sd",
+      "occupied_region_slots": 1069,
+      "occupied_times": 948,
+      "threshold": 4,
+      "times_multiple": 113
+    },
+    {
+      "block_s": 10,
+      "excess_overlap_drop_one_movie": [
+        60.16625446,
+        84.32359998
+      ],
+      "expected_occupied_times_under_shifts": 1031.61665,
+      "extra_overlap_per_occupied_region_slot": 0.07821950456,
+      "kept_slots": 35027,
+      "mask_global": true,
+      "metric": "sd",
+      "occupied_region_slots": 1069,
+      "occupied_times": 948,
+      "threshold": 4,
+      "times_multiple": 113
+    },
+    {
+      "block_s": 1,
+      "excess_overlap_drop_one_movie": [
+        447.952,
+        500.567
+      ],
+      "expected_occupied_times_under_shifts": 5945.567,
+      "extra_overlap_per_occupied_region_slot": 0.06751645535,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "sd",
+      "occupied_region_slots": 7414,
+      "occupied_times": 5445,
+      "threshold": 1,
+      "times_multiple": 1510
+    },
+    {
+      "block_s": 2,
+      "excess_overlap_drop_one_movie": [
+        544.71075,
+        607.37025
+      ],
+      "expected_occupied_times_under_shifts": 6052.32025,
+      "extra_overlap_per_occupied_region_slot": 0.08191532911,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "sd",
+      "occupied_region_slots": 7414,
+      "occupied_times": 5445,
+      "threshold": 1,
+      "times_multiple": 1510
+    },
+    {
+      "block_s": 5,
+      "excess_overlap_drop_one_movie": [
+        644.01188,
+        716.459688
+      ],
+      "expected_occupied_times_under_shifts": 6161.419688,
+      "extra_overlap_per_occupied_region_slot": 0.0966306566,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "sd",
+      "occupied_region_slots": 7414,
+      "occupied_times": 5445,
+      "threshold": 1,
+      "times_multiple": 1510
+    },
+    {
+      "block_s": 10,
+      "excess_overlap_drop_one_movie": [
+        722.675117,
+        812.953878
+      ],
+      "expected_occupied_times_under_shifts": 6257.923878,
+      "extra_overlap_per_occupied_region_slot": 0.1096471376,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "sd",
+      "occupied_region_slots": 7414,
+      "occupied_times": 5445,
+      "threshold": 1,
+      "times_multiple": 1510
+    },
+    {
+      "block_s": 1,
+      "excess_overlap_drop_one_movie": [
+        222.673,
+        252.347
+      ],
+      "expected_occupied_times_under_shifts": 2998.947,
+      "extra_overlap_per_occupied_region_slot": 0.07237776501,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "sd",
+      "occupied_region_slots": 3481,
+      "occupied_times": 2747,
+      "threshold": 2,
+      "times_multiple": 570
+    },
+    {
+      "block_s": 2,
+      "excess_overlap_drop_one_movie": [
+        270.900125,
+        304.85125
+      ],
+      "expected_occupied_times_under_shifts": 3050.96375,
+      "extra_overlap_per_occupied_region_slot": 0.08732081298,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "sd",
+      "occupied_region_slots": 3481,
+      "occupied_times": 2747,
+      "threshold": 2,
+      "times_multiple": 570
+    },
+    {
+      "block_s": 5,
+      "excess_overlap_drop_one_movie": [
+        315.531648,
+        360.5248
+      ],
+      "expected_occupied_times_under_shifts": 3105.2428,
+      "extra_overlap_per_occupied_region_slot": 0.1029137604,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "sd",
+      "occupied_region_slots": 3481,
+      "occupied_times": 2747,
+      "threshold": 2,
+      "times_multiple": 570
+    },
+    {
+      "block_s": 10,
+      "excess_overlap_drop_one_movie": [
+        351.945042,
+        407.915183
+      ],
+      "expected_occupied_times_under_shifts": 3152.509733,
+      "extra_overlap_per_occupied_region_slot": 0.1164923105,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "sd",
+      "occupied_region_slots": 3481,
+      "occupied_times": 2747,
+      "threshold": 2,
+      "times_multiple": 570
+    },
+    {
+      "block_s": 1,
+      "excess_overlap_drop_one_movie": [
+        121.189,
+        144.604
+      ],
+      "expected_occupied_times_under_shifts": 1741.404,
+      "extra_overlap_per_occupied_region_slot": 0.07382617587,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "sd",
+      "occupied_region_slots": 1956,
+      "occupied_times": 1597,
+      "threshold": 3,
+      "times_multiple": 278
+    },
+    {
+      "block_s": 2,
+      "excess_overlap_drop_one_movie": [
+        151.3825,
+        176.631875
+      ],
+      "expected_occupied_times_under_shifts": 1773.531875,
+      "extra_overlap_per_occupied_region_slot": 0.09025146984,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "sd",
+      "occupied_region_slots": 1956,
+      "occupied_times": 1597,
+      "threshold": 3,
+      "times_multiple": 278
+    },
+    {
+      "block_s": 5,
+      "excess_overlap_drop_one_movie": [
+        172.14908,
+        204.364968
+      ],
+      "expected_occupied_times_under_shifts": 1800.760568,
+      "extra_overlap_per_occupied_region_slot": 0.1041720695,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "sd",
+      "occupied_region_slots": 1956,
+      "occupied_times": 1597,
+      "threshold": 3,
+      "times_multiple": 278
+    },
+    {
+      "block_s": 10,
+      "excess_overlap_drop_one_movie": [
+        193.550996,
+        234.199109
+      ],
+      "expected_occupied_times_under_shifts": 1830.703571,
+      "extra_overlap_per_occupied_region_slot": 0.1194803533,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "sd",
+      "occupied_region_slots": 1956,
+      "occupied_times": 1597,
+      "threshold": 3,
+      "times_multiple": 278
+    },
+    {
+      "block_s": 1,
+      "excess_overlap_drop_one_movie": [
+        73.898,
+        89.188
+      ],
+      "expected_occupied_times_under_shifts": 1108.898,
+      "extra_overlap_per_occupied_region_slot": 0.07239250814,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "sd",
+      "occupied_region_slots": 1228,
+      "occupied_times": 1020,
+      "threshold": 4,
+      "times_multiple": 161
+    },
+    {
+      "block_s": 2,
+      "excess_overlap_drop_one_movie": [
+        92.355,
+        112.74
+      ],
+      "expected_occupied_times_under_shifts": 1132.3425,
+      "extra_overlap_per_occupied_region_slot": 0.09148412052,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "sd",
+      "occupied_region_slots": 1228,
+      "occupied_times": 1020,
+      "threshold": 4,
+      "times_multiple": 161
+    },
+    {
+      "block_s": 5,
+      "excess_overlap_drop_one_movie": [
+        107.219312,
+        129.654288
+      ],
+      "expected_occupied_times_under_shifts": 1149.034688,
+      "extra_overlap_per_occupied_region_slot": 0.1050771075,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "sd",
+      "occupied_region_slots": 1228,
+      "occupied_times": 1020,
+      "threshold": 4,
+      "times_multiple": 161
+    },
+    {
+      "block_s": 10,
+      "excess_overlap_drop_one_movie": [
+        124.456379,
+        148.849661
+      ],
+      "expected_occupied_times_under_shifts": 1168.154747,
+      "extra_overlap_per_occupied_region_slot": 0.1206471881,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "sd",
+      "occupied_region_slots": 1228,
+      "occupied_times": 1020,
+      "threshold": 4,
+      "times_multiple": 161
+    },
+    {
+      "block_s": 1,
+      "excess_overlap_drop_one_movie": [
+        333.9731437,
+        378.4855048
+      ],
+      "expected_occupied_times_under_shifts": 4418.485505,
+      "extra_overlap_per_occupied_region_slot": 0.07231285916,
+      "kept_slots": 35094,
+      "mask_global": true,
+      "metric": "mad_zero",
+      "occupied_region_slots": 5234,
+      "occupied_times": 4040,
+      "threshold": 1,
+      "times_multiple": 982
+    },
+    {
+      "block_s": 2,
+      "excess_overlap_drop_one_movie": [
+        392.0023914,
+        441.7878345
+      ],
+      "expected_occupied_times_under_shifts": 4481.787834,
+      "extra_overlap_per_occupied_region_slot": 0.08440730502,
+      "kept_slots": 35094,
+      "mask_global": true,
+      "metric": "mad_zero",
+      "occupied_region_slots": 5234,
+      "occupied_times": 4040,
+      "threshold": 1,
+      "times_multiple": 982
+    },
+    {
+      "block_s": 5,
+      "excess_overlap_drop_one_movie": [
+        452.2312923,
+        513.2525262
+      ],
+      "expected_occupied_times_under_shifts": 4552.03292,
+      "extra_overlap_per_occupied_region_slot": 0.09782822319,
+      "kept_slots": 35094,
+      "mask_global": true,
+      "metric": "mad_zero",
+      "occupied_region_slots": 5234,
+      "occupied_times": 4040,
+      "threshold": 1,
+      "times_multiple": 982
+    },
+    {
+      "block_s": 10,
+      "excess_overlap_drop_one_movie": [
+        502.7173019,
+        573.3754752
+      ],
+      "expected_occupied_times_under_shifts": 4612.32861,
+      "extra_overlap_per_occupied_region_slot": 0.1093482251,
+      "kept_slots": 35094,
+      "mask_global": true,
+      "metric": "mad_zero",
+      "occupied_region_slots": 5234,
+      "occupied_times": 4040,
+      "threshold": 1,
+      "times_multiple": 982
+    },
+    {
+      "block_s": 1,
+      "excess_overlap_drop_one_movie": [
+        107.6114611,
+        132.6736278
+      ],
+      "expected_occupied_times_under_shifts": 1786.473628,
+      "extra_overlap_per_occupied_region_slot": 0.06690587262,
+      "kept_slots": 35094,
+      "mask_global": true,
+      "metric": "mad_zero",
+      "occupied_region_slots": 1980,
+      "occupied_times": 1654,
+      "threshold": 2,
+      "times_multiple": 285
+    },
+    {
+      "block_s": 2,
+      "excess_overlap_drop_one_movie": [
+        132.3203753,
+        159.9155017
+      ],
+      "expected_occupied_times_under_shifts": 1813.565502,
+      "extra_overlap_per_occupied_region_slot": 0.08058863723,
+      "kept_slots": 35094,
+      "mask_global": true,
+      "metric": "mad_zero",
+      "occupied_region_slots": 1980,
+      "occupied_times": 1654,
+      "threshold": 2,
+      "times_multiple": 285
+    },
+    {
+      "block_s": 5,
+      "excess_overlap_drop_one_movie": [
+        150.8707305,
+        182.3003798
+      ],
+      "expected_occupied_times_under_shifts": 1835.695945,
+      "extra_overlap_per_occupied_region_slot": 0.0917656288,
+      "kept_slots": 35094,
+      "mask_global": true,
+      "metric": "mad_zero",
+      "occupied_region_slots": 1980,
+      "occupied_times": 1654,
+      "threshold": 2,
+      "times_multiple": 285
+    },
+    {
+      "block_s": 10,
+      "excess_overlap_drop_one_movie": [
+        161.9517384,
+        204.3090174
+      ],
+      "expected_occupied_times_under_shifts": 1857.65913,
+      "extra_overlap_per_occupied_region_slot": 0.1028581466,
+      "kept_slots": 35094,
+      "mask_global": true,
+      "metric": "mad_zero",
+      "occupied_region_slots": 1980,
+      "occupied_times": 1654,
+      "threshold": 2,
+      "times_multiple": 285
+    },
+    {
+      "block_s": 1,
+      "excess_overlap_drop_one_movie": [
+        48.51465561,
+        63.80605613
+      ],
+      "expected_occupied_times_under_shifts": 920.4060561,
+      "extra_overlap_per_occupied_region_slot": 0.06372467953,
+      "kept_slots": 35094,
+      "mask_global": true,
+      "metric": "mad_zero",
+      "occupied_region_slots": 995,
+      "occupied_times": 857,
+      "threshold": 3,
+      "times_multiple": 121
+    },
+    {
+      "block_s": 2,
+      "excess_overlap_drop_one_movie": [
+        59.53929597,
+        79.29473461
+      ],
+      "expected_occupied_times_under_shifts": 936.1447346,
+      "extra_overlap_per_occupied_region_slot": 0.07954244685,
+      "kept_slots": 35094,
+      "mask_global": true,
+      "metric": "mad_zero",
+      "occupied_region_slots": 995,
+      "occupied_times": 857,
+      "threshold": 3,
+      "times_multiple": 121
+    },
+    {
+      "block_s": 5,
+      "excess_overlap_drop_one_movie": [
+        67.59952058,
+        89.11995924
+      ],
+      "expected_occupied_times_under_shifts": 945.876481,
+      "extra_overlap_per_occupied_region_slot": 0.08932309646,
+      "kept_slots": 35094,
+      "mask_global": true,
+      "metric": "mad_zero",
+      "occupied_region_slots": 995,
+      "occupied_times": 857,
+      "threshold": 3,
+      "times_multiple": 121
+    },
+    {
+      "block_s": 10,
+      "excess_overlap_drop_one_movie": [
+        74.33170472,
+        98.92512483
+      ],
+      "expected_occupied_times_under_shifts": 955.5717047,
+      "extra_overlap_per_occupied_region_slot": 0.09906703992,
+      "kept_slots": 35094,
+      "mask_global": true,
+      "metric": "mad_zero",
+      "occupied_region_slots": 995,
+      "occupied_times": 857,
+      "threshold": 3,
+      "times_multiple": 121
+    },
+    {
+      "block_s": 1,
+      "excess_overlap_drop_one_movie": [
+        31.07341837,
+        42.67701093
+      ],
+      "expected_occupied_times_under_shifts": 539.5770109,
+      "extra_overlap_per_occupied_region_slot": 0.07417597723,
+      "kept_slots": 35094,
+      "mask_global": true,
+      "metric": "mad_zero",
+      "occupied_region_slots": 574,
+      "occupied_times": 497,
+      "threshold": 4,
+      "times_multiple": 70
+    },
+    {
+      "block_s": 2,
+      "excess_overlap_drop_one_movie": [
+        38.14445117,
+        51.49305729
+      ],
+      "expected_occupied_times_under_shifts": 548.3930573,
+      "extra_overlap_per_occupied_region_slot": 0.08953494302,
+      "kept_slots": 35094,
+      "mask_global": true,
+      "metric": "mad_zero",
+      "occupied_region_slots": 574,
+      "occupied_times": 497,
+      "threshold": 4,
+      "times_multiple": 70
+    },
+    {
+      "block_s": 5,
+      "excess_overlap_drop_one_movie": [
+        41.25539934,
+        55.55539934
+      ],
+      "expected_occupied_times_under_shifts": 552.4953993,
+      "extra_overlap_per_occupied_region_slot": 0.09668188038,
+      "kept_slots": 35094,
+      "mask_global": true,
+      "metric": "mad_zero",
+      "occupied_region_slots": 574,
+      "occupied_times": 497,
+      "threshold": 4,
+      "times_multiple": 70
+    },
+    {
+      "block_s": 10,
+      "excess_overlap_drop_one_movie": [
+        44.16922045,
+        60.67933712
+      ],
+      "expected_occupied_times_under_shifts": 557.5792204,
+      "extra_overlap_per_occupied_region_slot": 0.1055387116,
+      "kept_slots": 35094,
+      "mask_global": true,
+      "metric": "mad_zero",
+      "occupied_region_slots": 574,
+      "occupied_times": 497,
+      "threshold": 4,
+      "times_multiple": 70
+    },
+    {
+      "block_s": 1,
+      "excess_overlap_drop_one_movie": [
+        387.637,
+        432.672
+      ],
+      "expected_occupied_times_under_shifts": 4573.652,
+      "extra_overlap_per_occupied_region_slot": 0.07813834206,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "mad_zero",
+      "occupied_region_slots": 5537,
+      "occupied_times": 4141,
+      "threshold": 1,
+      "times_multiple": 1071
+    },
+    {
+      "block_s": 2,
+      "excess_overlap_drop_one_movie": [
+        471.361375,
+        522.7245
+      ],
+      "expected_occupied_times_under_shifts": 4663.7245,
+      "extra_overlap_per_occupied_region_slot": 0.09440572512,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "mad_zero",
+      "occupied_region_slots": 5537,
+      "occupied_times": 4141,
+      "threshold": 1,
+      "times_multiple": 1071
+    },
+    {
+      "block_s": 5,
+      "excess_overlap_drop_one_movie": [
+        553.752256,
+        615.951312
+      ],
+      "expected_occupied_times_under_shifts": 4756.653712,
+      "extra_overlap_per_occupied_region_slot": 0.1111890396,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "mad_zero",
+      "occupied_region_slots": 5537,
+      "occupied_times": 4141,
+      "threshold": 1,
+      "times_multiple": 1071
+    },
+    {
+      "block_s": 10,
+      "excess_overlap_drop_one_movie": [
+        616.931183,
+        695.620977
+      ],
+      "expected_occupied_times_under_shifts": 4836.575205,
+      "extra_overlap_per_occupied_region_slot": 0.1256231181,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "mad_zero",
+      "occupied_region_slots": 5537,
+      "occupied_times": 4141,
+      "threshold": 1,
+      "times_multiple": 1071
+    },
+    {
+      "block_s": 1,
+      "excess_overlap_drop_one_movie": [
+        149.278,
+        176.826
+      ],
+      "expected_occupied_times_under_shifts": 1905.726,
+      "extra_overlap_per_occupied_region_slot": 0.08110417623,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "mad_zero",
+      "occupied_region_slots": 2179,
+      "occupied_times": 1729,
+      "threshold": 2,
+      "times_multiple": 349
+    },
+    {
+      "block_s": 2,
+      "excess_overlap_drop_one_movie": [
+        189.15525,
+        220.5435
+      ],
+      "expected_occupied_times_under_shifts": 1949.5435,
+      "extra_overlap_per_occupied_region_slot": 0.1012131712,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "mad_zero",
+      "occupied_region_slots": 2179,
+      "occupied_times": 1729,
+      "threshold": 2,
+      "times_multiple": 349
+    },
+    {
+      "block_s": 5,
+      "excess_overlap_drop_one_movie": [
+        219.474968,
+        257.863376
+      ],
+      "expected_occupied_times_under_shifts": 1986.171776,
+      "extra_overlap_per_occupied_region_slot": 0.1180228435,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "mad_zero",
+      "occupied_region_slots": 2179,
+      "occupied_times": 1729,
+      "threshold": 2,
+      "times_multiple": 349
+    },
+    {
+      "block_s": 10,
+      "excess_overlap_drop_one_movie": [
+        246.390132,
+        295.394791
+      ],
+      "expected_occupied_times_under_shifts": 2023.693019,
+      "extra_overlap_per_occupied_region_slot": 0.1352423217,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "mad_zero",
+      "occupied_region_slots": 2179,
+      "occupied_times": 1729,
+      "threshold": 2,
+      "times_multiple": 349
+    },
+    {
+      "block_s": 1,
+      "excess_overlap_drop_one_movie": [
+        77.571,
+        93.329
+      ],
+      "expected_occupied_times_under_shifts": 1014.929,
+      "extra_overlap_per_occupied_region_slot": 0.08209275618,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "mad_zero",
+      "occupied_region_slots": 1132,
+      "occupied_times": 922,
+      "threshold": 3,
+      "times_multiple": 162
+    },
+    {
+      "block_s": 2,
+      "excess_overlap_drop_one_movie": [
+        97.102875,
+        117.753625
+      ],
+      "expected_occupied_times_under_shifts": 1039.603625,
+      "extra_overlap_per_occupied_region_slot": 0.1038901281,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "mad_zero",
+      "occupied_region_slots": 1132,
+      "occupied_times": 922,
+      "threshold": 3,
+      "times_multiple": 162
+    },
+    {
+      "block_s": 5,
+      "excess_overlap_drop_one_movie": [
+        113.509296,
+        136.413056
+      ],
+      "expected_occupied_times_under_shifts": 1058.173056,
+      "extra_overlap_per_occupied_region_slot": 0.1202942191,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "mad_zero",
+      "occupied_region_slots": 1132,
+      "occupied_times": 922,
+      "threshold": 3,
+      "times_multiple": 162
+    },
+    {
+      "block_s": 10,
+      "excess_overlap_drop_one_movie": [
+        128.02983,
+        155.628008
+      ],
+      "expected_occupied_times_under_shifts": 1077.280004,
+      "extra_overlap_per_occupied_region_slot": 0.1371731484,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "mad_zero",
+      "occupied_region_slots": 1132,
+      "occupied_times": 922,
+      "threshold": 3,
+      "times_multiple": 162
+    },
+    {
+      "block_s": 1,
+      "excess_overlap_drop_one_movie": [
+        50.124,
+        62.984
+      ],
+      "expected_occupied_times_under_shifts": 610.884,
+      "extra_overlap_per_occupied_region_slot": 0.09343833581,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "mad_zero",
+      "occupied_region_slots": 673,
+      "occupied_times": 548,
+      "threshold": 4,
+      "times_multiple": 100
+    },
+    {
+      "block_s": 2,
+      "excess_overlap_drop_one_movie": [
+        62.6505,
+        77.988
+      ],
+      "expected_occupied_times_under_shifts": 625.888,
+      "extra_overlap_per_occupied_region_slot": 0.1157325409,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "mad_zero",
+      "occupied_region_slots": 673,
+      "occupied_times": 548,
+      "threshold": 4,
+      "times_multiple": 100
+    },
+    {
+      "block_s": 5,
+      "excess_overlap_drop_one_movie": [
+        72.078992,
+        88.353808
+      ],
+      "expected_occupied_times_under_shifts": 636.293808,
+      "extra_overlap_per_occupied_region_slot": 0.1311943655,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "mad_zero",
+      "occupied_region_slots": 673,
+      "occupied_times": 548,
+      "threshold": 4,
+      "times_multiple": 100
+    },
+    {
+      "block_s": 10,
+      "excess_overlap_drop_one_movie": [
+        82.066349,
+        99.926049
+      ],
+      "expected_occupied_times_under_shifts": 647.826349,
+      "extra_overlap_per_occupied_region_slot": 0.1483303848,
+      "kept_slots": 35200,
+      "mask_global": false,
+      "metric": "mad_zero",
+      "occupied_region_slots": 673,
+      "occupied_times": 548,
+      "threshold": 4,
+      "times_multiple": 100
+    }
+  ],
+  "span_s": [
+    114.5,
+    145.8
+  ],
+  "unit": "0.1-second frame pairs with spatially localized pixel changes"
+}

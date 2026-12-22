@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 456" width="1040" height="456" role="img" aria-labelledby="title desc">
+<title id="title">FUS R244RRモデルの自発収縮の記録</title>
+<desc id="desc">49日目の変異株と修正株の比較。動いた欄は変異株が69、修正株が68。動いた欄での毎分の平均は変異株が6.49回、修正株が12.63回。筋力と神経指令数は不明。</desc>
+<rect width="1040" height="456" fill="#F2F7F8" rx="18"/>
+<path d="M0 18Q0 0 18 0H1022Q1040 0 1040 18V103H0Z" fill="#102f40"/>
+<g font-family="Yu Gothic UI, Hiragino Kaku Gothic ProN, Meiryo, sans-serif">
+<text x="35" y="35" font-size="17" font-weight="700" text-anchor="start" fill="#9eead7">ALS   /   03      FUS R244RR　·　ヒト由来細胞の共培養　·　筋の培養49日目</text>
+<text x="34" y="80" font-size="31" font-weight="700" text-anchor="start" fill="#fff">動きがあった欄の数は近く、そこでの回数に差があった</text>
+<text x="151" y="151" font-size="21" font-weight="600" text-anchor="start" fill="#132e42">動きのある欄</text>
+<text x="513" y="151" font-size="16" font-weight="500" text-anchor="end" fill="#456171">各群76欄</text>
+<text x="595" y="151" font-size="21" font-weight="600" text-anchor="start" fill="#132e42">動きのある欄での平均</text>
+<text x="1007" y="151" font-size="16" font-weight="500" text-anchor="end" fill="#456171">回 / 分</text>
+<path d="M551 128V354" fill="none" stroke="#c4dadd" stroke-width="2"/>
+<text x="35" y="223" font-size="23" font-weight="700" text-anchor="start" fill="#132e42">変異株</text>
+<circle cx="158" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="172" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="186" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="200" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="214" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="228" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="242" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="256" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="270" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="284" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="298" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="312" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="326" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="340" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="354" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="368" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="382" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="396" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="410" cy="193" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="158" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="172" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="186" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="200" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="214" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="228" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="242" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="256" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="270" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="284" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="298" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="312" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="326" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="340" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="354" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="368" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="382" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="396" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="410" cy="207" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="158" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="172" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="186" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="200" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="214" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="228" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="242" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="256" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="270" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="284" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="298" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="312" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="326" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="340" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="354" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="368" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="382" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="396" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="410" cy="221" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="158" cy="235" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="172" cy="235" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="186" cy="235" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="200" cy="235" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="214" cy="235" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="228" cy="235" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="242" cy="235" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="256" cy="235" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="270" cy="235" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="284" cy="235" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="298" cy="235" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="312" cy="235" r="4.7" fill="#3656a3" stroke="#3656a3"/>
+<circle cx="326" cy="235" r="4.7" fill="#fff" stroke="#a2b7bc"/>
+<circle cx="340" cy="235" r="4.7" fill="#fff" stroke="#a2b7bc"/>
+<circle cx="354" cy="235" r="4.7" fill="#fff" stroke="#a2b7bc"/>
+<circle cx="368" cy="235" r="4.7" fill="#fff" stroke="#a2b7bc"/>
+<circle cx="382" cy="235" r="4.7" fill="#fff" stroke="#a2b7bc"/>
+<circle cx="396" cy="235" r="4.7" fill="#fff" stroke="#a2b7bc"/>
+<circle cx="410" cy="235" r="4.7" fill="#fff" stroke="#a2b7bc"/>
+<text x="515" y="224" font-size="22" font-weight="700" text-anchor="end" fill="#3656a3">69 / 76</text>
+<rect x="595" y="199" width="303" height="31" rx="4" fill="#dbe6ea"/><rect x="595" y="199" width="131.01" height="31" rx="4" fill="#3656a3"/>
+<text x="1007" y="224" font-size="26" font-weight="700" text-anchor="end" fill="#3656a3">6.49</text>
+<text x="35" y="324" font-size="23" font-weight="700" text-anchor="start" fill="#132e42">修正株</text>
+<circle cx="158" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="172" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="186" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="200" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="214" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="228" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="242" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="256" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="270" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="284" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="298" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="312" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="326" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="340" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="354" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="368" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="382" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="396" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="410" cy="294" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="158" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="172" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="186" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="200" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="214" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="228" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="242" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="256" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="270" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="284" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="298" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="312" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="326" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="340" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="354" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="368" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="382" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="396" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="410" cy="308" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="158" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="172" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="186" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="200" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="214" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="228" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="242" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="256" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="270" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="284" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="298" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="312" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="326" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="340" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="354" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="368" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="382" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="396" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="410" cy="322" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="158" cy="336" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="172" cy="336" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="186" cy="336" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="200" cy="336" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="214" cy="336" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="228" cy="336" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="242" cy="336" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="256" cy="336" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="270" cy="336" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="284" cy="336" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="298" cy="336" r="4.7" fill="#006d67" stroke="#006d67"/>
+<circle cx="312" cy="336" r="4.7" fill="#fff" stroke="#a2b7bc"/>
+<circle cx="326" cy="336" r="4.7" fill="#fff" stroke="#a2b7bc"/>
+<circle cx="340" cy="336" r="4.7" fill="#fff" stroke="#a2b7bc"/>
+<circle cx="354" cy="336" r="4.7" fill="#fff" stroke="#a2b7bc"/>
+<circle cx="368" cy="336" r="4.7" fill="#fff" stroke="#a2b7bc"/>
+<circle cx="382" cy="336" r="4.7" fill="#fff" stroke="#a2b7bc"/>
+<circle cx="396" cy="336" r="4.7" fill="#fff" stroke="#a2b7bc"/>
+<circle cx="410" cy="336" r="4.7" fill="#fff" stroke="#a2b7bc"/>
+<text x="515" y="325" font-size="22" font-weight="700" text-anchor="end" fill="#006d67">68 / 76</text>
+<rect x="595" y="300" width="303" height="31" rx="4" fill="#dbe6ea"/><rect x="595" y="300" width="255.03" height="31" rx="4" fill="#006d67"/>
+<text x="1007" y="325" font-size="26" font-weight="700" text-anchor="end" fill="#006d67">12.62</text>
+<text x="151" y="379" font-size="16" font-weight="500" text-anchor="start" fill="#456171">1点が1欄。色付きは1回以上、白抜きは0回。</text>
+<text x="595" y="379" font-size="16" font-weight="500" text-anchor="start" fill="#456171">棒の範囲は毎分0〜15回。</text>
+<path d="M35 399H1006" stroke="#c4dadd"/>
+<text x="35" y="433" font-size="18" font-weight="600" text-anchor="start" fill="#132e42">自発的な動きの集計です。筋力や指令の回数は不明です。</text>
+<text x="1006" y="433" font-size="16" font-weight="500" text-anchor="end" fill="#456171">von Kügelgen et al. 2025　表S5から再集計</text>
+</g>
+</svg>

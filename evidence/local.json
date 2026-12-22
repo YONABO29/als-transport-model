@@ -1,0 +1,198 @@
+{
+  "human_C9_3h": {
+    "nonzero_diff_pp": 51.2015762,
+    "trial_balanced": {
+      "C9": 0.009153593557,
+      "C9_pep": 0.06502884126,
+      "control": 0.04172257693,
+      "control_pep": 0.04965502653
+    },
+    "trials": [
+      {
+        "C9_nonzero_diff_pp": 48.95104895,
+        "all": {
+          "higher": 49,
+          "lower": 0,
+          "thresholds": 49
+        },
+        "change_minus_control_change": 0.06309970504,
+        "columns": "CDEF",
+        "density": {
+          "C9": {
+            "mean": 0.01573152091,
+            "median": 0.0,
+            "n": 22,
+            "nonzero": 7
+          },
+          "C9_pep": {
+            "mean": 0.05724552538,
+            "median": 0.050325825,
+            "n": 52,
+            "nonzero": 42
+          },
+          "control": {
+            "mean": 0.04318792865,
+            "median": 0.026515615,
+            "n": 37,
+            "nonzero": 27
+          },
+          "control_pep": {
+            "mean": 0.02160222808,
+            "median": 0.0,
+            "n": 73,
+            "nonzero": 35
+          }
+        },
+        "drop_largest_pep_and_smallest_C9": {
+          "higher": 48,
+          "lower": 0,
+          "thresholds": 48
+        },
+        "positive_only": {
+          "higher": 43,
+          "lower": 4,
+          "thresholds": 48
+        }
+      },
+      {
+        "C9_nonzero_diff_pp": 52.38095238,
+        "all": {
+          "higher": 54,
+          "lower": 0,
+          "thresholds": 54
+        },
+        "change_minus_control_change": 0.04196068931,
+        "columns": "HIJK",
+        "density": {
+          "C9": {
+            "mean": 0.007240899048,
+            "median": 0.0,
+            "n": 21,
+            "nonzero": 4
+          },
+          "C9_pep": {
+            "mean": 0.05744319364,
+            "median": 0.03831594,
+            "n": 77,
+            "nonzero": 55
+          },
+          "control": {
+            "mean": 0.04259970356,
+            "median": 0.0379173805,
+            "n": 36,
+            "nonzero": 32
+          },
+          "control_pep": {
+            "mean": 0.05084130883,
+            "median": 0.03469153,
+            "n": 60,
+            "nonzero": 46
+          }
+        },
+        "drop_largest_pep_and_smallest_C9": {
+          "higher": 53,
+          "lower": 0,
+          "thresholds": 53
+        },
+        "positive_only": {
+          "higher": 51,
+          "lower": 2,
+          "thresholds": 53
+        }
+      },
+      {
+        "C9_nonzero_diff_pp": 52.27272727,
+        "all": {
+          "higher": 41,
+          "lower": 0,
+          "thresholds": 41
+        },
+        "change_minus_control_change": 0.03876799999,
+        "columns": "MNOP",
+        "density": {
+          "C9": {
+            "mean": 0.004488360714,
+            "median": 0.0,
+            "n": 28,
+            "nonzero": 7
+          },
+          "C9_pep": {
+            "mean": 0.08039780477,
+            "median": 0.04493363,
+            "n": 44,
+            "nonzero": 34
+          },
+          "control": {
+            "mean": 0.0393800986,
+            "median": 0.0314133,
+            "n": 57,
+            "nonzero": 37
+          },
+          "control_pep": {
+            "mean": 0.07652154267,
+            "median": 0.051983935,
+            "n": 60,
+            "nonzero": 49
+          }
+        },
+        "drop_largest_pep_and_smallest_C9": {
+          "higher": 40,
+          "lower": 0,
+          "thresholds": 40
+        },
+        "positive_only": {
+          "higher": 40,
+          "lower": 0,
+          "thresholds": 40
+        }
+      }
+    ],
+    "unit": "OPP puncta per micrometre"
+  },
+  "mouse_TDP_8f": {
+    "arms": {
+      "TDP": {
+        "counted": 741,
+        "mean": 56.01754209,
+        "median": 56.79012346,
+        "moving": 414,
+        "n": 9,
+        "pooled_pct": 55.87044534
+      },
+      "TDP_pep": {
+        "counted": 944,
+        "mean": 74.86380104,
+        "median": 75.77639752,
+        "moving": 717,
+        "n": 9,
+        "pooled_pct": 75.95338983
+      },
+      "control": {
+        "counted": 1030,
+        "mean": 73.41928152,
+        "median": 71.74369748,
+        "moving": 763,
+        "n": 10,
+        "pooled_pct": 74.0776699
+      }
+    },
+    "change_pp": 18.84625894,
+    "drop_one_each": [
+      14.59573682,
+      21.58807769
+    ],
+    "pooled_change_pp": 20.08294449,
+    "unit": "contracting muscles (%) per chamber",
+    "vs_control": {
+      "higher": 12,
+      "lower": 6,
+      "thresholds": 18
+    },
+    "vs_disease": {
+      "higher": 17,
+      "lower": 0,
+      "thresholds": 17
+    }
+  },
+  "source": "local"
+}

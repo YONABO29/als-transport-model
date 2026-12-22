@@ -1,0 +1,27 @@
+{
+  "PXD031066": {
+    "bytes": 68253601,
+    "sha256": "6c0b8b0b571a8d09a01a2549e67085700351d72141aa60fdc506f5c6a79d7297"
+  },
+  "PXD054876": {
+    "bytes": 68253601,
+    "sha256": "6c0b8b0b571a8d09a01a2549e67085700351d72141aa60fdc506f5c6a79d7297"
+  },
+  "assignment_PXD031066": {
+    "bytes": 341,
+    "sha256": "29b51dc5fa6b538c40f32f713a5dbb6d4239c1f423ddff7a70ed07ec29bd2c01"
+  },
+  "interpretation": "Group assessment requires a verified mutant and isogenic sample key. The entries above are inventory checks.",
+  "same_length_and_digest": true,
+  "sample_labels_PXD031066": {
+    "Axon": 3,
+    "Matrigel": 3,
+    "Soma": 3,
+    "d1": 3,
+    "d14": 3,
+    "d2": 3,
+    "d21": 3,
+    "d4": 3,
+    "d7": 3
+  }
+}

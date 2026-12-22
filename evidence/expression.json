@@ -1,0 +1,131 @@
+{
+  "reported_estimates": {
+    "DEG_MN_FUS_KO": {
+      "FUS": {
+        "baseMean": 143.4249949,
+        "lfcSE": 0.1310091474,
+        "log2FoldChange": -0.5851401655,
+        "padj": 0.0008905278019,
+        "pvalue": 7.954423795e-06,
+        "row": 5055
+      },
+      "SLITRK2": {
+        "baseMean": 0.473260611,
+        "lfcSE": 1.081640085,
+        "log2FoldChange": 0.9313277313,
+        "padj": null,
+        "pvalue": 0.3892199068,
+        "row": 12546
+      }
+    },
+    "DEG_MN_FUS_P525L_heteroz": {
+      "FUS": {
+        "baseMean": 175.3102022,
+        "lfcSE": 0.1579804419,
+        "log2FoldChange": -0.3534051211,
+        "padj": 0.1698336823,
+        "pvalue": 0.02528515167,
+        "row": 5054
+      },
+      "SLITRK2": {
+        "baseMean": 0.3840943736,
+        "lfcSE": 1.398266172,
+        "log2FoldChange": -1.82557838,
+        "padj": 0.5232220094,
+        "pvalue": 0.1916881176,
+        "row": 12545
+      }
+    },
+    "DEG_MN_FUS_P525L_homoz": {
+      "FUS": {
+        "baseMean": 164.0417888,
+        "lfcSE": 0.1187611375,
+        "log2FoldChange": 0.5609925148,
+        "padj": 6.486367164e-05,
+        "pvalue": 2.315869016e-06,
+        "row": 5054
+      },
+      "SLITRK2": {
+        "baseMean": 17.76795761,
+        "lfcSE": 0.3853027415,
+        "log2FoldChange": 7.414719508,
+        "padj": 2.131286467e-78,
+        "pvalue": 1.588615434e-82,
+        "row": 12545
+      }
+    },
+    "DEG_MN_FUS_R495X": {
+      "FUS": {
+        "baseMean": 163.8344038,
+        "lfcSE": 0.153285969,
+        "log2FoldChange": -0.1446751266,
+        "padj": 0.681495464,
+        "pvalue": 0.3452590936,
+        "row": 5054
+      },
+      "SLITRK2": {
+        "baseMean": 0.3603929525,
+        "lfcSE": 0.7947004001,
+        "log2FoldChange": -0.4659211251,
+        "padj": 0.8171397227,
+        "pvalue": 0.5576838394,
+        "row": 12545
+      }
+    },
+    "DEG_MN_TARDBP_M337V": {
+      "FUS": {
+        "baseMean": 141.9407824,
+        "lfcSE": 0.1425475823,
+        "log2FoldChange": 0.1535928262,
+        "padj": 0.5072343864,
+        "pvalue": 0.2812638223,
+        "row": 5054
+      },
+      "SLITRK2": {
+        "baseMean": 0.2938062203,
+        "lfcSE": 1.103510302,
+        "log2FoldChange": -0.1836531793,
+        "padj": null,
+        "pvalue": 0.8678214477,
+        "row": 12545
+      }
+    },
+    "DEG_Other_FUS_P525L_homoz": {
+      "FUS": {
+        "baseMean": 126.4752051,
+        "lfcSE": 0.2214956347,
+        "log2FoldChange": 0.6567755269,
+        "padj": 0.1250749251,
+        "pvalue": 0.003025009882,
+        "row": 4630
+      },
+      "SLITRK2": {
+        "baseMean": 2.578570517,
+        "lfcSE": 0.8874446664,
+        "log2FoldChange": 5.569215554,
+        "padj": 4.688669937e-07,
+        "pvalue": 3.483697634e-10,
+        "row": 11492
+      }
+    },
+    "DEG_V2a_FUS_P525L_homoz": {
+      "FUS": {
+        "baseMean": 121.957997,
+        "lfcSE": 0.3449918554,
+        "log2FoldChange": 0.7034985024,
+        "padj": 0.6138474149,
+        "pvalue": 0.04143264149,
+        "row": 4173
+      },
+      "SLITRK2": {
+        "baseMean": 3.929400155,
+        "lfcSE": 1.459585234,
+        "log2FoldChange": 5.204830724,
+        "padj": 0.05321166514,
+        "pvalue": 0.0003625189368,
+        "row": 10498
+      }
+    }
+  },
+  "source": "expression"
+}

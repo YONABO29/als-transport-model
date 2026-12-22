@@ -1,0 +1,157 @@
+{
+  "panels": {
+    "Fig_1E_separate_co_culture": {
+      "GLU": [
+        45.33333333,
+        51.0,
+        25.0
+      ],
+      "GLU_TC": [
+        0.0,
+        0.3333333333,
+        1.333333333
+      ],
+      "NT": [
+        10.66666667,
+        14.66666667,
+        2.0
+      ]
+    },
+    "Fig_5C": {
+      "alpha_BTX_pct": {
+        "GAP43": {
+          "all_pair_differences": [
+            -4.448,
+            15.902
+          ],
+          "diff_vs_nontargeting": 3.243333333,
+          "mean": 54.87166667,
+          "median": 50.0,
+          "n": 3
+        },
+        "HuD": {
+          "all_pair_differences": [
+            18.522,
+            29.337
+          ],
+          "diff_vs_nontargeting": 24.739,
+          "mean": 76.36733333,
+          "median": 78.082,
+          "n": 3
+        },
+        "NRN1": {
+          "all_pair_differences": [
+            13.76,
+            20.955
+          ],
+          "diff_vs_nontargeting": 17.55133333,
+          "mean": 69.17966667,
+          "median": 69.663,
+          "n": 3
+        },
+        "nontargeting": {
+          "all_pair_differences": [
+            -4.531,
+            4.531
+          ],
+          "diff_vs_nontargeting": 0.0,
+          "mean": 51.62833333,
+          "median": 51.724,
+          "n": 3
+        }
+      }
+    },
+    "Fig_5D": {
+      "CC3": {
+        "GAP43": {
+          "all_pair_differences": [
+            -4.11792,
+            -1.54315
+          ],
+          "diff_vs_nontargeting": -2.62929,
+          "mean": 9.535533333,
+          "median": 9.7142,
+          "n": 3
+        },
+        "HuD": {
+          "all_pair_differences": [
+            -6.773845,
+            -4.41125
+          ],
+          "diff_vs_nontargeting": -5.465217,
+          "mean": 6.699606333,
+          "median": 6.730444,
+          "n": 3
+        },
+        "NRN1": {
+          "all_pair_differences": [
+            -6.75992,
+            -2.362375
+          ],
+          "diff_vs_nontargeting": -4.730998333,
+          "mean": 7.433825,
+          "median": 6.8703,
+          "n": 3
+        },
+        "nontargeting": {
+          "all_pair_differences": [
+            -1.65697,
+            1.65697
+          ],
+          "diff_vs_nontargeting": 0.0,
+          "mean": 12.16482333,
+          "median": 11.941,
+          "n": 3
+        }
+      }
+    },
+    "Fig_S8B": {
+      "CC3": {
+        "HuD": {
+          "all_pair_differences": [
+            -3.13,
+            -1.76
+          ],
+          "diff_vs_nontargeting": -2.323333333,
+          "mean": 9.096666667,
+          "median": 9.36,
+          "n": 3
+        },
+        "nontargeting": {
+          "all_pair_differences": [
+            -0.56,
+            0.56
+          ],
+          "diff_vs_nontargeting": 0.0,
+          "mean": 11.42,
+          "median": 11.44,
+          "n": 3
+        }
+      },
+      "alpha_BTX_pct": {
+        "HuD": {
+          "all_pair_differences": [
+            2.84507,
+            22.48901
+          ],
+          "diff_vs_nontargeting": 12.12972333,
+          "mean": 73.20073667,
+          "median": 72.56841,
+          "n": 3
+        },
+        "nontargeting": {
+          "all_pair_differences": [
+            -10.4139,
+            10.4139
+          ],
+          "diff_vs_nontargeting": 0.0,
+          "mean": 61.07101333,
+          "median": 61.51332,
+          "n": 3
+        }
+      }
+    }
+  },
+  "source": "hud",
+  "unit": "Batch summaries. CC3 in mixed culture. Fig. 1E has separate validation fields."
+}
