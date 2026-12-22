@@ -18,6 +18,7 @@ def prepare(data):
         "endplates": [cross[keys[i], keys[j]] for i, j in orders],
         "calcium": data["fus"]["cumulative_muscle"],
         "c9": [x for x in c9 if x["group"] != "vehicle"],
+        "clinical": data["clinical"]["ALS_only_study"],
         "coverage": data["human"]["measurement_coverage"],
         "markers": data["motion"]["s4"]["annotations"],
     }

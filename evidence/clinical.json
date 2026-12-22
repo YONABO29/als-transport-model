@@ -1,0 +1,138 @@
+{
+  "ALS_only_study": {
+    "combined_preserving_onset_groups": {
+      "first_negative_second_positive": [
+        0,
+        28
+      ],
+      "first_positive_second_negative": [
+        9,
+        49
+      ],
+      "paired_n": 104,
+      "paired_net_positive_count": [
+        9,
+        29
+      ],
+      "paired_net_pp": [
+        8.653846154,
+        27.88461538
+      ]
+    },
+    "deltoid_first_trapezius_second": {
+      "all": {
+        "first_negative_second_positive": [
+          0,
+          39
+        ],
+        "first_positive_second_negative": [
+          9,
+          65
+        ],
+        "paired_n": 104,
+        "paired_net_positive_count": [
+          9,
+          29
+        ]
+      },
+      "other_onset": {
+        "first_negative_second_positive": [
+          0,
+          26
+        ],
+        "first_positive_second_negative": [
+          6,
+          32
+        ],
+        "paired_n": 69,
+        "paired_net_positive_count": [
+          6,
+          14
+        ]
+      },
+      "upper_limb_onset": {
+        "first_negative_second_positive": [
+          0,
+          2
+        ],
+        "first_positive_second_negative": [
+          3,
+          17
+        ],
+        "paired_n": 35,
+        "paired_net_positive_count": [
+          3,
+          15
+        ]
+      }
+    },
+    "source": "Fujii 2025, Tables 1 and 2, study criterion >5%",
+    "table2_positive_over_assessed": {
+      "all": {
+        "APB": [
+          36,
+          95
+        ],
+        "Del": [
+          65,
+          104
+        ],
+        "Trap": [
+          56,
+          124
+        ]
+      },
+      "other_onset": {
+        "APB": [
+          15,
+          64
+        ],
+        "Del": [
+          32,
+          69
+        ],
+        "Trap": [
+          26,
+          77
+        ]
+      },
+      "upper_limb_onset": {
+        "APB": [
+          21,
+          31
+        ],
+        "Del": [
+          33,
+          35
+        ],
+        "Trap": [
+          30,
+          47
+        ]
+      }
+    }
+  },
+  "mixed_study": {
+    "ALS": 36,
+    "PMA": 6,
+    "compatible": {
+      "ALS_weak_count": [
+        35,
+        36
+      ],
+      "ALS_weak_without_recorded_decrement_count": [
+        16,
+        22
+      ],
+      "allocations": 13,
+      "pct_among_weak_ALS": [
+        45.71428571,
+        62.85714286
+      ]
+    },
+    "source": "Alanazy 2017, Results, study criterion at least 10%",
+    "with_hand_weakness": 41,
+    "with_weakness_and_decrement": 19,
+    "with_weakness_without_recorded_decrement": 22
+  }
+}

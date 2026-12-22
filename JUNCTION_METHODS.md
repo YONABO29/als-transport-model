@@ -2,7 +2,7 @@
 
 [Research question and interpretation in Japanese](JUNCTION.md) · [Independent comparisons](RECOVERY.md) · [Versioned inputs, byte counts and SHA-256](junction/sources.json)
 
-This is exploratory secondary analysis of published model and postmortem tissue data. Windows, checks and alternative summaries were chosen after inspection. We did not pool studies, estimate patient effects, reanalyse individual clinical records or test a new therapy. All p values are transcribed from the original authors. No new significance tests are attached to regions, frames, marker counts, cells or thresholds.
+This is exploratory secondary analysis of published model data, postmortem tissue data and aggregate clinical counts. Windows, checks and alternative summaries were chosen after inspection. We did not pool studies, estimate patient effects, reanalyse individual clinical records or test a new therapy. All p values are transcribed from the original authors. No new significance tests are attached to regions, frames, marker counts, cells or thresholds.
 
 ## Run and verify
 
@@ -15,7 +15,7 @@ python -m junction.view
 
 The second offline command generates `results/junction/index.html`. Open that file in a browser. It embeds the selected summaries and makes no network requests. The optional 32-movie check in section 10 has its own manifest and is excluded from the core download.
 
-Recalculate using the pinned public inputs with the commands below. The first command installs analysis dependencies. The second downloads 22 inputs (178,123,091 bytes) and compares fourteen core JSON files with this release. The tests also check the earlier transport work. One older test requires the separate input collection described in the [README](README.md).
+Recalculate using the pinned public inputs with the commands below. The first command installs analysis dependencies. The second downloads 24 inputs (178,272,162 bytes) and compares fifteen core JSON files with this release. The tests also check the earlier transport work. One older test requires the separate input collection described in the [README](README.md).
 
 ```sh
 python -m pip install -r junction/requirements.txt
@@ -156,6 +156,16 @@ Use txt/proteinGroups.txt from MQ_output.zip and mq_output/txt/proteinGroups.txt
 Read the 100 normalized cell columns of Guise Table S2, HCMP_1unique_NormAbund rows 8–3375. Count recorded numeric values by diagnosis for Q9GZV3 (CHT), P28329 (ChAT) and Q93045 (STMN2). Count distinct donor labels only within each group. No labels are exported. These are selected cells sharing five donors. Count the 3,366 other rows with recorded values per cell after excluding CHT and ChAT. Partition counts using lower edges of 0, 1,000, 1,500, 2,000 and 2,500. Bins illustrate uneven measurement coverage, with no adjustment for its technical or biological causes. Compare the ALS count to other proteins recorded in exactly 16 control cells. The conditional median of paired CHT / ChAT signals includes only cells where both values exist. It is sensitive to selection and is neither a molecular stoichiometry nor a compartment contrast. Copy columns D–F of Guise Table S5 by accession, keeping the original significance flags. These tests concern abundance, not detection counts.
 
 In Huber Table S2, ALSFRS-R Slope, take the sets of Ensembl IDs in columns A, F, K from row 4 onward. The published counts identify fast vs control (87), slow vs control (180) and fast vs slow (84). Intersect the third set with the union of the first two. For SLC5A7, inspect K40:N40 and membership of each list. The 41-gene intersection matches Figure 1B. These lists were filtered before publication. Absence from a list does not establish a null effect. The printed p_val is not assumed to be adjusted. Neither data source measures terminal uptake or rescue of function in FUS ALS. Do not pool these data with the R244RR cultures.
+
+## 13. Human electrical responses and weakness
+
+[Fujii et al. 2025](https://doi.org/10.1016/j.cnp.2025.02.003) · [Alanazy et al. 2017](https://doi.org/10.1002/brb3.846) · [Source code](junction/clinical.py) · [Derived counts](evidence/clinical.json)
+
+Only aggregate counts are read from the XML versions listed in the source manifest. Use the authors' decrement classifications. Neither study is confined to FUS ALS. The thresholds, muscles, exclusions and study populations differ. No cross-study pooled estimate is appropriate.
+
+In Fujii Tables 1–2 take a positives from m assessed deltoids (A), and b positives from N assessed trapezii (B). B is complete in each onset stratum. Among observed A positives, the count with negative B lies between max(0,a−b) and min(a,N−b). The reverse direction lies between max(0,m−a+b−N) and min(m−a,b). Bound each direction separately. Among the m participants with both measurements, positives on B range from max(0,b−(N−m)) to min(b,m). Subtract these counts from a in reverse order to bound the paired net difference. Sum endpoint counts over the two disjoint onset strata, then divide the net difference by the combined paired count of 104. This does not impute missing A. Tests verify all bounds by enumerating possible second-muscle labels in small groups. A muscle passing the >5% decrement criterion does not identify a biological target. Use the published counts without attempting to resolve differences in the printed ranges of initial amplitudes.
+
+In Alanazy Results, use the participant counts with hand weakness and decrement in any tested muscle (19), weakness with no recorded significant decrement (22), or no hand weakness (1). Enumerate feasible nonnegative allocations of six participants classified as PMA across these cells, leaving 36 classified as ALS. For each allocation compute the number with weakness and no recorded decrement and its fraction of ALS participants with hand weakness. Take extrema of the actual fractions. The study used a threshold of at least 10% and excluded low-amplitude records. The tested muscles differ across assessments. We do not derive patient outcomes from muscle counts. Ranges are logical bounds given the published margins, without uncertainty for sampling, measurement, or diagnosis.
 
 ## Attribution
 

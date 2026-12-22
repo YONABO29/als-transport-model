@@ -174,5 +174,21 @@
     "article": "https://doi.org/10.1002/acn3.51697",
     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9930436.1/ACN3-10-150-s002.xlsx",
     "source": "Huber et al. 2023, Table S2, ALSFRS-R Slope"
+  },
+  "rns_als": {
+    "name": "PMC11909418.1.xml",
+    "bytes": 86523,
+    "sha256": "811ea2a66727aac0d92c7f70be905dd8598d1a3e99d94fcb1f1c39093f570f06",
+    "article": "https://doi.org/10.1016/j.cnp.2025.02.003",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11909418.1/PMC11909418.1.xml",
+    "source": "Fujii et al. 2025, Table 2"
+  },
+  "rns_mixed": {
+    "name": "PMC5698864.1.xml",
+    "bytes": 62548,
+    "sha256": "97efeac3f8fd576f073a4914ac167b81b181898c232aeb7c78b658c680976526",
+    "article": "https://doi.org/10.1002/brb3.846",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5698864.1/PMC5698864.1.xml",
+    "source": "Alanazy et al. 2017, Results and Fig. 1"
   }
 }

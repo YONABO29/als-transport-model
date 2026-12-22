@@ -128,7 +128,7 @@ section{break-inside:avoid;padding:10pt;box-shadow:none;margin-bottom:16pt}
 <g fill="#92e4cb"><ellipse cx="135" cy="99" rx="26" ry="11"/><ellipse cx="212" cy="99" rx="26" ry="11"/><ellipse cx="287" cy="99" rx="26" ry="11"/></g>
 <g fill="#fff5da"><circle cx="123" cy="117" r="3"/><circle cx="138" cy="121" r="3"/><circle cx="156" cy="115" r="3"/><circle cx="204" cy="117" r="3"/><circle cx="220" cy="121" r="3"/><circle cx="279" cy="117" r="3"/><circle cx="302" cy="119" r="3"/></g>
 </svg></div>
-<nav aria-label="研究ごとに移動"><a href="#activity">01　動いた回数</a><a href="#structure">02　受け取り口</a><a href="#time">03　信号の時間</a><a href="#control">04　自発運動</a><a href="#repeat">05　反復する動き</a><a href="#coverage">06　ヒトの脊髄</a></nav>
+<nav aria-label="研究ごとに移動"><a href="#activity">01　動いた回数</a><a href="#structure">02　受け取り口</a><a href="#time">03　信号の時間</a><a href="#control">04　自発運動</a><a href="#repeat">05　反復する動き</a><a href="#coverage">06　ヒトの脊髄</a><a href="#paired">07　筋ごとの応答</a></nav>
 </div></header>
 <main>
 <p class="disclaimer">公開論文の図・波形・映像を独自に再集計した、未査読の探索的研究です。各研究の試料や測定条件は異なります。個人の治療判断や薬の有効性・安全性の評価には使えません。</p>
@@ -256,6 +256,22 @@ section{break-inside:avoid;padding:10pt;box-shadow:none;margin-bottom:16pt}
 </aside></div>
 <div class="source"><a href="https://doi.org/10.1016/j.celrep.2023.113636" target="_blank" rel="noreferrer">Guiseら（2024）補足表S2・S5 ↗</a>　点は数を表すために並べたものです。個々の点は選択間で対応しません。FUS型に限った研究ではありません。</div>
 </section>
+<section id="paired">
+<div class="id">07　/　ALS　·　筋ごとの電気応答</div>
+<h2>同じ人でも、測る筋によって判定は変わるか</h2>
+<p class="intro">ALSの方124人の研究で、反復時の電気応答の低下が原著の基準（5%超）を満たした人数は、三角筋で104人中65人、僧帽筋で124人中56人でした。三角筋の評価がない20人を、計算上どう考えると結果が変わるでしょう。</p>
+<div class="cols"><div class="plot">
+<div class="cap" style="margin-top:0">両方の筋を測れた104人に限定　／　基準を超えた人数</div>
+<div id="pairbars"></div>
+<div class="control"><label for="outside">残り20人の僧帽筋での基準超（仮定）</label><output for="outside" id="outsideLabel"></output></div>
+<input type="range" id="outside" min="0" max="20" value="0">
+<div class="ticks"><span>0人</span><span>全員</span></div>
+<div class="hint" id="pairhint" aria-live="polite"></div>
+</div><aside><h3>どう重なっても残る差がある</h3>
+<p>三角筋で基準を超えた65人全員が、僧帽筋でも超えていたとすると、僧帽筋の56人を超えてしまいます。</p>
+<p><b>少なくとも9人は三角筋で基準を超え、僧帽筋で超えていません。</b> 人数差は、逆向きの食い違いを差し引いた値です。個人ごとの組み合わせは分かりません。</p></aside></div>
+<div class="source"><a href="https://doi.org/10.1016/j.cnp.2025.02.003" target="_blank" rel="noreferrer">Fujiiら（2025）表1・2 ↗</a>　公表人数からの計算です。電気応答の基準はこの研究で使われたものです。FUS型に限定されず、筋力の回復や治療効果を示す数値ではありません。</div>
+</section>
 </main>
 <footer><div class="wrap">
 <h2>治療研究で最後に確かめたいこと</h2>
@@ -376,6 +392,16 @@ function showCoverage(key){
 }
 document.querySelectorAll('[data-protein]').forEach(b=>b.onclick=()=>showCoverage(b.dataset.protein));
 showCoverage('both');
+const checked=D.clinical.table2_positive_over_assessed.all;
+const pairedCount=checked.Del[1], nOutside=checked.Trap[1]-pairedCount;
+$('outside').max=nOutside;
+listen('outside',()=>{
+ const n=+$('outside').value, v=[checked.Del[0],checked.Trap[0]-n];
+ set('outsideLabel',n+'人');
+ $('pairbars').innerHTML=v.map((count,i)=>'<div class="endrow"><span>'+['三角筋','僧帽筋'][i]+'</span><div class="track"><span style="width:'+100*count/pairedCount+'%;background:'+(i?'var(--teal)':'var(--blue)')+'"></span></div><b>'+count+'人</b></div>').join('');
+ const diff=v[0]-v[1];
+ set('pairhint','この仮定では三角筋の方が'+diff+'人多く、割合の差は '+(100*diff/pairedCount).toFixed(2)+' ポイントです。');
+});
 </script>
 </body>
 </html>

@@ -12,6 +12,7 @@ TASKS = (
     "activity",
     "localization",
     "human",
+    "clinical",
     "hud",
     "musk",
     "endplate",
@@ -27,7 +28,18 @@ TASKS = (
 
 
 def calculate(task, folder, download=False):
-    from . import activity, endplate, fus, human, motion, musk, organoids, recovery, tdp
+    from . import (
+        activity,
+        clinical,
+        endplate,
+        fus,
+        human,
+        motion,
+        musk,
+        organoids,
+        recovery,
+        tdp,
+    )
 
     def fetch(key):
         return source(folder, key, download)
@@ -36,6 +48,8 @@ def calculate(task, folder, download=False):
         return activity.analyze(fetch("activity"), fetch("twitch"), fetch("ldh"))
     if task == "localization":
         return activity.localization(fetch("activity"), fetch("full_protein"), fetch("axonal"))
+    if task == "clinical":
+        return clinical.analyze(fetch("rns_als"), fetch("rns_mixed"))
     if task == "human":
         return human.analyze(fetch("motor_cells"), fetch("motor_contrast"), fetch("slope"))
     if task == "endplate":
@@ -90,6 +104,13 @@ def show(d):
                 )
             ),
         )
+    paired = d["clinical"]["ALS_only_study"]["combined_preserving_onset_groups"]
+    print(
+        "ALS study, at least this many paired records with deltoid decrement alone vs trapezius",
+        paired["first_positive_second_negative"][0],
+        "of",
+        paired["paired_n"],
+    )
     cells = d["human"]["measurement_coverage"]
     print(
         "Postmortem spinal motor neurons with both CHT and ChAT values, CTL and ALS",

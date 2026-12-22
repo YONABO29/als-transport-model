@@ -11,6 +11,7 @@ import numpy as np
 
 from junction import (
     activity,
+    clinical,
     coincidence,
     endplate,
     fus,
@@ -84,6 +85,41 @@ class Arithmetic(unittest.TestCase):
         positions = np.zeros((60, 8)) + 101
         positions[21:24, :] += 4
         self.assertEqual(motion.displacements(positions, [20, 45]).tolist(), [4.0, 0.0])
+
+    def test_paired_margin_bounds_against_binary_records(self):
+        for n in range(1, 7):
+            for available in range(n + 1):
+                for a in range(available + 1):
+                    for b in range(n + 1):
+                        # A has a positives, then observed negatives, then missing.
+                        counts = []
+                        for positions in itertools.combinations(range(n), b):
+                            only_a = a - sum(x < a for x in positions)
+                            only_b = sum(a <= x < available for x in positions)
+                            counts.append((only_a, only_b, only_a - only_b))
+                        got = clinical.paired_bounds(n, a, available, b)
+                        for k, values in zip(
+                            (
+                                "first_positive_second_negative",
+                                "first_negative_second_positive",
+                                "paired_net_positive_count",
+                            ),
+                            zip(*counts),
+                        ):
+                            self.assertEqual(got[k], [min(values), max(values)])
+        with self.assertRaises(ValueError):
+            clinical.paired_bounds(5, 4, 3, 1)
+
+    def test_mixed_bounds_by_enumerating_possible_subsets(self):
+        for total, weak, yes, pma in [(8, 5, 2, 3), (7, 4, 4, 2), (6, 5, 0, 1), (8, 7, 3, 3)]:
+            ratios = []
+            for excluded in itertools.combinations(range(total), pma):
+                remaining = set(range(weak)) - set(excluded)
+                if remaining:
+                    ratios.append(100 * sum(i >= yes for i in remaining) / len(remaining))
+            bounds = clinical.mixed(total - pma, pma, weak, yes)["pct_among_weak_ALS"]
+            self.assertAlmostEqual(bounds[0], min(ratios))
+            self.assertAlmostEqual(bounds[1], max(ratios))
 
     def test_bad_cache_is_preserved(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -174,6 +210,19 @@ class PublishedSummaries(unittest.TestCase):
 
         self.assertEqual(r["comparisons"]["minimum_extra_distinct_control_counts"], 895 - 848 + 1)
         self.assertEqual(r["comparisons"]["possible_extra_control_counts"], 1717 - 848)
+
+    def test_human_clinical_margins(self):
+        z = self.data["clinical"]
+        pairing = z["ALS_only_study"]["combined_preserving_onset_groups"]
+        self.assertEqual(pairing["paired_n"], 104)
+        self.assertEqual(pairing["paired_net_positive_count"], [9, 29])
+        self.assertEqual(pairing["first_positive_second_negative"], [9, 49])
+        self.assertEqual(pairing["first_negative_second_positive"], [0, 28])
+        mix = z["mixed_study"]["compatible"]
+        self.assertEqual(mix["allocations"], 13)
+        self.assertEqual(mix["ALS_weak_without_recorded_decrement_count"], [16, 22])
+        self.assertAlmostEqual(mix["pct_among_weak_ALS"][0], 100 * 16 / 35)
+        self.assertAlmostEqual(mix["pct_among_weak_ALS"][1], 100 * 22 / 35)
 
     def test_human_detection_and_common_signal_are_distinct(self):
         y = human.block(["a", "b", "c"], dict.fromkeys("abc", 1), {"a": 6, "b": 9}, {"a": 2, "c": 6})
