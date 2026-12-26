@@ -1,0 +1,359 @@
+{
+  "doi": "10.1038/s41591-026-04491-7",
+  "groups": {
+    "control": {
+      "approximate_days_after_axis_break": [
+        [
+          141,
+          143
+        ],
+        [
+          149,
+          150
+        ],
+        [
+          157,
+          156
+        ],
+        [
+          161,
+          162
+        ],
+        [
+          168,
+          168
+        ],
+        [
+          178,
+          177
+        ]
+      ],
+      "at_day_168_vs_opening_s_gf": [
+        -71.02,
+        -35.18
+      ],
+      "at_day_168_vs_reference_s_gf": [
+        -21.21,
+        -19.62
+      ],
+      "before_first_endpoint_rounds_after_reference": 0,
+      "early_approx_s_gf": {
+        "1": [
+          71.02,
+          61.41
+        ],
+        "3": [
+          21.21,
+          45.85
+        ],
+        "6": [
+          -0.0,
+          26.23
+        ],
+        "7": [
+          -0.0,
+          0.0
+        ]
+      },
+      "endpoint": {
+        "crossed_by_day_126": 0,
+        "crossed_by_day_151": 0,
+        "first_step_day_approx": 151.99
+      },
+      "first_round_unknown_day": true,
+      "onset": {
+        "crossed_by_day_126": 0,
+        "crossed_by_day_151": 6,
+        "first_step_day_approx": 142.06
+      },
+      "reference_days": [
+        149,
+        150
+      ],
+      "sensitivity_in_pdf_points": {
+        "0": {
+          "adjacent_later_pairs_both_higher": [
+            0,
+            0
+          ],
+          "both_lower_at_reference_than_opening_even_with_error": true,
+          "later_both_higher_rounds": [
+            0,
+            0
+          ]
+        },
+        "0.25": {
+          "adjacent_later_pairs_both_higher": [
+            0,
+            0
+          ],
+          "both_lower_at_reference_than_opening_even_with_error": true,
+          "later_both_higher_rounds": [
+            0,
+            0
+          ]
+        },
+        "0.5": {
+          "adjacent_later_pairs_both_higher": [
+            0,
+            0
+          ],
+          "both_lower_at_reference_than_opening_even_with_error": true,
+          "later_both_higher_rounds": [
+            0,
+            0
+          ]
+        },
+        "1.5": {
+          "adjacent_later_pairs_both_higher": [
+            0,
+            0
+          ],
+          "both_lower_at_reference_than_opening_even_with_error": true,
+          "later_both_higher_rounds": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "late_high": {
+      "approximate_days_after_axis_break": [
+        [
+          141,
+          143
+        ],
+        [
+          149,
+          150
+        ],
+        [
+          157,
+          156
+        ],
+        [
+          161,
+          162
+        ],
+        [
+          168,
+          168
+        ],
+        [
+          178,
+          177
+        ]
+      ],
+      "at_day_168_vs_opening_s_gf": [
+        -18.01,
+        0.31
+      ],
+      "at_day_168_vs_reference_s_gf": [
+        5.12,
+        2.81
+      ],
+      "before_first_endpoint_rounds_after_reference": 12,
+      "early_approx_s_gf": {
+        "1": [
+          69.41,
+          62.19
+        ],
+        "3": [
+          46.29,
+          59.7
+        ],
+        "6": [
+          51.4,
+          62.5
+        ],
+        "7": [
+          38.79,
+          52.51
+        ]
+      },
+      "endpoint": {
+        "crossed_by_day_126": 0,
+        "crossed_by_day_151": 0,
+        "first_step_day_approx": 240.05
+      },
+      "first_round_unknown_day": true,
+      "onset": {
+        "crossed_by_day_126": 0,
+        "crossed_by_day_151": 2,
+        "first_step_day_approx": 144.0
+      },
+      "reference_days": [
+        149,
+        150
+      ],
+      "sensitivity_in_pdf_points": {
+        "0": {
+          "adjacent_later_pairs_both_higher": [
+            0,
+            0
+          ],
+          "both_lower_at_reference_than_opening_even_with_error": true,
+          "later_both_higher_rounds": [
+            1,
+            1
+          ]
+        },
+        "0.25": {
+          "adjacent_later_pairs_both_higher": [
+            0,
+            0
+          ],
+          "both_lower_at_reference_than_opening_even_with_error": true,
+          "later_both_higher_rounds": [
+            1,
+            1
+          ]
+        },
+        "0.5": {
+          "adjacent_later_pairs_both_higher": [
+            0,
+            0
+          ],
+          "both_lower_at_reference_than_opening_even_with_error": true,
+          "later_both_higher_rounds": [
+            1,
+            1
+          ]
+        },
+        "1.5": {
+          "adjacent_later_pairs_both_higher": [
+            0,
+            2
+          ],
+          "both_lower_at_reference_than_opening_even_with_error": false,
+          "later_both_higher_rounds": [
+            0,
+            3
+          ]
+        }
+      }
+    },
+    "late_low": {
+      "approximate_days_after_axis_break": [
+        [
+          141,
+          143
+        ],
+        [
+          149,
+          150
+        ],
+        [
+          157,
+          156
+        ],
+        [
+          161,
+          162
+        ],
+        [
+          168,
+          168
+        ],
+        [
+          178,
+          177
+        ]
+      ],
+      "at_day_168_vs_opening_s_gf": [
+        -31.41,
+        -5.2
+      ],
+      "at_day_168_vs_reference_s_gf": [
+        0.39,
+        -6.3
+      ],
+      "before_first_endpoint_rounds_after_reference": 8,
+      "early_approx_s_gf": {
+        "1": [
+          70.0,
+          60.47
+        ],
+        "3": [
+          38.2,
+          61.57
+        ],
+        "6": [
+          38.59,
+          55.27
+        ],
+        "7": [
+          30.7,
+          53.3
+        ]
+      },
+      "endpoint": {
+        "crossed_by_day_126": 0,
+        "crossed_by_day_151": 0,
+        "first_step_day_approx": 212.0
+      },
+      "first_round_unknown_day": true,
+      "onset": {
+        "crossed_by_day_126": 1,
+        "crossed_by_day_151": 6,
+        "first_step_day_approx": 117.06
+      },
+      "reference_days": [
+        149,
+        150
+      ],
+      "sensitivity_in_pdf_points": {
+        "0": {
+          "adjacent_later_pairs_both_higher": [
+            0,
+            0
+          ],
+          "both_lower_at_reference_than_opening_even_with_error": false,
+          "later_both_higher_rounds": [
+            0,
+            0
+          ]
+        },
+        "0.25": {
+          "adjacent_later_pairs_both_higher": [
+            0,
+            0
+          ],
+          "both_lower_at_reference_than_opening_even_with_error": false,
+          "later_both_higher_rounds": [
+            0,
+            0
+          ]
+        },
+        "0.5": {
+          "adjacent_later_pairs_both_higher": [
+            0,
+            0
+          ],
+          "both_lower_at_reference_than_opening_even_with_error": false,
+          "later_both_higher_rounds": [
+            0,
+            0
+          ]
+        },
+        "1.5": {
+          "adjacent_later_pairs_both_higher": [
+            0,
+            0
+          ],
+          "both_lower_at_reference_than_opening_even_with_error": false,
+          "later_both_higher_rounds": [
+            0,
+            2
+          ]
+        }
+      }
+    }
+  },
+  "interpretation": "Group means on near dates, not a joint record for any animal. Control attrition precedes day 168.",
+  "points_per_unit_s_gf": [
+    0.56891,
+    0.43344
+  ],
+  "reference": "Last plotted observations before the second late-treatment marker. Already on treatment."
+}

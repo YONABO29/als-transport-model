@@ -1,0 +1,91 @@
+{
+  "by_pixel_perturbation": {
+    "0": {
+      "higher_L": [
+        4,
+        4
+      ],
+      "higher_R": [
+        3,
+        4
+      ],
+      "higher_both": [
+        3,
+        4
+      ],
+      "mean_L_kg_change": [
+        3.039597523,
+        6.332399509
+      ],
+      "mean_R_kg_change": [
+        3.658121356,
+        6.234517387
+      ],
+      "mean_bilateral_average_kg_change": [
+        3.348859439,
+        6.283458448
+      ],
+      "minimum_n_R_increases_all_intervals_at_least_three_visits": 1
+    },
+    "2": {
+      "higher_L": [
+        4,
+        4
+      ],
+      "higher_R": [
+        3,
+        4
+      ],
+      "higher_both": [
+        3,
+        4
+      ],
+      "mean_L_kg_change": [
+        2.560260844,
+        6.871205083
+      ],
+      "mean_R_kg_change": [
+        3.164951356,
+        6.772053162
+      ],
+      "mean_bilateral_average_kg_change": [
+        2.8626061,
+        6.821629123
+      ],
+      "minimum_n_R_increases_all_intervals_at_least_three_visits": 1
+    },
+    "4": {
+      "higher_L": [
+        4,
+        4
+      ],
+      "higher_R": [
+        3,
+        4
+      ],
+      "higher_both": [
+        3,
+        4
+      ],
+      "mean_L_kg_change": [
+        2.0935274,
+        7.425007679
+      ],
+      "mean_R_kg_change": [
+        2.677898317,
+        7.324549869
+      ],
+      "mean_bilateral_average_kg_change": [
+        2.385712859,
+        7.374778774
+      ],
+      "minimum_n_R_increases_all_intervals_at_least_three_visits": 1
+    }
+  },
+  "max_mismatch_at_join_px": 0.2728603849,
+  "min_coverage": 0.8108108108,
+  "n_panels": 4,
+  "n_same_color_as_elbow_flexion": 3,
+  "n_solid_line_segments": 30,
+  "source": "Thorarinsson et al. 2026, Fig. 1a–d; kg as plotted, first to last assessment"
+}

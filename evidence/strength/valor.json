@@ -1,0 +1,214 @@
+{
+  "arms": {
+    "delayed": {
+      "by_margin_allowance_pp": {
+        "0.05": {
+          "hhd_gain_outside_alsfrs_gain": [
+            0.0,
+            10.75
+          ],
+          "lower_nfl_hhd_gain_outside_alsfrs_stable_or_better": [
+            0.0,
+            13.15
+          ],
+          "overlap": [
+            0.0,
+            10.75
+          ]
+        },
+        "0.15": {
+          "hhd_gain_outside_alsfrs_gain": [
+            0.0,
+            10.85
+          ],
+          "lower_nfl_hhd_gain_outside_alsfrs_stable_or_better": [
+            0.0,
+            13.25
+          ],
+          "overlap": [
+            0.0,
+            10.85
+          ]
+        },
+        "10": {
+          "hhd_gain_outside_alsfrs_gain": [
+            0.0,
+            20.7
+          ],
+          "lower_nfl_hhd_gain_outside_alsfrs_stable_or_better": [
+            0.0,
+            23.1
+          ],
+          "overlap": [
+            0.0,
+            20.7
+          ]
+        },
+        "2": {
+          "hhd_gain_outside_alsfrs_gain": [
+            0.0,
+            12.7
+          ],
+          "lower_nfl_hhd_gain_outside_alsfrs_stable_or_better": [
+            0.0,
+            15.1
+          ],
+          "overlap": [
+            0.0,
+            12.7
+          ]
+        },
+        "5": {
+          "hhd_gain_outside_alsfrs_gain": [
+            0.0,
+            15.7
+          ],
+          "lower_nfl_hhd_gain_outside_alsfrs_stable_or_better": [
+            0.0,
+            18.1
+          ],
+          "overlap": [
+            0.0,
+            15.7
+          ]
+        }
+      },
+      "plug_in": {
+        "by_stratum": {
+          "higher": {
+            "both_higher": [
+              0,
+              7.7
+            ],
+            "hhd_gain_outside_alsfrs_stable_or_better_floor": 0,
+            "hhd_gain_without_alsfrs_gain_floor": 0
+          },
+          "lower": {
+            "both_higher": [
+              0,
+              13.1
+            ],
+            "hhd_gain_outside_alsfrs_stable_or_better_floor": 0,
+            "hhd_gain_without_alsfrs_gain_floor": 0
+          }
+        },
+        "overall_only": [
+          0,
+          10.7
+        ],
+        "weighted_from_strata": [
+          0.0,
+          10.7
+        ]
+      }
+    },
+    "early": {
+      "by_margin_allowance_pp": {
+        "0.05": {
+          "hhd_gain_outside_alsfrs_gain": [
+            11.0611111,
+            27.3027778
+          ],
+          "lower_nfl_hhd_gain_outside_alsfrs_stable_or_better": [
+            10.9,
+            50.05
+          ],
+          "overlap": [
+            0.0,
+            16.1944444
+          ]
+        },
+        "0.15": {
+          "hhd_gain_outside_alsfrs_gain": [
+            10.9555556,
+            27.4027778
+          ],
+          "lower_nfl_hhd_gain_outside_alsfrs_stable_or_better": [
+            10.7,
+            50.15
+          ],
+          "overlap": [
+            0.0,
+            16.3055556
+          ]
+        },
+        "10": {
+          "hhd_gain_outside_alsfrs_gain": [
+            1.6527778,
+            37.2527778
+          ],
+          "lower_nfl_hhd_gain_outside_alsfrs_stable_or_better": [
+            0.0,
+            60.0
+          ],
+          "overlap": [
+            0.0,
+            26.1555556
+          ]
+        },
+        "2": {
+          "hhd_gain_outside_alsfrs_gain": [
+            9.2083333,
+            29.2527778
+          ],
+          "lower_nfl_hhd_gain_outside_alsfrs_stable_or_better": [
+            7.0,
+            52.0
+          ],
+          "overlap": [
+            0.0,
+            18.1555556
+          ]
+        },
+        "5": {
+          "hhd_gain_outside_alsfrs_gain": [
+            6.375,
+            32.2527778
+          ],
+          "lower_nfl_hhd_gain_outside_alsfrs_stable_or_better": [
+            1.0,
+            55.0
+          ],
+          "overlap": [
+            0.0,
+            21.1555556
+          ]
+        }
+      },
+      "plug_in": {
+        "by_stratum": {
+          "higher": {
+            "both_higher": [
+              0,
+              6.9
+            ],
+            "hhd_gain_outside_alsfrs_stable_or_better_floor": 0,
+            "hhd_gain_without_alsfrs_gain_floor": 0
+          },
+          "lower": {
+            "both_higher": [
+              0,
+              26.5
+            ],
+            "hhd_gain_outside_alsfrs_stable_or_better_floor": 11.0,
+            "hhd_gain_without_alsfrs_gain_floor": 23.5
+          }
+        },
+        "overall_only": [
+          0,
+          21.0
+        ],
+        "weighted_from_strata": [
+          0.0,
+          16.15555556
+        ]
+      }
+    }
+  },
+  "caution": "Logical ranges conditional on coherent estimated marginals. Not confidence intervals, counts, or probabilities of treatment response.",
+  "possible_difference_in_overlap_pp": [
+    -10.75,
+    16.1944444
+  ],
+  "source": "Miller et al. Table 2 and eTable 4, week 148, SOD1 ALS. Units in percent."
+}

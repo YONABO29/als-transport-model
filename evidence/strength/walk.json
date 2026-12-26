@@ -1,0 +1,102 @@
+{
+  "three_visits": {
+    "assignment_sensitivity": {
+      "legs_above_first_at_last_possible": [
+        0,
+        1
+      ],
+      "minimum_prior_loss_kgf": 1.1,
+      "minimum_regained_kgf": 0.4,
+      "possible_orders_after_first": 4
+    },
+    "case_reports": 1,
+    "mean_quadriceps_kgf": {
+      "end_pct_first": 97.644,
+      "lost": 1.7,
+      "max_per_reading_error_below_which_rebound_positive": 0.625,
+      "pct_of_loss_by_per_reading_allowance": {
+        "0": [
+          73.5294,
+          73.5294
+        ],
+        "0.1": [
+          61.7647,
+          85.2941
+        ],
+        "0.25": [
+          44.1176,
+          104.1667
+        ],
+        "0.5": [
+          14.7059,
+          178.5714
+        ],
+        "0.625": [
+          0.0,
+          277.7778
+        ],
+        "1": null
+      },
+      "regained": 1.25,
+      "regained_pct_loss": 73.5294,
+      "remaining_gap": 0.45
+    },
+    "ten_m_max_speed_delta_m_per_s_first_to_last": -0.47554,
+    "ten_m_max_time_delta_s_first_to_last": 2.8,
+    "two_min_m": {
+      "end_pct_first": 81.1825,
+      "lost": 76.2,
+      "max_per_reading_error_below_which_rebound_positive": 23.3,
+      "pct_of_loss_by_per_reading_allowance": {
+        "0": [
+          61.1549,
+          61.1549
+        ],
+        "1": [
+          58.5302,
+          63.7795
+        ],
+        "10": [
+          34.9081,
+          87.4016
+        ],
+        "20": [
+          8.6614,
+          128.7293
+        ],
+        "23.3": [
+          0.0,
+          157.4324
+        ],
+        "5": [
+          48.0315,
+          74.2782
+        ]
+      },
+      "regained": 46.6,
+      "regained_pct_loss": 61.1549,
+      "remaining_gap": 29.6
+    },
+    "visits": [
+      1,
+      4,
+      7
+    ]
+  },
+  "two_other_reports": {
+    "first_abstract_P2_4A_346": {
+      "fac_change": 2.0,
+      "knee_extension_change_kgf": -0.3,
+      "ten_m_time_delta_s": -3.44
+    },
+    "separate_abstract_M3_4_05": {
+      "alsfrs_change": 0.0,
+      "knee_extension_changes_kgf_per_kg_sorted": [
+        -0.01,
+        0.0
+      ],
+      "ten_m_max_speed_delta_m_per_min": 4.8,
+      "two_min_change_m": 13.0
+    }
+  }
+}

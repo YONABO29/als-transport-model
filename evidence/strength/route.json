@@ -1,0 +1,883 @@
+{
+  "animal_maxima": {
+    "combined": {
+      "all_available_tetanic": {
+        "cross_pairs": 77,
+        "difference": -12.70324675,
+        "equal": 0,
+        "leave_one_row_out": [
+          -15.42542857,
+          -7.974428571
+        ],
+        "trained": {
+          "max": 51.82,
+          "mean": 43.80857143,
+          "median": 44.68,
+          "min": 34.85,
+          "n": 7,
+          "sem": 2.438365405
+        },
+        "trained_strictly_higher": 28,
+        "untrained": {
+          "max": 103.8,
+          "mean": 56.51181818,
+          "median": 46.52,
+          "min": 29.29,
+          "n": 11,
+          "sem": 7.090843368
+        },
+        "welch95_descriptive": [
+          -29.00824223,
+          3.601748725
+        ]
+      },
+      "common_10_20_40": {
+        "cross_pairs": 77,
+        "difference": -12.74025974,
+        "equal": 0,
+        "leave_one_row_out": [
+          -15.45671429,
+          -8.005714286
+        ],
+        "trained": {
+          "max": 51.45,
+          "mean": 43.71428571,
+          "median": 44.45,
+          "min": 34.85,
+          "n": 7,
+          "sem": 2.404624371
+        },
+        "trained_strictly_higher": 28,
+        "untrained": {
+          "max": 103.8,
+          "mean": 56.45454545,
+          "median": 46.52,
+          "min": 29.29,
+          "n": 11,
+          "sem": 7.098483111
+        },
+        "welch95_descriptive": [
+          -29.04605166,
+          3.565532182
+        ]
+      }
+    },
+    "isolated": {
+      "all_available_tetanic": {
+        "cross_pairs": 77,
+        "difference": 7.089832468,
+        "equal": 0,
+        "leave_one_row_out": [
+          6.312118182,
+          7.772118182
+        ],
+        "trained": {
+          "max": 12.63,
+          "mean": 7.963714286,
+          "median": 8.686,
+          "min": 3.87,
+          "n": 7,
+          "sem": 1.120174853
+        },
+        "trained_strictly_higher": 77,
+        "untrained": {
+          "max": 2.242,
+          "mean": 0.8738818182,
+          "median": 0.6414,
+          "min": 0.2414,
+          "n": 11,
+          "sem": 0.1990213857
+        },
+        "welch95_descriptive": [
+          4.345734887,
+          9.833930048
+        ]
+      },
+      "common_10_20_40": {
+        "cross_pairs": 77,
+        "difference": 7.109287013,
+        "equal": 0,
+        "leave_one_row_out": [
+          6.331572727,
+          7.791572727
+        ],
+        "trained": {
+          "max": 12.63,
+          "mean": 7.963714286,
+          "median": 8.686,
+          "min": 3.87,
+          "n": 7,
+          "sem": 1.120174853
+        },
+        "trained_strictly_higher": 77,
+        "untrained": {
+          "max": 2.242,
+          "mean": 0.8544272727,
+          "median": 0.6414,
+          "min": 0.2414,
+          "n": 11,
+          "sem": 0.1940432581
+        },
+        "welch95_descriptive": [
+          4.365424379,
+          9.853149647
+        ]
+      }
+    }
+  },
+  "at_20Hz": {
+    "trained": {
+      "paired_lower_count": 5,
+      "paired_mean_combined": {
+        "max": 50.76,
+        "mean": 42.85,
+        "median": 43.66,
+        "min": 34.85,
+        "n": 5,
+        "sem": 3.214121964
+      },
+      "paired_mean_opposite": {
+        "max": 100.6,
+        "mean": 73.674,
+        "median": 64.15,
+        "min": 42.6,
+        "n": 5,
+        "sem": 11.32356198
+      },
+      "paired_total": 5,
+      "possible_lower_if_missing_assigned_either_way": [
+        5,
+        7
+      ],
+      "ratios": {
+        "mean_O_over_mean_E_minus_mean_O_pct": 20.84605355,
+        "mean_O_over_mean_E_pct": 17.25009046,
+        "mean_individual_O_over_E_minus_O_pct": {
+          "max": 44.127378,
+          "mean": 22.72417767,
+          "median": 21.42669186,
+          "min": 8.202323992,
+          "n": 7,
+          "sem": 4.523773716
+        },
+        "mean_individual_O_over_E_pct": {
+          "max": 30.6169297,
+          "mean": 17.8811741,
+          "median": 17.64578408,
+          "min": 7.580543272,
+          "n": 7,
+          "sem": 2.884936428
+        }
+      }
+    },
+    "untrained": {
+      "paired_lower_count": 3,
+      "paired_mean_combined": {
+        "max": 103.8,
+        "mean": 61.06375,
+        "median": 48.25,
+        "min": 29.29,
+        "n": 8,
+        "sem": 9.338135891
+      },
+      "paired_mean_opposite": {
+        "max": 97.86,
+        "mean": 60.17875,
+        "median": 62.705,
+        "min": 22.07,
+        "n": 8,
+        "sem": 8.792050475
+      },
+      "paired_total": 8,
+      "possible_lower_if_missing_assigned_either_way": [
+        3,
+        6
+      ],
+      "ratios": {
+        "mean_O_over_mean_E_minus_mean_O_pct": 1.455469896,
+        "mean_O_over_mean_E_pct": 1.434589872,
+        "mean_individual_O_over_E_minus_O_pct": {
+          "max": 5.254523296,
+          "mean": 1.725800581,
+          "median": 1.288463717,
+          "min": 0.2130734616,
+          "n": 11,
+          "sem": 0.4520742159
+        },
+        "mean_individual_O_over_E_pct": {
+          "max": 4.992206635,
+          "mean": 1.677450743,
+          "median": 1.272073512,
+          "min": 0.2126204239,
+          "n": 11,
+          "sem": 0.4291844416
+        }
+      }
+    }
+  },
+  "by_setting": {
+    "10Hz": {
+      "combined": {
+        "cross_pairs": 77,
+        "difference": -11.07142857,
+        "equal": 0,
+        "leave_one_row_out": [
+          -13.43642857,
+          -7.336428571
+        ],
+        "trained": {
+          "max": 47.56,
+          "mean": 37.88857143,
+          "median": 37.8,
+          "min": 26.43,
+          "n": 7,
+          "sem": 2.680725229
+        },
+        "trained_strictly_higher": 27,
+        "untrained": {
+          "max": 86.31,
+          "mean": 48.96,
+          "median": 43.69,
+          "min": 25.31,
+          "n": 11,
+          "sem": 5.993734911
+        },
+        "welch95_descriptive": [
+          -25.2029374,
+          3.06008026
+        ]
+      },
+      "isolated": {
+        "cross_pairs": 77,
+        "difference": 5.823867532,
+        "equal": 0,
+        "leave_one_row_out": [
+          4.815581818,
+          6.518581818
+        ],
+        "trained": {
+          "max": 12.63,
+          "mean": 6.580285714,
+          "median": 7.04,
+          "min": 2.412,
+          "n": 7,
+          "sem": 1.377472871
+        },
+        "trained_strictly_higher": 77,
+        "untrained": {
+          "max": 2.065,
+          "mean": 0.7564181818,
+          "median": 0.5771,
+          "min": 0.2345,
+          "n": 11,
+          "sem": 0.1762744693
+        },
+        "welch95_descriptive": [
+          2.451856429,
+          9.195878635
+        ]
+      },
+      "isolated_ratio_means": 8.699269627,
+      "opposite": {
+        "cross_pairs": 40,
+        "difference": 16.3405,
+        "equal": 0,
+        "leave_one_row_out": [
+          10.1475,
+          23.48942857
+        ],
+        "trained": {
+          "max": 88.1,
+          "mean": 63.328,
+          "median": 67.17,
+          "min": 35.09,
+          "n": 5,
+          "sem": 11.3341177
+        },
+        "trained_strictly_higher": 24,
+        "untrained": {
+          "max": 97.03,
+          "mean": 46.9875,
+          "median": 41.945,
+          "min": 19.32,
+          "n": 8,
+          "sem": 8.823073191
+        },
+        "welch95_descriptive": [
+          -16.42847973,
+          49.10947973
+        ]
+      },
+      "paired_combined_minus_opposite": {
+        "cross_pairs": 40,
+        "difference": -31.55975,
+        "equal": 0,
+        "leave_one_row_out": [
+          -38.90375,
+          -26.12875
+        ],
+        "trained": {
+          "max": 4.42,
+          "mean": -24.956,
+          "median": -34.37,
+          "min": -46.68,
+          "n": 5,
+          "sem": 9.74756821
+        },
+        "trained_strictly_higher": 7,
+        "untrained": {
+          "max": 35.63,
+          "mean": 6.60375,
+          "median": 9.395,
+          "min": -23.63,
+          "n": 8,
+          "sem": 7.811586389
+        },
+        "welch95_descriptive": [
+          -59.95110425,
+          -3.168395749
+        ]
+      }
+    },
+    "20Hz": {
+      "combined": {
+        "cross_pairs": 77,
+        "difference": -12.76090909,
+        "equal": 0,
+        "leave_one_row_out": [
+          -15.451,
+          -8.0
+        ],
+        "trained": {
+          "max": 50.76,
+          "mean": 43.43,
+          "median": 43.66,
+          "min": 34.85,
+          "n": 7,
+          "sem": 2.320318123
+        },
+        "trained_strictly_higher": 29,
+        "untrained": {
+          "max": 103.8,
+          "mean": 56.19090909,
+          "median": 46.44,
+          "min": 29.29,
+          "n": 11,
+          "sem": 7.136613591
+        },
+        "welch95_descriptive": [
+          -29.11110244,
+          3.589284253
+        ]
+      },
+      "isolated": {
+        "cross_pairs": 77,
+        "difference": 6.685605195,
+        "equal": 0,
+        "leave_one_row_out": [
+          6.155890909,
+          7.334224242
+        ],
+        "trained": {
+          "max": 10.67,
+          "mean": 7.491714286,
+          "median": 8.686,
+          "min": 3.6,
+          "n": 7,
+          "sem": 0.9397789181
+        },
+        "trained_strictly_higher": 77,
+        "untrained": {
+          "max": 2.242,
+          "mean": 0.8061090909,
+          "median": 0.6276,
+          "min": 0.2207,
+          "n": 11,
+          "sem": 0.1828728527
+        },
+        "welch95_descriptive": [
+          4.382561811,
+          8.988648579
+        ]
+      },
+      "isolated_ratio_means": 9.293672991,
+      "opposite": {
+        "cross_pairs": 40,
+        "difference": 13.49525,
+        "equal": 0,
+        "leave_one_row_out": [
+          6.76375,
+          21.26375
+        ],
+        "trained": {
+          "max": 100.6,
+          "mean": 73.674,
+          "median": 64.15,
+          "min": 42.6,
+          "n": 5,
+          "sem": 11.32356198
+        },
+        "trained_strictly_higher": 26,
+        "untrained": {
+          "max": 97.86,
+          "mean": 60.17875,
+          "median": 62.705,
+          "min": 22.07,
+          "n": 8,
+          "sem": 8.792050475
+        },
+        "welch95_descriptive": [
+          -19.22249035,
+          46.21299035
+        ]
+      },
+      "paired_combined_minus_opposite": {
+        "cross_pairs": 40,
+        "difference": -31.709,
+        "equal": 0,
+        "leave_one_row_out": [
+          -39.39971429,
+          -25.56
+        ],
+        "trained": {
+          "max": -6.4,
+          "mean": -30.824,
+          "median": -27.09,
+          "min": -55.42,
+          "n": 5,
+          "sem": 9.900035657
+        },
+        "trained_strictly_higher": 7,
+        "untrained": {
+          "max": 24.41,
+          "mean": 0.885,
+          "median": 11.8,
+          "min": -52.95,
+          "n": 8,
+          "sem": 9.355055547
+        },
+        "welch95_descriptive": [
+          -62.12240015,
+          -1.295599853
+        ]
+      }
+    },
+    "40Hz": {
+      "combined": {
+        "cross_pairs": 77,
+        "difference": -12.23051948,
+        "equal": 0,
+        "leave_one_row_out": [
+          -14.93942857,
+          -8.128428571
+        ],
+        "trained": {
+          "max": 51.45,
+          "mean": 42.33857143,
+          "median": 43.9,
+          "min": 33.32,
+          "n": 7,
+          "sem": 2.614633206
+        },
+        "trained_strictly_higher": 25,
+        "untrained": {
+          "max": 95.59,
+          "mean": 54.56909091,
+          "median": 46.52,
+          "min": 27.48,
+          "n": 11,
+          "sem": 6.465021332
+        },
+        "welch95_descriptive": [
+          -27.30095665,
+          2.839917686
+        ]
+      },
+      "isolated": {
+        "cross_pairs": 77,
+        "difference": 5.713138961,
+        "equal": 0,
+        "leave_one_row_out": [
+          5.122615152,
+          6.614281818
+        ],
+        "trained": {
+          "max": 10.04,
+          "mean": 6.496857143,
+          "median": 7.299,
+          "min": 1.09,
+          "n": 7,
+          "sem": 1.206257227
+        },
+        "trained_strictly_higher": 74,
+        "untrained": {
+          "max": 2.122,
+          "mean": 0.7837181818,
+          "median": 0.5449,
+          "min": 0.1563,
+          "n": 11,
+          "sem": 0.1956759649
+        },
+        "welch95_descriptive": [
+          2.758983002,
+          8.66729492
+        ]
+      },
+      "isolated_ratio_means": 8.289787443,
+      "opposite": {
+        "cross_pairs": 40,
+        "difference": 8.42025,
+        "equal": 0,
+        "leave_one_row_out": [
+          2.12625,
+          16.04625
+        ],
+        "trained": {
+          "max": 96.79,
+          "mean": 71.614,
+          "median": 73.6,
+          "min": 41.11,
+          "n": 5,
+          "sem": 11.57126553
+        },
+        "trained_strictly_higher": 24,
+        "untrained": {
+          "max": 105.8,
+          "mean": 63.19375,
+          "median": 66.345,
+          "min": 23.82,
+          "n": 8,
+          "sem": 9.465640107
+        },
+        "welch95_descriptive": [
+          -25.47164923,
+          42.31214923
+        ]
+      },
+      "paired_combined_minus_opposite": {
+        "cross_pairs": 40,
+        "difference": -24.94975,
+        "equal": 0,
+        "leave_one_row_out": [
+          -32.94742857,
+          -19.10875
+        ],
+        "trained": {
+          "max": -7.79,
+          "mean": -28.966,
+          "median": -22.15,
+          "min": -52.33,
+          "n": 5,
+          "sem": 8.881563263
+        },
+        "trained_strictly_higher": 8,
+        "untrained": {
+          "max": 27.71,
+          "mean": -4.01625,
+          "median": 0.675,
+          "min": -60.0,
+          "n": 8,
+          "sem": 9.877626403
+        },
+        "welch95_descriptive": [
+          -54.29401225,
+          4.39451225
+        ]
+      }
+    },
+    "80Hz": {
+      "combined": {
+        "cross_pairs": 55,
+        "difference": -10.32236364,
+        "equal": 0,
+        "leave_one_row_out": [
+          -13.031,
+          -6.649
+        ],
+        "trained": {
+          "max": 51.82,
+          "mean": 41.704,
+          "median": 44.68,
+          "min": 30.88,
+          "n": 5,
+          "sem": 4.38803897
+        },
+        "trained_strictly_higher": 21,
+        "untrained": {
+          "max": 88.76,
+          "mean": 52.02636364,
+          "median": 46.06,
+          "min": 24.94,
+          "n": 11,
+          "sem": 5.904789315
+        },
+        "welch95_descriptive": [
+          -26.13664723,
+          5.491919959
+        ]
+      },
+      "isolated": {
+        "cross_pairs": 77,
+        "difference": 4.909984416,
+        "equal": 0,
+        "leave_one_row_out": [
+          4.228960606,
+          5.620460606
+        ],
+        "trained": {
+          "max": 9.759,
+          "mean": 5.672857143,
+          "median": 6.387,
+          "min": 1.41,
+          "n": 7,
+          "sem": 1.140292891
+        },
+        "trained_strictly_higher": 74,
+        "untrained": {
+          "max": 2.069,
+          "mean": 0.7628727273,
+          "median": 0.5794,
+          "min": 0.1127,
+          "n": 11,
+          "sem": 0.2008734328
+        },
+        "welch95_descriptive": [
+          2.116686451,
+          7.70328238
+        ]
+      },
+      "isolated_ratio_means": 7.436177674,
+      "opposite": {
+        "cross_pairs": 40,
+        "difference": 8.4245,
+        "equal": 0,
+        "leave_one_row_out": [
+          2.7775,
+          16.025
+        ],
+        "trained": {
+          "max": 91.16,
+          "mean": 68.572,
+          "median": 70.44,
+          "min": 38.17,
+          "n": 5,
+          "sem": 10.11682332
+        },
+        "trained_strictly_higher": 24,
+        "untrained": {
+          "max": 101.5,
+          "mean": 60.1475,
+          "median": 60.715,
+          "min": 23.52,
+          "n": 8,
+          "sem": 9.160893155
+        },
+        "welch95_descriptive": [
+          -22.17097226,
+          39.01997226
+        ]
+      },
+      "paired_combined_minus_opposite": {
+        "cross_pairs": 40,
+        "difference": -23.17675,
+        "equal": 0,
+        "leave_one_row_out": [
+          -30.56942857,
+          -18.25942857
+        ],
+        "trained": {
+          "max": -7.29,
+          "mean": -26.868,
+          "median": -22.56,
+          "min": -46.48,
+          "n": 5,
+          "sem": 7.11096857
+        },
+        "trained_strictly_higher": 8,
+        "untrained": {
+          "max": 30.73,
+          "mean": -3.69125,
+          "median": -2.635,
+          "min": -55.44,
+          "n": 8,
+          "sem": 9.634881095
+        },
+        "welch95_descriptive": [
+          -49.53488027,
+          3.181380271
+        ]
+      }
+    },
+    "Twitch": {
+      "combined": {
+        "cross_pairs": 77,
+        "difference": -4.454051948,
+        "equal": 0,
+        "leave_one_row_out": [
+          -5.644075758,
+          -3.010442857
+        ],
+        "trained": {
+          "max": 21.74,
+          "mean": 14.59985714,
+          "median": 14.66,
+          "min": 7.299,
+          "n": 7,
+          "sem": 1.818256627
+        },
+        "trained_strictly_higher": 28,
+        "untrained": {
+          "max": 33.49,
+          "mean": 19.05390909,
+          "median": 16.79,
+          "min": 8.113,
+          "n": 11,
+          "sem": 2.620107911
+        },
+        "welch95_descriptive": [
+          -11.22071735,
+          2.312613456
+        ]
+      },
+      "isolated": {
+        "cross_pairs": 77,
+        "difference": 2.646838701,
+        "equal": 0,
+        "leave_one_row_out": [
+          2.201100606,
+          3.026767273
+        ],
+        "trained": {
+          "max": 5.844,
+          "mean": 3.169571429,
+          "median": 2.78,
+          "min": 0.89,
+          "n": 7,
+          "sem": 0.5984462763
+        },
+        "trained_strictly_higher": 75,
+        "untrained": {
+          "max": 1.835,
+          "mean": 0.5227327273,
+          "median": 0.4299,
+          "min": 0.09426,
+          "n": 11,
+          "sem": 0.1545693684
+        },
+        "welch95_descriptive": [
+          1.17694892,
+          4.116728483
+        ]
+      },
+      "isolated_ratio_means": 6.063464679,
+      "opposite": {
+        "cross_pairs": 40,
+        "difference": 4.29225,
+        "equal": 0,
+        "leave_one_row_out": [
+          1.70625,
+          7.867428571
+        ],
+        "trained": {
+          "max": 36.02,
+          "mean": 25.676,
+          "median": 27.58,
+          "min": 12.3,
+          "n": 5,
+          "sem": 3.972825946
+        },
+        "trained_strictly_higher": 29,
+        "untrained": {
+          "max": 46.41,
+          "mean": 21.38375,
+          "median": 19.86,
+          "min": 11.17,
+          "n": 8,
+          "sem": 4.024813189
+        },
+        "welch95_descriptive": [
+          -8.266567926,
+          16.85106793
+        ]
+      },
+      "paired_combined_minus_opposite": {
+        "cross_pairs": 40,
+        "difference": -10.222575,
+        "equal": 0,
+        "leave_one_row_out": [
+          -12.06262857,
+          -8.595625
+        ],
+        "trained": {
+          "max": -5.001,
+          "mean": -10.3722,
+          "median": -7.88,
+          "min": -16.88,
+          "n": 5,
+          "sem": 2.575066376
+        },
+        "trained_strictly_higher": 5,
+        "untrained": {
+          "max": 7.51,
+          "mean": -0.149625,
+          "median": 1.35,
+          "min": -13.03,
+          "n": 8,
+          "sem": 2.678390868
+        },
+        "welch95_descriptive": [
+          -18.45938545,
+          -1.985764551
+        ]
+      }
+    }
+  },
+  "isolated_median_across_four": {
+    "cross_pairs": 77,
+    "difference": 5.863246753,
+    "equal": 0,
+    "leave_one_row_out": [
+      5.243901515,
+      6.474734848
+    ],
+    "trained": {
+      "max": 10.355,
+      "mean": 6.638928571,
+      "median": 7.0665,
+      "min": 2.97,
+      "n": 7,
+      "sem": 1.037672599
+    },
+    "trained_strictly_higher": 77,
+    "untrained": {
+      "max": 2.0955,
+      "mean": 0.7756818182,
+      "median": 0.6035,
+      "min": 0.19425,
+      "n": 11,
+      "sem": 0.1864221515
+    },
+    "welch95_descriptive": [
+      3.321153973,
+      8.405339533
+    ]
+  },
+  "max_percentage_discrepancy_prism": 4.956405078e-06,
+  "possible_side_deficit_fraction_difference_pp": [
+    16.88311688,
+    72.72727273
+  ],
+  "remove_one_id_prefix_20Hz": {
+    "combined": [
+      -23.39452381,
+      -0.6129166667
+    ],
+    "isolated": [
+      5.801490909,
+      7.334224242
+    ]
+  },
+  "source": "Bryson et al. UCL v1. Forces in recorded g. Observations are endpoint rows.",
+  "unit": "g on the recorded scale, not an object weight",
+  "workbook_nonempty_numeric_cells_compared": 243
+}

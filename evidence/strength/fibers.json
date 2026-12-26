@@ -1,0 +1,240 @@
+{
+  "caution": "One representative experiment. Different well counts by panel. N denotes necrostatin-1. Stress is calculated from velocity, not independent. No paired, clinical or pre-exposure rescue interpretation.",
+  "results": {
+    "5b_iii_peak_velocity_um_s": {
+      "N_high_contrast": {
+        "treated_minus_mutant_over_corrected_minus_mutant": 0.3584627143,
+        "treated_minus_mutant_over_wildtype_minus_mutant": 0.6608714673,
+        "treated_over_corrected": 0.6318521878,
+        "treated_over_wildtype": 0.8568529388
+      },
+      "N_high_contrast_range_if_each_top_shifts_2_px": {
+        "treated_minus_mutant_over_corrected_minus_mutant": [
+          0.3015811415,
+          0.4153442871
+        ],
+        "treated_minus_mutant_over_wildtype_minus_mutant": [
+          0.5560030752,
+          0.7657398595
+        ],
+        "treated_over_corrected": [
+          0.6056467199,
+          0.6589272374
+        ],
+        "treated_over_wildtype": [
+          0.8166458173,
+          0.8988801205
+        ]
+      },
+      "approximate_means": {
+        "G298S": 35.41816806,
+        "G298S_N_high": 52.51479828,
+        "corrected": 83.1124736,
+        "wildtype": 61.28799459
+      },
+      "bar_tops_y_px": [
+        704.7748135,
+        672.5963168,
+        742.9178604,
+        717.710209
+      ],
+      "ticks_y_px": [
+        573.9758621,
+        647.7075919,
+        721.3917217,
+        795.1391941
+      ],
+      "units_per_px": 0.6782317783
+    },
+    "5b_iv_estimated_peak_stress_kPa": {
+      "N_high_contrast": {
+        "treated_minus_mutant_over_corrected_minus_mutant": 0.3471060389,
+        "treated_minus_mutant_over_wildtype_minus_mutant": 0.6384245892,
+        "treated_over_corrected": 0.6224362398,
+        "treated_over_wildtype": 0.8455633467
+      },
+      "N_high_contrast_range_if_each_top_shifts_2_px": {
+        "treated_minus_mutant_over_corrected_minus_mutant": [
+          0.2975866944,
+          0.3966253835
+        ],
+        "treated_minus_mutant_over_wildtype_minus_mutant": [
+          0.5473447356,
+          0.7295044428
+        ],
+        "treated_over_corrected": [
+          0.5995335809,
+          0.6460042818
+        ],
+        "treated_over_wildtype": [
+          0.8103500743,
+          0.8821736658
+        ]
+      },
+      "approximate_means": {
+        "G298S": 2.658584084,
+        "G298S_N_high": 3.924045829,
+        "corrected": 6.304333807,
+        "wildtype": 4.640747313
+      },
+      "bar_tops_y_px": [
+        695.17797,
+        658.3189624,
+        739.0954758,
+        711.0574602
+      ],
+      "ticks_y_px": [
+        576.4364821,
+        620.8475836,
+        665.0,
+        709.4763158,
+        753.7565112,
+        798.0
+      ],
+      "units_per_px": 0.04513378418
+    },
+    "5d_i_axon_axis_units": {
+      "N_high_contrast": {
+        "treated_over_corrected": 1.059275075,
+        "treated_over_wildtype": 0.9594033491
+      },
+      "N_high_contrast_range_if_each_top_shifts_2_px": {},
+      "approximate_means": {
+        "G298S": 65795133.67,
+        "G298S_N_high": 80446985.91,
+        "G298S_N_low": 74913447.4,
+        "G298S_N_mid": 76409964.58,
+        "corrected": 75945321.32,
+        "wildtype": 83851058.04
+      },
+      "bar_tops_y_px": [
+        1640.624698,
+        1675.472135,
+        1720.212814,
+        1680.020498,
+        1673.424049,
+        1655.629396
+      ],
+      "ticks_y_px": [
+        1569.442308,
+        1613.667702,
+        1657.682743,
+        1701.825,
+        1745.929889,
+        1789.835664
+      ],
+      "units_per_px": 226867.0924
+    },
+    "5d_ii_SV2_number": {
+      "N_high_contrast": {
+        "treated_over_corrected": 1.041903926,
+        "treated_over_wildtype": 1.030700804
+      },
+      "N_high_contrast_range_if_each_top_shifts_2_px": {},
+      "approximate_means": {
+        "G298S": 169494.8502,
+        "G298S_N_high": 218460.0297,
+        "G298S_N_low": 193910.111,
+        "G298S_N_mid": 208787.0823,
+        "corrected": 209673.8713,
+        "wildtype": 211952.9051
+      },
+      "bar_tops_y_px": [
+        1699.591354,
+        1702.94274,
+        1762.027167,
+        1726.123811,
+        1704.24679,
+        1690.022437
+      ],
+      "ticks_y_px": [
+        1570.115523,
+        1643.633218,
+        1717.140803,
+        1790.694915
+      ],
+      "units_per_px": 680.0272627
+    },
+    "5d_iii_NMJ_number": {
+      "N_high_contrast": {
+        "treated_minus_mutant_over_corrected_minus_mutant": 2.191348399,
+        "treated_minus_mutant_over_wildtype_minus_mutant": 2.658193315,
+        "treated_over_corrected": 1.447985573,
+        "treated_over_wildtype": 1.550373223
+      },
+      "N_high_contrast_range_if_each_top_shifts_2_px": {
+        "treated_minus_mutant_over_corrected_minus_mutant": [
+          1.991448776,
+          2.435857302
+        ],
+        "treated_minus_mutant_over_wildtype_minus_mutant": [
+          2.369655239,
+          3.026740553
+        ],
+        "treated_over_corrected": [
+          1.402640831,
+          1.49507481
+        ],
+        "treated_over_wildtype": [
+          1.499857638,
+          1.602972489
+        ]
+      },
+      "approximate_means": {
+        "G298S": 903.0352764,
+        "G298S_N_high": 2095.5928,
+        "G298S_N_low": 897.8033066,
+        "G298S_N_mid": 1785.803378,
+        "corrected": 1447.247016,
+        "wildtype": 1351.669887
+      },
+      "bar_tops_y_px": [
+        1690.642285,
+        1683.643813,
+        1723.492788,
+        1723.875891,
+        1658.853602,
+        1636.169801
+      ],
+      "ticks_y_px": [
+        1569.946128,
+        1643.114583,
+        1716.339416,
+        1789.616004
+      ],
+      "units_per_px": 13.6568566
+    },
+    "5d_iv_NMJ_volume_um3": {
+      "N_high_contrast": {
+        "treated_over_corrected": 1.151018627,
+        "treated_over_wildtype": 1.213729566
+      },
+      "N_high_contrast_range_if_each_top_shifts_2_px": {},
+      "approximate_means": {
+        "G298S": 246.7601551,
+        "G298S_N_high": 299.6923804,
+        "G298S_N_low": 282.2280231,
+        "G298S_N_mid": 275.3430052,
+        "corrected": 260.3714427,
+        "wildtype": 246.9185795
+      },
+      "bar_tops_y_px": [
+        1683.712462,
+        1668.885876,
+        1683.887064,
+        1644.797438,
+        1652.385511,
+        1625.549729
+      ],
+      "ticks_y_px": [
+        1570.105009,
+        1625.183099,
+        1680.311864,
+        1735.422024,
+        1790.527763
+      ],
+      "units_per_px": 0.9073473432
+    }
+  },
+  "source": "Cheesbrough et al., Biofabrication 2023, Fig. 5b,d. Approximate digitizations."
+}

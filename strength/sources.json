@@ -1,0 +1,424 @@
+{
+  "chen": {
+    "bytes": 3134855,
+    "doi": "10.1038/s41591-026-04491-7",
+    "location": "Supplementary Tables S79–83, S96–97 and S100–101 on PDF pp. 87–91, 104–105 and 108–109, scale on p. 138",
+    "name": "41591_2026_4491_MOESM1_ESM.pdf",
+    "sha256": "390b4061850583787007a84cfabd79a6235a9fdad919cdfa66a49dd28db9c540",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13375534.1/41591_2026_4491_MOESM1_ESM.pdf"
+  },
+  "chen_mouse": {
+    "bytes": 12740170,
+    "doi": "10.1038/s41591-026-04491-7",
+    "location": "Fig. 1b, c, e, f and g, motor performance and onset timing, page 3",
+    "name": "PMC13375534.1.pdf",
+    "sha256": "2f429384303f6e3848553b6f66dfb7ff7453c7680c1683bb7f1dccbb8bdd4dcd",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13375534.1/PMC13375534.1.pdf"
+  },
+  "ehime": {
+    "bytes": 945064,
+    "doi": "10.15082/jsnt.34.1_43",
+    "location": "Results (pp. 44-45), Fig. 2 and p. 46",
+    "name": "jsnt34_43.pdf",
+    "sha256": "2d042b96f77ad849273eafcf2f9d5f17d5d8c2e3ffc384327c0f5e4562332975",
+    "url": "https://www.jstage.jst.go.jp/article/jsnt/34/1/34_43/_pdf/-char/ja"
+  },
+  "fibers": {
+    "bytes": 7733046,
+    "doi": "10.1088/1758-5090/acf39e",
+    "location": "Fig 5",
+    "name": "PMC10478173.1.pdf",
+    "sha256": "56a13289daf2ebd5686257e90141656c65b2004232d03792828ea3cb577cab73",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10478173.1/PMC10478173.1.pdf"
+  },
+  "forces": {
+    "bytes": 67725,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "Sheet1, M:V and AR:AV, rows 24-35 and 42-48",
+    "name": "ucl43369263.xlsx",
+    "sha256": "aa2a9224bb35066fde19511eb050c4144c78010793c7eb8836f0883bcdb2d11e",
+    "url": "https://ndownloader.figshare.com/files/43369263"
+  },
+  "hayden": {
+    "bytes": 119544,
+    "doi": "10.1371/journal.pdig.0000744.s012",
+    "location": "Raw Data and Note, linked to 10.1371/journal.pdig.0000744",
+    "name": "pdig.0000744.s012.xlsx",
+    "sha256": "4af3f864b1b0ff3a5b2282bb62e463e62a937db11a34472504c86091d9607f6f",
+    "url": "https://ndownloader.figshare.com/files/52903300"
+  },
+  "hu": {
+    "bytes": 473033,
+    "doi": "10.1097/MD.0000000000037401",
+    "location": "Figs. 1 and 2, matched plotted dates",
+    "name": "PMC10906646.1.pdf",
+    "sha256": "b6eff82713a46d300e9a0f667c42321febf6dbaafa20a537ebe1551b02befb2d",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10906646.1/PMC10906646.1.pdf"
+  },
+  "iceland": {
+    "bytes": 1208130,
+    "doi": "10.1007/s00415-025-13579-y",
+    "location": "Fig 1a-d",
+    "name": "PMC12894152.1.pdf",
+    "sha256": "6707aa6657f1e507af0ad606a45b03b18b23662ce30f0b4c284f07a73524f6f3",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12894152.1/PMC12894152.1.pdf"
+  },
+  "intent": {
+    "bytes": 50688689,
+    "doi": "10.5281/zenodo.20037934",
+    "location": "EMG_data (ALS RMS, labels), onset and error models v1.0.0",
+    "name": "zen20037933.zip",
+    "sha256": "3bdd2ad01328219bfae97ae32dc79f8f378ff7da6de79e6f6bae18add1a7e9e9",
+    "url": "https://zenodo.org/api/records/20037934/files/TUM-ICS/EMG-soft-hand-exoskeleton-v1.0.0.zip/content"
+  },
+  "iwanaga": {
+    "bytes": 173593,
+    "doi": "10.32298/kyushupt.2021.0_21",
+    "location": "Page 64, abstract 5-1",
+    "name": "kyushu2021_21.pdf",
+    "sha256": "bebdb9de543ab46ab85ff652df83676e229e90376dbcd0d964ab5b8498808306",
+    "url": "https://www.jstage.jst.go.jp/article/kyushupt/2021/0/2021_21/_pdf/-char/ja"
+  },
+  "jensen": {
+    "bytes": 1953241,
+    "doi": "10.1155/2017/1436519",
+    "location": "Fig. 2b,d,g,h on p. 5, Results p. 4 and Table 2 on p. 6",
+    "name": "PMC5449732.1.pdf",
+    "sha256": "436832bf03068ea80ff16eed9b267e8db675c9be48074175ff1703a5ebff31fd",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5449732.1/PMC5449732.1.pdf"
+  },
+  "jinno_fac": {
+    "bytes": 8459882,
+    "location": "PDF page 440, P2-4A-346",
+    "name": "nho_000100779.pdf",
+    "sha256": "50d878cca5f30de3689274bc14be36cc60e090575806d0a57659c67c299323d7",
+    "url": "https://nho.hosp.go.jp/files/000100779.pdf"
+  },
+  "jinno_walk": {
+    "bytes": 1853159,
+    "location": "PDF page 50, S236, M3-4-05",
+    "name": "jsnt34_s187.pdf",
+    "sha256": "dc60db2dd033939dbc386978725dd5cfa063b7e0a57acbcc5a13028199df3d97",
+    "url": "https://www.jstage.jst.go.jp/article/jsnt/34/6/34_S187/_pdf"
+  },
+  "morioka": {
+    "bytes": 882507,
+    "doi": "10.3389/fneur.2026.1823485",
+    "location": "Table 2 and figures 2, 3 (left)",
+    "name": "morioka.pdf",
+    "sha256": "6862125404318b9cb84a55fc0f535989aee1611bcec1454e792a0e638ea07d3a",
+    "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1823485/pdf"
+  },
+  "mt2": {
+    "bytes": 28324417,
+    "doi": "10.17632/tj888d7mt7.1",
+    "location": "Figure 2.zip, supporting values",
+    "name": "tremblay-F2.zip",
+    "sha256": "47cda59f06e72b02758d35b3a0c7a0b25f6693b2db94add418c1a20a27228f8c",
+    "url": "https://data.mendeley.com/public-files/datasets/tj888d7mt7/files/5c74fe73-39a8-474d-9c46-951261b7eb9d/file_downloaded"
+  },
+  "mt4": {
+    "bytes": 65176771,
+    "doi": "10.17632/tj888d7mt7.1",
+    "location": "Figure 4.zip, supporting values and original recordings",
+    "name": "tremblay-F4.zip",
+    "sha256": "cb7c7a59cb9398e7751aef75061b74876e169c80e482a03585fb1a2857f49dde",
+    "url": "https://data.mendeley.com/public-files/datasets/tj888d7mt7/files/1e6acf5b-4d3b-4c80-a1c3-ffdf64b7d7c6/file_downloaded"
+  },
+  "mt5": {
+    "bytes": 515483,
+    "doi": "10.17632/tj888d7mt7.1",
+    "location": "Figure 5.zip, supporting values and analysis workbooks",
+    "name": "tremblay-F5.zip",
+    "sha256": "aed98112964f9475df11fbcb785f10af90bd8b6c940ed23b23344632c00ed435",
+    "url": "https://data.mendeley.com/public-files/datasets/tj888d7mt7/files/733a10f9-ccff-4af3-b271-3ea327c98ba2/file_downloaded"
+  },
+  "mt6": {
+    "archive_bytes": 9450756340,
+    "archive_url": "https://data.mendeley.com/public-files/datasets/kzmcprftmr/files/9b26a757-20cc-4a4c-86d0-d3288c971fc5/file_downloaded",
+    "bytes": 178080,
+    "doi": "10.17632/kzmcprftmr.1",
+    "location": "Figure 6/Analysis and Supporting Data Values_Figure 6.xlsx",
+    "name": "Tremblay6.xlsx",
+    "sha256": "58afee44f7e62f0bcf72451eb34711db8011430de458e3ac278ea44adb553726",
+    "transfer_bytes": 208201
+  },
+  "mts6": {
+    "bytes": 100845388,
+    "doi": "10.17632/4csgm6z25y.1",
+    "location": "Figure S6.zip, analysis workbooks",
+    "name": "tremblay-S6.zip",
+    "sha256": "18b0a2805cdc2c81c637424a40d07641d8f7920562c229991a30ce57768ff9ff",
+    "url": "https://data.mendeley.com/public-files/datasets/4csgm6z25y/files/88838e6f-5e73-462a-bf83-33894eff056a/file_downloaded"
+  },
+  "mtstats": {
+    "bytes": 23021,
+    "doi": "10.17632/tj888d7mt7.1",
+    "location": "Statistical information.xlsx, rows 22–45",
+    "name": "tremblay-stats.xlsx",
+    "sha256": "a7d2a6e1b1e7f009f2fdea6380bfa2ea5b85e16fb12a447d55cc87b9458ffd0c",
+    "url": "https://data.mendeley.com/public-files/datasets/tj888d7mt7/files/b8e24500-b0d3-4f0a-8794-76022b92210b/file_downloaded"
+  },
+  "musaro": {
+    "bytes": 5603750,
+    "doi": "10.1038/s41598-019-39313-z",
+    "location": "Fig. 3b",
+    "name": "PMC6391419.1.pdf",
+    "sha256": "189e2b9272e408d513adeb727d61bb7d3185335fe3d919960f501f9bf93f2b6f",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6391419.1/PMC6391419.1.pdf"
+  },
+  "ogura": {
+    "bytes": 1935815,
+    "doi": "10.15082/jsnt.35.2_118",
+    "location": "Fig. 1 on p. 119, Japanese text pp. 119–120",
+    "name": "ogura2018.pdf",
+    "sha256": "f39ec53cdc931ebb9cc30c91a281223b145e120540194328545cb316bff8aa22",
+    "url": "https://www.jstage.jst.go.jp/article/jsnt/35/2/35_118/_pdf/-char/ja"
+  },
+  "osaki": {
+    "bytes": 16541378,
+    "doi": "10.1126/sciadv.aat5847",
+    "location": "Figs 5 and 6",
+    "name": "PMC6179377.1.pdf",
+    "sha256": "98ec94fbfce35ef3329cc4b6cccfb84a0a1e5332964339c66c5e99e55f1a3010",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6179377.1/PMC6179377.1.pdf"
+  },
+  "prism": {
+    "bytes": 145179,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "Tables 0, 10, 11, 14, 19",
+    "name": "ucl43369281.pzfx",
+    "sha256": "a6f60ad105270f6e7b7561d522fe5d631223bdac8b78e7274d991485eb85ebf6",
+    "url": "https://ndownloader.figshare.com/files/43369281"
+  },
+  "rat": {
+    "bytes": 9115090,
+    "doi": "10.1172/JCI59130",
+    "location": "Fig 4E-F",
+    "name": "JCI59130_2012.pdf",
+    "sha256": "7c73376ee93ba8abef3ddafec1d54a2a0a393b5f20ee0b3492ca1ebd5359610b",
+    "url": "https://dm5migu4zj3pb.cloudfront.net/manuscripts/59000/59130/cache/59130.2-20201218131619-covered-e0fd13ba177f913fd3156f593ead4cfd.pdf"
+  },
+  "record_24": {
+    "animal": "28-2d",
+    "bytes": 10519040,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43317024.adicht",
+    "sha256": "6e6c769aaed4bc9f2c36f9560801cee771c8e4904f1f80692877dfc7b433dff5",
+    "sheet_row": 24,
+    "url": "https://ndownloader.figshare.com/files/43317024"
+  },
+  "record_25": {
+    "animal": "28-2f",
+    "bytes": 16515584,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43317036.adicht",
+    "sha256": "d4913c594c79e3ca56346452331ddcd6c159b66477af33d7e22c6e2e2bb54a6f",
+    "sheet_row": 25,
+    "url": "https://ndownloader.figshare.com/files/43317036"
+  },
+  "record_26": {
+    "animal": "28-1b",
+    "bytes": 18973184,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43317030.adicht",
+    "sha256": "312397b675a959bd6d0b9846e454b037cfd7050b464f076b6b8fa14c4b0d11c0",
+    "sheet_row": 26,
+    "url": "https://ndownloader.figshare.com/files/43317030"
+  },
+  "record_27": {
+    "animal": "26-1a",
+    "bytes": 10895872,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43317012.adicht",
+    "sha256": "b83b503880f699bb6b9ef554d712a3121654284c6a39dcf77556037b91d6542a",
+    "sheet_row": 27,
+    "url": "https://ndownloader.figshare.com/files/43317012"
+  },
+  "record_28": {
+    "animal": "28-2b",
+    "bytes": 26935808,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43317039.adicht",
+    "sha256": "981d94ec3b362c3e0b37024fb9db8171b6de394c8afc43191107c1af073bef97",
+    "sheet_row": 28,
+    "url": "https://ndownloader.figshare.com/files/43317039"
+  },
+  "record_29": {
+    "animal": "31-1c",
+    "bytes": 37437952,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43317045.adicht",
+    "sha256": "a09e361a06ca7e9811b02ae32951ee528d14214b65f897e383eb2ea4ed38f79a",
+    "sheet_row": 29,
+    "url": "https://ndownloader.figshare.com/files/43317045"
+  },
+  "record_30": {
+    "animal": "1-1a",
+    "bytes": 20070912,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43316976.adicht",
+    "sha256": "edcc8f39efc62fc0aa3ccd4b190363032a64f65ecc92c0534ea7140a0c54e753",
+    "sheet_row": 30,
+    "url": "https://ndownloader.figshare.com/files/43316976"
+  },
+  "record_31": {
+    "animal": "1-1b",
+    "bytes": 31523328,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43316982.adicht",
+    "sha256": "dc4220f442ceca297c5f4de62f9de7de4e39b9aad682e21b45a0a02ea9ae6661",
+    "sheet_row": 31,
+    "url": "https://ndownloader.figshare.com/files/43316982"
+  },
+  "record_32": {
+    "animal": "35-1c",
+    "bytes": 22397440,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43316967.adicht",
+    "sha256": "75e7859e28d7e40355ef58ab62bb8c1d01e5d47b0ae986e5562c5700e3f2c7f2",
+    "sheet_row": 32,
+    "url": "https://ndownloader.figshare.com/files/43316967"
+  },
+  "record_33": {
+    "animal": "35-1b",
+    "bytes": 24281600,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43316853.adicht",
+    "sha256": "9356daa206d880805281673f6afab0d0da4b58dbf816cd7e56de0ea232c34492",
+    "sheet_row": 33,
+    "url": "https://ndownloader.figshare.com/files/43316853"
+  },
+  "record_34": {
+    "animal": "35-1e",
+    "bytes": 22856192,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43316856.adicht",
+    "sha256": "6bbbcb0b75e79903ec56ae0f35a15c2810e562a0287ee67ac36d81d1d84aed38",
+    "sheet_row": 34,
+    "url": "https://ndownloader.figshare.com/files/43316856"
+  },
+  "record_35": {
+    "animal": "40-1c",
+    "bytes": 16777728,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43316961.adicht",
+    "sha256": "cdc3e9d6da10dd46cfd4be1ddfaec852f30d7f8f62de88a1114660353ef53204",
+    "sheet_row": 35,
+    "url": "https://ndownloader.figshare.com/files/43316961"
+  },
+  "record_42": {
+    "animal": "28-2c",
+    "bytes": 30392832,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43317042.adicht",
+    "sha256": "417701af062b1d8a0bdb9898d1cbb72fb0d23c989a3c3e68c8789a2fd65ac23d",
+    "sheet_row": 42,
+    "url": "https://ndownloader.figshare.com/files/43317042"
+  },
+  "record_43": {
+    "animal": "1-1c",
+    "bytes": 20267520,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43316979.adicht",
+    "sha256": "2fdb5062db8f589984b0753e04232091ea710b2d1c42b3735d061bf4a26c3401",
+    "sheet_row": 43,
+    "url": "https://ndownloader.figshare.com/files/43316979"
+  },
+  "record_44": {
+    "animal": "35-1d",
+    "bytes": 44728832,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43316880.adicht",
+    "sha256": "9e3c31c18cfca4cfbd9dcaad36f17cbfebda9390e807b62bff462a766649fd76",
+    "sheet_row": 44,
+    "url": "https://ndownloader.figshare.com/files/43316880"
+  },
+  "record_45": {
+    "animal": "40-1a",
+    "bytes": 16040448,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43316958.adicht",
+    "sha256": "395c090f4af962b246e83c18b1457053dadc7533d836b8d0cd501403178f1103",
+    "sheet_row": 45,
+    "url": "https://ndownloader.figshare.com/files/43316958"
+  },
+  "record_46": {
+    "animal": "38-1c",
+    "bytes": 50676224,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43316949.adicht",
+    "sha256": "488d838ea739d2ab92da69d0564ec218085feb3a9cb0db8863c362d4f5ea3fac",
+    "sheet_row": 46,
+    "url": "https://ndownloader.figshare.com/files/43316949"
+  },
+  "record_47": {
+    "animal": "38-1e",
+    "bytes": 30654976,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43316943.adicht",
+    "sha256": "df87e1879c9de667cc78251727cb80cf2aad3f4e22abe3a2af74edc6128a905a",
+    "sheet_row": 47,
+    "url": "https://ndownloader.figshare.com/files/43316943"
+  },
+  "record_48": {
+    "animal": "45-1c",
+    "bytes": 40108544,
+    "doi": "10.5522/04/24638601.v1",
+    "location": "LabChart force and event channels",
+    "name": "ucl43316841.adicht",
+    "sha256": "5c6e3e19b516cec12a5cbf9988ad26029ace11d24e28325df98d18c20d958db8",
+    "sheet_row": 48,
+    "url": "https://ndownloader.figshare.com/files/43316841"
+  },
+  "shiga": {
+    "bytes": 74298,
+    "doi": "10.1016/j.jocn.2022.11.004",
+    "location": "Author lab figure (https://shiga-neurology.com/project/), first four box-plot groups",
+    "name": "shiga_full.png",
+    "sha256": "2648c8dd704adf8384f22c356929c726648abf66fbe675e13147a2e41f25040a",
+    "url": "https://shiga-neurology.com/cms/wp-content/uploads/2023/04/image2-1.png"
+  },
+  "smith": {
+    "bytes": 549874,
+    "doi": "10.1002/acn3.52264",
+    "location": "Fig 2A-F",
+    "name": "PMC11822806.1.pdf",
+    "sha256": "27a5aefaeb429a49a39404f7a4af664ed8b39c814a092dcc66a8bb833df42e5f",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11822806.1/PMC11822806.1.pdf"
+  },
+  "switch": {
+    "bytes": 122095,
+    "doi": "10.1186/s12984-019-0626-5",
+    "location": "Tables 1 and 2",
+    "name": "PMC6884866.1.xml",
+    "sha256": "1a1689f863b2bd3c6758a94fac9868447a96345717400dc18aa7fee9c6985bfb",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6884866.1/PMC6884866.1.xml"
+  },
+  "wan": {
+    "bytes": 8081129,
+    "doi": "10.1038/s41467-026-74169-8",
+    "location": "Source data, Figure 4B/C",
+    "name": "41467_2026_74169_MOESM4_ESM.xlsx",
+    "sha256": "0b9061642f28b6337ccb5f2ed89da1567cc5c1e88dae8753635c59ec20c3d363",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303913.1/41467_2026_74169_MOESM4_ESM.xlsx"
+  }
+}

@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>出せる力、離せる速さ ｜ ALS 研究ノート 04</title>
+<style>
+:root{--navy:#102e42;--body:#233e4a;--dim:#465f6a;--sea:#006c63;--light:#e1f4ee;--ice:#edf3f8;--red:#a23d22;--amber:#fdece4;--line:#cfddd9;--sky:#24589a;--paper:#fffefa}
+*{box-sizing:border-box}
+body{margin:0;color:var(--body);background:var(--paper);font:16px/1.77 "Yu Gothic UI","Meiryo",sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{line-height:1.42;letter-spacing:.01em;color:var(--navy);text-wrap:balance}
+a{color:var(--sea);text-underline-offset:.22em;text-decoration-thickness:1px}
+button,select,input{font:inherit;color:inherit;accent-color:var(--sea);min-width:0;max-width:100%;cursor:pointer}
+button,select{border:1px solid #a8bfbd;border-radius:6px;background:white;min-height:40px;padding:5px 12px;font-size:14px;font-weight:650}
+button[aria-pressed=true],button[aria-selected=true]{color:#fff;background:var(--navy);border-color:var(--navy)}
+button:hover,select:hover{border-color:var(--sea);box-shadow:0 0 0 1px var(--sea)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #cf7b00;outline-offset:3px}
+input[type=range]{display:block;margin:6px 0 4px;width:100%;height:26px}
+main,header>div,footer>div{width:min(1100px,92%);margin:0 auto}
+header{background:var(--navy);padding:24px 0 28px;color:#fff}
+.top,.flex,.row,.pair,.tip,.notes,.meta,.tablist,.controls,.strip,.statline,.item{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.top,.row,.meta,.strip,.item{justify-content:space-between}.top{font-size:12px;letter-spacing:.12em;font-weight:650;color:#b9e7dc}
+header h1{font-size:clamp(26px,4vw,43px);margin:12px 0 6px;color:#fff}
+header p{max-width:820px;color:#e4eeef;font-size:15px}
+.tablist{margin:20px 0 12px;gap:7px;border-bottom:1px solid var(--line);padding-bottom:20px}
+.tablist button{flex:1;min-height:45px;color:var(--navy);font-size:14px;padding:5px}
+.tablist button[aria-selected=true]{color:white;background:var(--sea);border-color:var(--sea)}
+section{padding:15px 0 18px}
+.meta,.kicker{font-size:13px;font-weight:700;color:var(--sea);letter-spacing:.04em}
+h2{font-size:clamp(21px,2.8vw,29px);margin:5px 0 7px}
+h3{font-size:19px;margin:2px 0 7px}
+.sub,.note,.fine,figcaption,summary{color:var(--dim);font-size:14px}
+.sub{margin:0 0 15px;font-size:15px}
+article,figure,.box{min-width:0}
+article{margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
+.pair,.notes,.controls{align-items:stretch;gap:20px}
+.pair>*{flex:1 1 350px}.pair>.wide{flex:1.55 1 450px}
+.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
+.light{background:var(--light)}.ice{background:var(--ice)}
+.tip{margin:16px 0;padding:14px 18px;border-left:4px solid var(--sea);background:var(--light);font-size:15px;display:block}
+.warn{border-color:var(--red);background:var(--amber)}.warn strong{color:var(--red)}
+.note{margin:12px 0 0}.fine,figcaption{font-size:13px;margin-top:8px}
+.tabs,.choices{display:flex;gap:6px;flex-wrap:wrap}.choices{margin:14px 0 10px}
+.choices button{padding:5px 10px} .controls>*{flex:1 1 200px}
+.slider{padding:13px 0 9px;display:block;font-size:14px;font-weight:650}
+output,.num,.metric b{color:var(--sea);font-size:19px;font-weight:750}
+.item{font-size:14px;gap:6px}
+.metric{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1;font-size:13px;color:var(--dim)}
+.metric b{font-size:clamp(20px,3vw,27px);line-height:1.35;letter-spacing:-.02em}
+.strip{align-items:flex-start;padding:12px 0;gap:14px}
+#record{min-width:188px;width:100%}
+select{padding-right:6px}
+.green{color:var(--sea)}.red{color:var(--red)}.blue{color:var(--sky)}
+.panel{margin-top:12px}.hitrow{display:grid;grid-template-columns:72px 1fr 65px;align-items:center;gap:9px;margin:11px 0;font-size:14px;font-weight:bold}.hitrow strong{text-align:right;color:var(--navy)}
+.cells{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}.cells span{display:grid;place-items:center;color:var(--dim);background:var(--ice);border-radius:4px;min-height:27px;font-weight:bold}
+.cells .ok{color:white;background:var(--sea)}.cells .late{background:var(--amber);color:var(--red)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--dim)}
+svg{display:block;width:100%;height:auto;overflow:visible}svg text{font-family:inherit;fill:var(--dim);font-size:12px}
+table{border-collapse:collapse;text-align:right;font-size:14px;width:100%;margin:12px 0 0}
+caption{text-align:left;color:var(--dim);font-size:13px;padding:0 0 6px}
+td,th{padding:8px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{background:var(--ice);color:var(--navy)}td:first-child,th:first-child{text-align:left}
+tbody tr:last-child td{border-bottom:0}.key{background:var(--light);color:var(--sea);font-weight:700}
+details{margin-top:17px;border-top:1px solid var(--line);padding-top:11px}
+summary{cursor:pointer;color:var(--sea);font-weight:bold}details p{font-size:14px;margin:9px 0}
+.range{height:17px;margin:9px 0 0;background:#eaf0f2;border-radius:4px;overflow:hidden}.range i{height:100%;display:block;background:var(--sea)}
+.meter{padding:10px 0 12px;font-size:14px}.meter b{font-size:18px;color:var(--navy)}
+.scale{display:flex;justify-content:space-between;color:var(--dim);font-size:12px;margin-top:4px}
+.notes>*{flex:1 1 340px}.notes p{font-size:15px}
+footer{border-top:2px solid var(--navy);margin-top:22px;padding:19px 0 30px;font-size:13px;color:var(--dim)}
+footer p{margin:4px 0}.questions{padding-left:1.35em;margin:9px 0}.questions li{margin:6px 0}
+[hidden]{display:none!important}
+@media(max-width:680px){header{padding:19px 0 21px}.top{font-size:11px;letter-spacing:.06em}.tablist{display:grid;grid-template-columns:1fr 1fr;padding-bottom:14px;margin:13px 0 5px}
+.tablist button{min-height:40px;font-size:14px;padding:5px}.pair,.notes{gap:12px}.box{padding:14px}.controls{gap:6px}
+table{font-size:12px}td,th{padding:7px 4px}.hitrow{grid-template-columns:52px 1fr 47px;font-size:12px;gap:6px}.cells{gap:2px}.cells span{min-height:21px;font-size:11px}
+.strip{gap:9px}.metric{font-size:12px}.metric b{font-size:20px}.tip{padding:12px;font-size:14px}section{padding:12px 0}article{margin-top:18px}.legend{gap:8px}.note{font-size:13px}.slider{padding-top:8px}
+h3{font-size:18px}header p{font-size:14px}.meta{font-size:12px;gap:3px}.choices button{padding:5px 7px;font-size:13px}}
+.blockbars{display:flex;align-items:flex-end;height:84px;width:100%;gap:4px;border-bottom:1px solid var(--dim);background:linear-gradient(transparent 49.5%,var(--ice) 49.5% 50.5%,transparent 50.5%)}
+.blockbars i{background:#84b3ac;min-height:2px;flex:1}.blockbars .selected{background:var(--navy);outline:2px solid var(--navy)}
+.gridmatrix{display:grid;grid-template-columns:1.25fr repeat(10,1fr);gap:3px;line-height:1.2}
+.gridmatrix small,.gridmatrix i{font-size:13px;display:grid;place-items:center;font-style:normal;color:var(--dim);min-height:28px;border-radius:4px}
+.gridmatrix .us{color:white;background:var(--sea)}.gridmatrix .uf{color:var(--sea);background:var(--light)}
+.gridmatrix .ds{color:var(--red);background:var(--amber)}.gridmatrix .df{color:var(--sky);background:var(--ice)}
+@media(max-width:480px){.gridmatrix{gap:2px}.gridmatrix small,.gridmatrix i{font-size:10px;min-height:24px;letter-spacing:-.06em}}
+.handrow{display:grid;grid-template-columns:1.8fr repeat(4,1fr);align-items:center;gap:7px;margin:17px 0;color:var(--navy)}
+.handrow i{display:grid;place-items:center;background:var(--ice);border-radius:6px;height:43px;font-weight:800;font-size:21px;font-style:normal}
+.handrow .rise{color:white;background:var(--sea)}.handrow .drop{color:var(--red);background:var(--amber)}
+#gripMeters .range{position:relative}#gripMeters .range:after{content:"";position:absolute;left:76.92%;top:0;bottom:0;width:2px;background:var(--navy)}
+#rateDetails{margin-bottom:16px}#signalStats .metric{min-width:115px}
+@media (max-width:1090px) and (min-width:681px){.tablist{display:grid;grid-template-columns:repeat(4,1fr)}}
+#retention{display:flex;gap:5px 6px;flex-wrap:wrap;margin:0 0 12px}
+#retention i{height:14px;width:14px;border:1.5px solid var(--dim);border-radius:100%}
+#retention i.met{background:var(--sea);border-color:var(--sea)}
+#walk h2 span{display:inline-block}#dex select,#walk select{display:block;margin:8px 0 0;width:100%}
+#dex .metric{min-width:90px}
+#dex .metric b{font-size:clamp(19px,2.3vw,24px)}
+#walk .meter{margin-top:8px}
+@media(max-width:600px){.handrow{font-size:13px;gap:4px;grid-template-columns:76px repeat(4,1fr)}.handrow i{height:36px}#signalStats .metric b{font-size:18px}}
+.tablist button{font-size:13.4px;padding:4px 2px}
+#repair select,#rag select{display:block;margin:8px 0 0;width:100%}
+#repair .metric b{font-size:clamp(18px,2.2vw,24px)}
+#repair .strip{justify-content:space-evenly;gap:10px}
+#restPrePost .item{border-bottom:1px solid var(--line);padding:11px 0}
+#restPrePost b{font-size:19px}
+#repCut{max-width:14em}
+#walkJoint .metric b{font-size:22px}
+#matchScore .metric b{font-size:20px}
+@media(max-width:1180px){.tablist{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}}
+@media(max-width:520px){.tablist button{display:flex;align-items:center;justify-content:center;flex-direction:column;line-height:1.25;min-height:45px;font-size:13px}.tablist button span{font-size:10px;letter-spacing:.05em}.tablist{gap:4px}.tablist button[aria-selected=true] span{color:var(--light)}}
+@media(max-width:360px){#repair .metric b{font-size:17px}.tablist button{font-size:12px}}
+@media print{.tablist,button{display:none}header{background:white}header h1,header p,.top{color:var(--navy)}section[hidden]{display:block!important}section{break-before:page}.box,article,figure,.tip{break-inside:avoid}body{print-color-adjust:exact;font-size:13px}}
+</style>
+</head>
+<body>
+<header><div>
+<div class="top"><span>ALS　/　研究ノート 04</span><span>公開データの再解析　・　未査読</span></div>
+<h1>出せる力、離せる速さ。</h1>
+<p>コップを持ち、置いて手を離し、もう一度持つ。そのためには、力を出すことと抜くことの両方が必要です。人や動物で測った値を、条件を変えながら読み直します。</p>
+</div></header>
+<main>
+<nav class="tablist" role="tablist" aria-label="テーマを切り替える">
+<button id="tdex" role="tab" aria-selected="true" aria-controls="dex"><span>01</span> 指の反復</button>
+<button id="th" role="tab" aria-selected="false" aria-controls="hand"><span>02</span> 手を使う</button>
+<button id="twa" role="tab" aria-selected="false" aria-controls="walk"><span>03</span> 歩く力</button>
+<button id="ta" role="tab" aria-selected="false" aria-controls="assist"><span>04</span> 意思と補助</button>
+<button id="tc" role="tab" aria-selected="false" aria-controls="people"><span>05</span> 臨床試験</button>
+<button id="tw" role="tab" aria-selected="false" aria-controls="repeat"><span>06</span> 繰り返す力</button>
+<button id="tf" role="tab" aria-selected="false" aria-controls="repair"><span>07</span> 接点の修復</button>
+<button id="tu" role="tab" aria-selected="false" aria-controls="route"><span>08</span> 筋全体の力</button>
+<button id="tr" role="tab" aria-selected="false" aria-controls="time"><span>09</span> 低下した後</button>
+</nav>
+<noscript>操作には JavaScript が必要です。静的な解説は同梱の研究ノートをご覧ください。</noscript>
+<section role="tabpanel" aria-labelledby="tdex" id="dex">
+<div class="meta"><span>人での測定　 /　同時期の３種類の検査</span><a href="https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0000744">Hayden ら・公開表 ↗</a></div>
+<h2>握力を測れない手に、どの動きが残るか</h2>
+<p class="sub">ALSの51人のうち、握力とペグの欄が空白の1人を除いた50人の両手を集計。ペグ検査は、9本の棒を穴に入れて抜くまでの時間を測ります。指の検査は手を支え、人さし指を親指から離して戻す動作を繰り返します。</p>
+<div class="pair">
+<div class="box">
+<h3>検査を終えられなかった手を選ぶ</h3>
+<div id="retains" class="choices">
+<button data-retain="both" aria-pressed="true">握力もペグも</button>
+<button data-retain="grip" aria-pressed="false">握力</button>
+<button data-retain="peg" aria-pressed="false">ペグ</button>
+</div>
+<div class="meta"><span>その中で、指の反復記録がある手</span></div>
+<div class="strip" id="retained" aria-live="polite"></div>
+<div id="retention" aria-hidden="true"></div>
+<div class="legend"><b class="green">● 反復記録あり</b><span>○ 反復も未完了</span></div>
+<p class="fine" id="retainedPeople"></p>
+</div>
+<div class="box ice">
+<h3>「0」の意味を確かめる</h3>
+<p>この研究では検査を終えられなかった時、握力に 0 kg、ペグに 300 秒を割り当てました。筋肉が全く力を出せなかったことを示す数値ではありません。</p>
+<p class="note">指の反復試験は11回の動きのうち10回を評価しました。装置の支えがあり、物を運ぶ必要もありません。できた課題の違いは、失った機能が戻った証拠にはなりません。</p>
+</div>
+</div>
+<article>
+<div class="meta">今回の再解析　 /　２つの見積もりを比較</div>
+<h3>握力に指の動きの情報を足すと、ペグの成績を見積もりやすいか</h3>
+<p class="sub">年齢・性別・利き手かどうか・その手の握力を使った見積もりが基準です。毎回1人の両手を外し、残りの人だけで学習して、外した人の成績を推定しました。</p>
+<div class="controls">
+<label class="slider">比べる集団<select id="dexPop"><option value="all">記録がある50人・100手</option><option value="both_complete">３検査とも両手で完了した30人・60手</option></select></label>
+<label class="slider">加える情報<select id="dexFeat"><option value="own_grip_own_tap">同じ手の反復速度</option><option value="own_grip_other_tap">反対の手の反復速度</option><option value="own_grip_mean_tap">両手の反復速度の平均</option><option value="own_grip_extension">同じ手の指を伸ばす速度</option><option value="own_grip_other_extension">反対の手の指を伸ばす速度</option><option value="own_grip_return">同じ手の指を戻す速度</option><option value="own_grip_height_rate">同じ手の平均高さ × 反復速度</option></select></label>
+</div>
+<div class="pair">
+<div class="box"><h3>平均のずれは小さい方が良い</h3>
+<div id="dexPlot"></div>
+<p class="fine">ペグ成績は 9 ÷ 検査にかかった秒数。未完了は0としました。この指標の予測誤差の絶対値を、1人の中で平均してから全員で平均しています。</p>
+</div>
+<div class="box light">
+<h3>誤差の変化</h3>
+<div class="strip" id="dexMain" aria-live="polite"></div>
+<p id="dexMsg"></p>
+<p class="note" id="dexSens"></p></div>
+</div>
+<p class="tip warn"><strong>治療で改善した割合ではありません。</strong> 同時期の別の検査をどれだけ説明できるかの比較です。50人全体で同じ手の反復速度を加える主な比較以外に、結果を見た後で選んだ指標・対象の検討を含みます。</p>
+</article>
+<article>
+<h3>同じ人の、どちらの手がペグで速いか</h3>
+<p class="sub">握力・反復速度・ペグのどれも両手で同点でない人のうち、握力の強い手と反復が速い手が異なる場合を集計。上の集団選択だけに連動します。</p>
+<div id="sidesPlot" class="box"></div>
+<p id="sidesTxt" class="note"></p>
+<details><summary>完了した手だけで調べるとどうなるか</summary>
+<p>片手だけでも３検査を終えた42人から、条件を満たす72手だけを使うと、同じ手の反復速度の追加で誤差は0.08474から0.07733へ減りました。別の日に同じ人が良くなるかは調べられません。</p>
+<p>日常の動作に近いALSFRS-Rの上肢3項目の合計点も別に調べました。50人で、年齢・性別・両手の握力に両手の反復速度を加えても、誤差は2.17点から2.19点。手作業で見えた差はここでは再現しません。</p>
+</details></article>
+</section>
+<section role="tabpanel" aria-labelledby="th" id="hand" hidden>
+<div class="meta"><span>日本の症例報告　 /　2人の左右の手</span><a href="https://doi.org/10.15082/jsnt.34.1_43">小倉ら・本文と図2 ↗</a></div>
+<h2>物を移す検査の点は上がり、握力は下がった</h2>
+<p class="sub">ALSの5人が薬物療法とリハビリを受け、2人が手の検査を続けられました。大きさの違う物を移す速さを採点したSTEFと、同じ手の力を比べます。左右の手は同じ人に属します。</p>
+<div class="pair">
+<figure class="box wide">
+<h3>初回と最終回の変化</h3>
+<p class="fine">色のついたマス1つが片手。各行を方向別に並べています。上下のマスは同じ手を指しません。</p>
+<div id="fingers"></div>
+<div class="legend"><b class="green">↑ 上昇</b><b class="red">↓ 低下</b><span>？　範囲内で変わり得る</span></div>
+<div class="tip" id="handCount" aria-live="polite"></div>
+<figcaption>本文でSTEFは +6〜+16点、握力は −2.4〜−0.2 kg。つまむ力が上がったのは片方の人の両手です。全身の生活機能を表すALSFRS-Rの合計は2人とも変わりませんでした。</figcaption>
+</figure>
+<div class="box ice">
+<h3>測定値にずれがあったら</h3>
+<p>最初と最後の値を、手ごとに別々の方向にも動かせると仮定します。上下関係が必ず残る手だけを数えます。</p>
+<label class="slider" for="steftol">点数1回あたりの仮のずれ　<output id="stefTolOut"></output>
+<input id="steftol" type="range" min="0" max="7" value="0" step="1"></label>
+<label class="slider" for="kgtol">力1回あたりの仮のずれ　<output id="kgTolOut"></output>
+<input id="kgtol" type="range" min="0" max="7" value="0" step="1"></label>
+<div class="choices"><button id="halfKG">±1点と±0.5 kg</button><button id="asRead">記載値に戻す</button></div>
+<p class="fine">仮のずれは研究で測った誤差や臨床上の判定基準ではありません。図中の各端の誤差を許すため、差がその2倍に等しいときは方向を保留します。</p>
+</div></div>
+<div class="tip warn"><strong>検査できなかった3人がいます。</strong> 残る3人は握力とつまむ力が低下傾向で、ALSFRS-Rも3〜6点低下しました。この2人の変化で5人全体の治療効果は判断できません。</div>
+<details><summary>6回の治療期間と、その間の変化を分ける</summary>
+<p>図2で左右とも12時点を読める1例を調べました。ある手のSTEFは最初から最後で +8点。図の黒い帯が示す6期間の前後差を合計すると −1点、期間と期間の間の変化を合計すると +9点でした。もう片手はそれぞれ +8点と −2点で、合計 +6点でした。</p>
+<p>測り慣れ、自然な変動、遅れて現れる影響は切り分けられません。別の1例の右手の最終点は英文要約で99点、和文本文で97点。図の変化量と整合する本文を用いました。どちらを採っても変化の向きは同じです。</p></details>
+<details><summary>10項目を分けると、全部が伸びたのか</summary><p>同じ合計点が記載された<a href="https://doi.org/10.15082/jsnt.35.2_118">小倉らの別報の図1</a>で、項目ごとの点を判定しました。4手で40か所。元の報告に新しい参加者を足していません。</p><div id="oguraBreakdown" class="strip box ice"></div><p>同じ人で両手とも下がったのは検査3の大直方です。「残り」欄を合計に対して0点として扱いました。実際の仕事量は不明です。</p></details>
+<article>
+<div class="meta"><span>別の1人　 /　同じ手で13時点を照合</span><a href="https://doi.org/10.1097/MD.0000000000037401">Hu ら・図1と2 ↗</a></div>
+<h3>握力が上がっても、棒を差せる本数が減った時期</h3>
+<p>握力の図と、溝に合わせて小さな棒を差す検査の図で、横軸の日付が近い点を照合しました。最後の2時点は右手の握力が約1.7 kg上がり、正しく差せた棒は約8本減りました。全期間の隣り合う測定を比べます。</p>
+<div class="choices" id="pegOption"><button data-peg="nominal" aria-pressed="false">図の読取値</button><button data-peg="strict" aria-pressed="true">±1本、±0.3 kgを許す</button><button data-peg="skip" aria-pressed="false">さらに姿勢が違う日を除く</button><button data-peg="complete" aria-pressed="false">その上で欠測をまたぐ区間も除く</button></div>
+<div id="pegChanges" aria-live="polite"></div>
+<p class="fine">各回に仮のずれを許し、どちらかの増減が決まらない場合や同値は保留します。姿勢の違う日を含む2区間を外す場合、その前後をつなぎ直しません。隣の区間と測定日を共有します。薬や体調も変わっており、変化の原因は特定できません。</p>
+</article>
+<article>
+<div class="meta"><span>別研究　 /　22人・左右の腕で比較</span><a href="https://doi.org/10.1038/s41598-019-39313-z">Musarò ら・図3b ↗</a></div>
+<h3>短期の上昇が追跡時にも残ったか</h3>
+<div class="pair"><div class="box wide">
+<div class="choices" id="visit"><button data-visit="1" aria-pressed="false">1週</button><button data-visit="2" aria-pressed="true">2週</button><button data-visit="3" aria-pressed="false">追跡時</button></div>
+<div id="gripMeters" aria-live="polite"></div>
+<div class="fine">開始時を100とした握力の図上概算。縦の目印が開始値です。左右とも同じ0〜130の範囲で表示します。</div></div>
+<div><p>同じ人の左右で磁気刺激と偽刺激を無作為に割り付けた研究です。握力は副次評価で、最大努力の3回を平均しました。</p><p id="gripMessage" class="note"></p><p class="note">主評価の徒手筋力では群と時間の交互作用は確認されませんでした。実際に物を扱えた回数、追跡時のkg値はこの図から出せません。</p></div></div>
+</article>
+<article><div class="meta"><span>別研究　 /　10人・ロボット手袋を使った作業療法</span><a href="https://pubmed.ncbi.nlm.nih.gov/36411175/">山川ら ↗</a></div>
+<h3>使う手を本人が選んだ研究では</h3>
+<div class="choices" id="boxChoice"><button data-box="inner_bar" aria-pressed="true">箱の中の横線</button><button data-box="cross" aria-pressed="false">箱の中の × 印</button></div>
+<div id="stefTable"></div>
+<p class="note"><a href="https://shiga-neurology.com/project/">研究室の図</a>で、手袋を使った側と反対側を読んだ概算です。図の記号に統計量の定義がないため、横線や×印の位置として示します。個人ごとの変化や左右の変化量の検定は復元できません。評価時の装着条件にも不明点があります。</p>
+</article></section>
+<section role="tabpanel" aria-labelledby="twa" id="walk" hidden>
+<div class="meta"><span>３回の評価　 /　ALS １例の学会報告</span><a href="https://doi.org/10.32298/kyushupt.2021.0_21">岩永ら・抄録 5-1 ↗</a></div>
+<h2><span>いったん失った力と距離は、</span><span>どこまで戻ったか</span></h2>
+<p class="sub">初回、第4回、第7回の入院時。ロボットスーツ HAL での練習を休んだ期間と再開後を含む記録です。左右が明示されていない大腿四頭筋の2値は平均しました。</p>
+<div class="choices" id="walkMode"><button data-walk="lost" aria-pressed="true">失った分に対して</button><button data-walk="first" aria-pressed="false">最初の値に対して</button></div>
+<div class="pair">
+<div class="box"><h3>膝を伸ばす力</h3><p>19.10 → 17.40 → 18.65 kgf</p><div id="legChart"></div></div>
+<div class="box"><h3>2分間に歩いた距離</h3><p>157.3 → 81.1 → 127.7 m</p><div id="walkChart"></div></div>
+</div>
+<p id="walkBasis" class="tip" aria-live="polite"></p>
+<p>10 mを最も速く歩いた時間は、初回6.4秒、最終9.2秒。中間の記載がなく、最終時点では初回より時間がかかりました。</p>
+<article><h3>測定値のずれがどれだけ影響するか</h3>
+<p class="sub">各時点で、表示値からこの幅だけ上下することを仮定します。下の範囲は「失った分に対して」で固定です。実際の装置の精度や臨床上の基準は不明です。</p>
+<div class="pair">
+<div class="box"><label class="slider" for="legTolerance">筋力の各測定<select id="legTolerance"><option value="0">表示どおり</option><option value="0.1">±0.1 kgf</option><option value="0.25" selected>±0.25 kgf</option><option value="0.5">±0.5 kgf</option><option value="0.625">±0.625 kgf</option><option value="1">±1 kgf</option></select></label>
+<p id="legBounds" aria-live="polite"></p></div>
+<div class="box"><label class="slider" for="walkTolerance">距離の各測定<select id="walkTolerance"><option value="0">表示どおり</option><option value="1">±1 m</option><option value="5" selected>±5 m</option><option value="10">±10 m</option><option value="20">±20 m</option><option value="23.3">±23.3 m</option></select></label>
+<p id="walkBounds" aria-live="polite"></p></div></div>
+<p class="fine">100％を超える場合、仮定したずれの中で最終値が初回を超え得ます。開始と最低点の差を分母にするため、小さな測定のずれでも結果が大きく変わることがあります。</p></article>
+<p class="tip warn"><strong>１人の測定値の変化です。</strong> 評価時の補助や回復の持続は不明です。薬物療法や通常のリハビリ、体重の変化もあり、HALだけの効果は判断できません。</p>
+<article>
+<div class="meta"><span>別の研究　 /　ALSの30人</span><a href="https://doi.org/10.3389/fneur.2026.1823485">Morioka ら・表2 ↗</a></div>
+<h3>機器を外しても、他の補助はあり得る</h3>
+<p>2分間の平均距離は92.27 → 104.16 m、10 m歩行の平均速度は0.93 → 0.95 m/sでした。後者の差は明確ではありません。どちらもHALは外していますが、手すりや歩行器、人の介助が許されています。対照群がなく、力がどこまで戻ったかは測っていません。</p>
+<div class="pair">
+<label class="slider">仮に各図で誤検出した線の本数<select id="falseLines"><option value="0">0 本</option><option value="1">1 本</option><option value="2">2 本</option><option value="3">3 本</option></select></label><div class="box light" id="walkJoint" aria-live="polite"></div></div>
+<p class="fine">画像で識別した線を別々の人とし、各端点に線幅の半分を切り上げたずれを許した場合。両方の図で上昇した人の範囲は仮定で動きます。臨床的な改善の人数や信頼区間ではありません。</p>
+</article>
+<article><div class="meta"><span>別の研究　/　完遂5人</span><a href="https://doi.org/10.1155/2017/1436519">Jensen ら・図2 ↗</a></div>
+<h3>椅子から立ち上がる動作と、脚を伸ばす力</h3>
+<div class="strip box ice" id="jensenCounts"></div>
+<p class="note">30秒で立てた回数を追えた4人のうち、2人で前の期間に減って次の期間に増えました。脚の伸展パワーは5人全員が次の期間に低下。したがって、その2人でも回数とパワーは違う方向に動きました。</p>
+</article></section>
+<section role="tabpanel" aria-labelledby="ta" id="assist" hidden>
+<div class="meta"><span>ALSの1人　 /　手袋を操作する筋電図</span><a href="https://doi.org/10.1038/s42256-026-01263-3">Nassour ら・図4と6 ↗</a></div>
+<h2>隣り合う信号を一つずつ拾えるか</h2>
+<p class="sub">手を動かそうとした時の筋電図に印が付いた記録です。テスト用の2区間に17個ずつ、合計34個の印があります。それぞれの印の前0.5秒、後0.8秒を評価範囲にしました。</p>
+<div class="pair">
+<div class="box wide">
+<label class="kicker" for="algo">同じ記録で検出法を変える</label>
+<select id="algo" style="width:100%"><option value="released">閾値判定 ＋ 公開コードの事後補正</option><option value="adaptive">閾値判定のみ</option><option value="own">各判定を個別に見直す仮定</option><option value="available">0.5秒以内に信号が揃う場合だけ見直す仮定</option><option value="cnn_als">本人の信号で学習したAI単独</option><option value="cnn_healthy">健常者で学習したAI単独</option><option value="cnn_healthy_plus_sma">健常者と脊髄性筋萎縮症の信号で学習したAI</option></select>
+<div class="strip" id="signalStats"></div>
+<h3>隣り合う32組の内訳</h3>
+<div id="signalPairs" aria-live="polite"></div>
+<p class="fine">組は一部の印を共有します。別の記録の間はつなぎません。印と印の間に陽性が出ても、その時の意図や誤作動の有無は分かりません。</p>
+</div>
+<div class="box ice">
+<h3>測っている単位をそろえる</h3>
+<div id="rateDetails" aria-live="polite"></div>
+<label for="burst" class="kicker">間の陽性を数える条件</label>
+<select id="burst"><option value="1">1窓でも陽性</option><option value="2">2窓以上連続</option><option value="3">3窓以上連続</option><option value="5">5窓以上連続</option></select>
+<p class="note">40個のデータをひとまとめにしたものが1窓です。隣の窓とは39個の値を共有するため、連続する陽性は独立した動作を意味しません。印を拾う側は常に1窓以上を基準とします。</p>
+</div></div>
+<div class="tip warn"><strong>実際の手の開閉は数えられません。</strong> 公開記録には開始と停止の区別、手の開き、物を握った力がそろっていません。これは信号の検算で、装置全体の動作試験とは条件が異なります。</div>
+<details><summary>印の時刻と補正の定義を調べる</summary>
+<p id="timing"></p>
+<p>本人学習AIの最初の陽性は34個中10個で印より早く、中央値は約27 ms後でした。印は筋電信号の山です。意思が生まれた時刻は不明です。</p>
+<p>事後補正では後の信号で静止と判定すると近くの陽性もまとめて除きます。0.5秒の仮定では、各陽性から0.5秒以内に確認用の最終データが揃うものに限定します。計算時間と通信時間は含みません。<a href="https://doi.org/10.5281/zenodo.20037934">TUM-ICS 公開データ ↗</a></p></details>
+<article><h3>実際に物を移した課題と、合図に応じた課題</h3>
+<div class="notes">
+<div class="box"><div class="kicker">手袋の補助あり ・ 同じ1人</div><div class="strip"><div class="metric">1か月目と9か月目の移動数<b>0個 → 5個</b></div></div><p>手袋を改良しながら、仕切りを越えて積み木を移す課題を繰り返しました。別のゲームで、合図後の筋電を拾えた平均は握り始め97.1％、停止82.4％。これは一連の動作が成功する確率ではありません。</p></div>
+<div class="box"><div class="kicker">肩を支える装具 ・ 別研究の2人</div><div class="strip"><div class="metric">電源オフからオンへの変化<b>+11個と +9個</b></div></div><p><a href="https://doi.org/10.1126/scitranslmed.add1504">Proietti ら</a>の10人のうち、再訪した2人が1分で動かせた積み木の増加です。装具を着けたまま電源を切り替えた比較です。半年間で筋力が戻った量は示しません。</p></div>
+</div></article>
+<article><div class="meta"><span>意思伝達のスイッチ　 /　別研究の20人</span><a href="https://doi.org/10.1186/s12984-019-0626-5">Caligari ら・表1と2 ↗</a></div>
+<h3>押した後に、もう一度押せるか</h3>
+<p id="clicks"></p><p class="note">同じ人が複数の組に入ります。スイッチは指が戻るのを助ける構造です。筋力検査は11段階の粗い尺度で、繰り返しの成績は機器と組み合わせた値です。</p></article>
+</section>
+<section role="tabpanel" aria-labelledby="tw" id="repeat" hidden>
+<div class="meta"><span>筋張力の波形　 /　SOD1型のマウス</span><a href="https://doi.org/10.5522/04/24638601.v1">UCL 公開記録 ↗</a></div>
+<h2>180回のうち、最初と最後の10回を比べる</h2>
+<p class="sub">筋肉を外からの信号で収縮させた記録です。本人の意思で物を持つ動作は測っていません。下の条件は図を読むための仮定です。</p>
+<div class="pair">
+<div class="box wide">
+<div class="row"><h3>力の移り変わり</h3><span class="fine" id="waveid"></span></div>
+<div class="choices" id="measure" aria-label="縦軸を切り替える">
+<button data-unit="p" aria-pressed="true">ピーク</button><button data-unit="h" aria-pressed="false">100 ms 保った力</button><button data-unit="t" aria-pressed="false">半分まで戻る時間</button>
+</div>
+<figure><div id="curve"></div><figcaption id="wavecap"></figcaption></figure>
+<div class="strip" aria-live="polite"><div class="metric">最初の10回<b id="start"></b></div><div class="metric">最後の10回<b id="end"></b></div><div class="metric">最後 ÷ 最初<b id="ratio"></b></div></div>
+<p class="fine" id="window"></p>
+</div>
+<div class="box">
+<label class="kicker" for="record">照合できた長い記録から選択</label>
+<select id="record">
+<option value="46">A　/　ふくらはぎとみられる記録</option>
+<option value="42">B　/　ふくらはぎ</option>
+<option value="44">C　/　ふくらはぎ</option>
+<option value="48">D　/　ふくらはぎ</option>
+<option value="47">E　/　別の筋の記録（EDL）</option>
+</select>
+<label class="slider"><span class="item">100 ms 保つ力の下限<output id="forceOut" for="force"></output></span>
+<input type="range" id="force" min="0" max="8" step="0.1" value="1"></label>
+<label class="slider"><span class="item">力が下がるまでの許容時間<output id="waitOut" for="wait"></output></span>
+<input type="range" id="wait" min="100" max="700" step="10" value="300"></label>
+<label for="reference" class="fine">力が下がったとみなす水準</label>
+<select id="reference"><option value="1">その回のピークの10%未満</option><option value="2">最初の10回のピーク中央値の10%未満</option></select>
+<div class="panel" aria-live="polite" id="hits"></div>
+<div class="legend"><span class="green">○ 両方を満たす</span><span class="red">△ 時間が超過</span><span>− 力が不足</span></div>
+</div>
+</div>
+<div id="joint" class="tip"></div>
+<div class="box ice" style="margin:0 0 12px">
+<h3>実際の次の入力には間に合ったか</h3>
+<p id="realNext"></p><p class="fine">各回のピークの10％未満が40 ms続くことを、開始後940 msまでに確認できたかで数えます。最後の回には次の入力がないため除外します。上の仮の合否判定とは別の確認です。</p></div>
+<div class="flex"><button id="slow">許容時間を500 msにする</button><button id="reset">初期表示に戻す</button></div>
+<p class="note">g は記録装置上の張力の目盛りです。持てる物の重さへの換算はできません。ms は1,000分の1秒です。仮の期限を超えた回も、実際の次の入力までには力が戻る場合があります。</p>
+<article>
+<div class="meta"><span>同じ記録　 /　早い10回 × 遅い10回</span><a href="#record">記録を選び直す ↑</a></div>
+<h3>強く保てた回は、力が下がるのも遅かったか</h3>
+<p class="sub">何g以上、何ms以内という合否を使わず、2回ずつ比較します。上の「力が下がったとみなす水準」を切り替えると、この図も変わります。</p>
+<div class="pair">
+<figure class="box">
+<div id="gridCells" class="gridmatrix" aria-hidden="true"></div>
+<figcaption>横が最初の1〜10回目、縦が最後の171〜180回目。矢印は最後の側の力が上がったか下がったか、文字は力が下がるまでが早いか遅いかを表します。</figcaption>
+</figure>
+<div class="box ice">
+<div class="kicker">保持できる力が大きく、下がるまでが遅い</div>
+<div id="pairSummary" aria-live="polite"></div>
+<div class="tip" id="limits"></div>
+<p class="fine">各回は10組に登場し、全比較で使うのは20回分です。同じデータについての感度分析で、独立した100回の試験や216件の実験ではありません。</p>
+</div>
+</div></article>
+<div class="box panel">
+<h3>比較する10回をずらす</h3>
+<p class="fine">ここだけは各回のピークの10％未満を固定の条件にします。171〜180回目に対し、どの10回を比較相手にするかで見え方が変わります。</p>
+<label class="slider" for="shiftBlock">比較する場所　<output id="blockOut"></output><input type="range" id="shiftBlock" value="0" min="0" max="16" step="1"></label>
+<div id="blockBars" class="blockbars" aria-hidden="true"></div>
+<div class="scale"><span>1〜10回</span><span>161〜170回</span></div>
+<p id="shiftText" class="note" aria-live="polite"></p>
+<p id="phaseCheck" class="note"></p>
+<details id="sensorCoupling"><summary>記録Aで、同時に記録したもう一方の力が混ざると仮定したら</summary>
+<p>最後にもう一方の入力だけが残った4回で、そちらの張力は約20 g上がり、こちらは約0.085〜0.159 g下がりました。機械的な影響や生体の反応などを区別する情報はありません。</p>
+<label for="mix" class="fine">この差の比が全期間一定と仮定した場合の計算</label>
+<select id="mix"><option value="0">混ざりを仮定しない</option><option value="1">1回目の比</option><option value="2">2回目の比</option><option value="3">3回目の比</option><option value="4">4回目の比</option><option value="5">4回の比の中央値</option></select>
+<p id="whatIf" aria-live="polite"></p>
+<p class="note">この欄だけの試算です。比を全期間に当てはめられるかは未確認です。上の図には仮の補正を加えていません。</p></details>
+</div>
+<details><summary>読み方と、時系列からは分からないこと</summary>
+<p>信号ごとに記録を合わせ、最初の4 msを基準に力を計算しました。100 msのあいだ途切れずに保った最大の水準を、2 ms平均の連なりから求めました。入力終了後に指定の水準を下回り、40 ms以上続いた箇所の始まりを採用します。</p>
+<p>波形は記録別に第1チャンネルを表示します。Aは前後のメモから筋を推定しています。Eは長趾伸筋と記載された別の記録です。筋や信号設定の違いがあるため、5件を一つの治療群として平均していません。縦軸の上限は表示ごとに異なります。</p>
+<p>信号の長さ、測定中の基線の変動、装置の影響を含みます。ピークより力が弱まる時間だけで筋肉の弛緩の仕組みを特定することはできません。<a href="https://doi.org/10.7554/eLife.88250">Bryson らの原著 ↗</a></p>
+</details>
+</section>
+<section role="tabpanel" aria-labelledby="tc" id="people" hidden>
+<div class="meta"><span>臨床データ　 /　SOD1型ALS</span><a href="https://doi.org/10.1001/jamaneurol.2025.4946">Miller ら・表2 ↗</a></div>
+<h2>力と生活機能が両方上がった人の割合は</h2>
+<p class="sub">トフェルセンの試験とその延長で、開始時と148週後を比較しました。筋力計の総合指標（HHD）と生活機能の総合点（ALSFRS-R）には別々の改善割合が公表されています。</p>
+<div class="pair">
+<div class="box wide">
+<h3>公表された推定値と、重なりの範囲</h3>
+<div class="choices" id="arm"><button data-arm="early" aria-pressed="true">早期開始群</button><button data-arm="delayed" aria-pressed="false">遅延開始群</button></div>
+<div id="margins"></div>
+<label for="slack" class="fine">各推定割合を、表示値から何ポイントまで動かすか</label>
+<select id="slack"><option value="0.05">±0.05（小数第1位の丸め）</option><option value="0.15">±0.15</option><option value="2">±2</option><option value="5">±5</option><option value="10">±10</option></select>
+<p class="fine">棒の長さは0〜100％。重なりは取り得る上限までを表示しています。幅を広げる操作は仮定の感度分析です。</p>
+</div>
+<div class="box ice">
+<h3>読み違えやすいところ</h3>
+<p id="logical" aria-live="polite"></p>
+<p class="note">算出には開始時の血中ニューロフィラメント軽鎖（NfL）で分けた2層の集計も用いました。NfL は神経の傷みを反映する指標です。各層の推定割合が元の群の人数比と整合する場合の論理的な範囲です。</p>
+<p class="note">148週より前の死亡・離脱は非応答、その他の欠測は統計的に補った推定です。標本誤差を示す信頼区間や、治療が効く確率としては使えません。<a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC12723595.1/jamaneurol-e254946-s001.pdf#page=16">補足表4 ↗</a></p>
+</div>
+</div>
+<div class="tip warn"><strong>筋力の平均はどちらの群も開始時より低下。</strong> 148週後のHHD変化は早期 −0.38、遅延 −0.43。調整後の群間差は +0.06（95％信頼区間 −0.124〜+0.234）。違いには不確かさがあり、延長期間には遅延群も治療を受け得ました。</div>
+<article>
+<div class="meta"><span>別の症例集積　 /　対照群なし</span><a href="https://doi.org/10.1002/acn3.52264">Smith ら・図2 ↗</a></div>
+<h3>6人の図で、改善と呼ぶ幅を動かす</h3>
+<div class="pair">
+<div><label for="cut" class="fine">複数の筋力の合計が初回より</label>
+<select id="cut"><option value="0">少しでも増えた</option><option value="2">2％を超えて増えた</option><option value="5">5％を超えて増えた</option><option value="10">10％を超えて増えた</option><option value="20">20％を超えて増えた</option></select>
+<div id="jointHuman" class="strip" aria-live="polite"></div>
+<p class="fine">図2A〜Cの順序が同じ人を示すと仮定しました。閾値は臨床的に意味のある最小変化量として設定されたものではありません。</p></div>
+<p>握力だけの測定ではありません。複数の筋力の合計について、各人の増減率の平均は約+10.3％、中央値は約+3.7％。観察期間は人によって異なります。上の大規模試験とは筋力の集計方法も違います。</p>
+</div>
+</article>
+<article id="rag">
+<div class="meta"><span>別の第1相試験　 /　RAG-17　対照群なし</span><a href="https://doi.org/10.1038/s41591-026-04491-7">Chen ら・補足表 ↗</a></div>
+<h3>膝を伸ばす力と歩行、同じ人で上がったか</h3>
+<p>6人を各6回調べた大腿四頭筋の段階評価と、3人の6 m歩行・立ち上がりの結果を照合しました。左右の少なくとも片方で初回より最終回の段階が上がった人を数えます。</p>
+<div id="kneeScore" class="strip"></div>
+<p class="note">膝の段階が上がった3人のうち2人は逆の脚が低下。歩く速度が上がった1人は膝の段階が左右とも低下しました。歩行表がない人の歩行の変化は不明です。段階から力の絶対値は求められません。</p>
+<h3>歩行表の3人で、低下の後に二つの測定が上がったか</h3>
+<div class="pair">
+<div class="box">
+<label class="slider">脚の筋力の段階<select id="ragMuscle"><option value="knee_only">大腿四頭筋に限定</option><option value="any_of_five">脚の5筋群のどれか</option></select></label>
+<label class="slider">動作と区間の選び方<select id="ragTask"><option value="speed">歩く速さ</option><option value="speed_adjacent">歩く速さ、隣り合う時点で低下</option><option value="speed_from_initial">歩く速さ、初回からの低下</option><option value="speed_over_0.02_m_s">歩く速さ、各変化が0.02 m/s超</option><option value="speed_over_0.05_m_s">歩く速さ、各変化が0.05 m/s超</option><option value="time">歩行時間の短縮</option><option value="chair_score">立ち上がりの点数</option></select></label>
+</div>
+<div class="box ice"><div id="ragStats" class="strip" aria-live="polite"></div><p class="note" id="ragText"></p></div>
+</div>
+<p class="fine">同じ側・同じ筋と動作が同じ区間で低下し、直後の2回とも低下時を上回る場合を数えます。速度の幅は低下と2回の上昇のすべてに適用します。低下前の水準まで戻ることは求めていません。条件を変えると結果が動く探索的な集計です。薬の効果は分かりません。<a href="https://github.com/YONABO29/als-transport-model/blob/main/FORCE_SOD1.md">数え方と限界 ↗</a></p>
+</article>
+<article><h3>生活の中で何が戻ったか</h3>
+<p><a href="https://doi.org/10.1007/s00415-025-13579-y">アイスランドの症例集積</a>の1例では、自力で着替えができるようになり、右手で髪をとかす、料理する、食べるといった動作が報告されました。握力と肘を曲げる力の線が同じ色のため、候補を入れ替えても残る変化を確認しました。</p>
+<p class="note">4例の図で、最初と最後を比べた増加方向は右3〜4例、左4例。測り始めが治療開始より後の例や、図と説明で年が異なる箇所があります。個別の動作の成功率や治療による改善量は分かりません。</p></article>
+</section>
+<section role="tabpanel" aria-labelledby="tf" id="repair" hidden>
+<div class="meta"><span>マウス　/　長趾伸筋　・　処置6組　媒体4組　野生型4組</span><a href="https://doi.org/10.1016/j.isci.2026.115565">Tremblay ら・図4と6 ↗</a></div>
+<h2>最初に大きな出力を、何回保てるか</h2>
+<p class="sub">SOD1変異マウスで神経と筋の接点の修復に関わる細胞を調べた研究です。反復記録のうち別の測定が重なる18回を分け、残る160回を18区間にまとめました。各記録の全178回のうち8回目の出力を100とする読み方から始め、分母を変えた結果も比べられます。</p>
+<div class="controls">
+<label class="slider">出力の読み方<select id="repMethod"><option value="peak">波形の山の高さ</option><option value="held">約100 ms保てた値</option><option value="area">基線を引いた時間積分</option></select></label>
+<label class="slider">何を100とするか<select id="repDen"><option value="fixed">8番目の出力に固定</option><option value="dynamic">各区間の終わりの基準を使用</option><option value="own_opening">自身の初めの7回の平均</option></select></label>
+</div>
+<div class="pair">
+<figure class="box wide">
+<div class="meta"><b>区間別の中央値</b><small>収録順　/　相対値</small></div>
+<div id="fatiguePlot"></div>
+<label class="slider">区間を選ぶ　<output id="fatigueIdx" for="fatigueStep"></output><input id="fatigueStep" type="range" min="0" max="17" value="0"></label>
+<div id="fatigueStats" class="strip" aria-live="polite"></div>
+<figcaption id="fatigueDesc"></figcaption>
+</figure>
+<div class="box light">
+<h3>何回、基準に届いたか</h3>
+<p class="fine">ここは8番目を100に固定。基準は数え方を比べるための仮定で、人が動作を完了できる値ではありません。</p>
+<label class="slider">仮の基準<select id="repCut"><option>10</option><option>20</option><option>25</option><option>30</option><option>40</option><option selected>50</option><option>60</option><option>70</option></select></label>
+<div id="fatigueCounts"></div>
+<p class="fine">160回のうち、基準以上だった回数の中央値。2つの中央の値を平均するため、小数になることがあります。</p>
+</div>
+</div>
+<p class="tip">初めの7回は処置側が高く、最後の9回では差が小さくなる傾向でした。終盤の小さな差は1組を外すと逆転し得ます。強い出力が先に出れば、筋が負う負荷も違います。</p>
+<article><h3>休んだ後の「比」と、二つの出力</h3>
+<p>反復後の波形には、前半と後半に一つずつ山があります。原著と表の照合から、前半は神経を介し、後半は筋への直接の刺激を含むと考えられますが、全記録での確認はできません。両方とも低くなっても、後半が前半より大きな割合で下がれば、前半を後半で割った比は上がります。</p>
+<div class="controls">
+<label class="slider">縦軸にする量<select id="restRead"><option value="first_over_second">前半 ÷ 後半 × 100</option><option value="first_relative_to_before">前半を自身の反復前と比較</option><option value="second_relative_to_before">後半を自身の反復前と比較</option><option value="ratio_relative_to_before">比を自身の反復前と比較</option></select></label>
+<label class="slider">計算方法<select id="restRule"><option value="main">局所基線からのピーク</option><option value="hold_100ms">約100 ms保てた値</option><option value="without_missing_end">公表表の終盤が欠けた1組を除外</option></select></label></div>
+<div class="pair"><figure class="box wide">
+<div class="meta"><b>反復前の候補と、その後の13回</b><small>収録順　/　％</small></div>
+<div id="restPlot"></div>
+<label class="slider"><output id="restIdx" for="restStep"></output><input id="restStep" type="range" min="0" max="13" value="13" aria-label="反復後の記録を選ぶ"></label>
+<div class="strip" id="restStats" aria-live="polite"></div>
+<figcaption>水平の間隔は経過時間に比例しません。時刻は反復後の最初の記録からの概数です。電圧の比は張力の絶対値や伝達成功率には換算できません。</figcaption></figure>
+<div class="box ice"><h3>反復前と最終回を比べる</h3>
+<div id="restPrePost"></div>
+<p class="note" id="restSummary"></p>
+<p class="fine">各組で比を取ってから中央値を計算しました。中央値同士を割った値とは一致しません。</p></div></div>
+</article>
+<article><div class="meta"><span>同じ研究の別集計　/　公開した表の処置側8列</span><a href="https://doi.org/10.17632/tj888d7mt7.1">図4のデータ ↗</a></div>
+<h3>比は上がり、出力が両方とも下がったのは何列か</h3>
+<p class="sub">二つの値がともに自身の反復前より小さく、前半のほうが失った割合は小さい場合です。二つの百分率をそれぞれ表示幅の中で動かしても、必ずこの条件になる列だけを数えます。</p>
+<div class="pair">
+<div class="box"><label class="slider">各値に許す仮のずれ　<output id="signTol" for="sigM"></output><input type="range" id="sigM" min="0" max="5" value="0"></label>
+<label class="slider">連続で条件を満たす回数<select id="sigN"><option value="1">最終回の1回</option><option value="2">最後の2回</option><option value="3">最後の3回</option></select></label></div>
+<div class="box light"><div id="sigHits" aria-live="polite"></div><p class="note">原波形と公開表で番号が重なる6組に限ると、最終回で条件を満たしたのはどちらも4組。両方の計算で当てはまるのは3組です。</p></div></div>
+</article>
+<article><div class="meta"><span>長趾伸筋　/　張力の絶対値</span><a href="https://doi.org/10.17632/tj888d7mt7.1">図4のデータ ↗</a></div>
+<h3>筋を直接刺激した時に弱い側が、神経経由で上回った組</h3>
+<p>処置群と媒体群から1匹ずつを選ぶ全組み合わせで、筋を直接刺激した時と神経を経由した時の力の順番を比べます。同じ動物の二つの測定は一緒に扱います。</p>
+<div class="controls">
+<label class="slider">比べる行と個体の選び方<select id="orderRows"><option value="first_11">先頭11行、同じ番号</option><option value="all_11_match">個別表とも11行すべて一致</option><option value="at_least_10_of_11">個別表とも10行以上一致</option><option value="omit_direct_overlap">別の筋と重なる番号を除外</option><option value="first_10">上端を外した10行</option><option value="all_18">掲載された18行すべて</option></select></label>
+<label class="slider">各経路の平均値に許す幅<select id="orderMargin"><option value="0">表示値のまま</option><option value="1">±1 mN</option><option value="2">±2 mN</option><option value="5">±5 mN</option><option value="10">±10 mN</option></select></label>
+</div>
+<div class="pair"><div class="box wide"><div id="forceOrders" aria-live="polite"></div><p class="fine" id="forceOrderDen"></p></div>
+<div class="box ice"><h3>各個体を一度しか使わないと</h3><div id="nonReuse" class="strip" aria-live="polite"></div><p class="note" id="forceMatching"></p></div></div>
+<p class="fine">mNはミリニュートン。直接の力の大小が確実な組が各棒の分母です。許す幅を広げると、その範囲のどこに動かしても逆転が残る組だけを数えます。仮の幅であり、機器の誤差を推定した値ではありません。同じ群でも順位が入れ替わることがあり、処置による回復は判定できません。</p>
+</article>
+<article><div class="meta"><span>神経に覆われた接合部の割合と力　/　8匹</span><a href="https://doi.org/10.17632/kzmcprftmr.1">図6のデータ ↗</a></div>
+<h3>同じ群の中で全員を取り違えても、相関は残るか</h3>
+<div class="pair"><div class="box">
+<label class="slider">完全支配率と比べる値<select id="matchField"><option value="nerve_mN">神経からの力</option><option value="direct_mN">筋への直接刺激で出た力</option><option value="mean_row_ratio_pct">両者の比</option></select></label>
+<div class="strip" id="matchScore"></div></div>
+<div class="box ice"><div id="matchPlot"></div><p class="note" id="matchText"></p></div></div>
+<p class="tip warn"><strong>群をまたいだ相関が残っても、個体の中の回復は証明できません。</strong> <span id="strictMatch"></span> <a href="https://github.com/YONABO29/als-transport-model/blob/main/FORCE_REPAIR.md">照合の詳細 ↗</a> 人での機能回復は未確認です。<a href="https://clinicaltrials.gov/study/NCT06249867">ALS-DARI-1試験</a>の主要評価は安全性と忍容性です。</p>
+</article></section>
+<section role="tabpanel" aria-labelledby="tu" id="route" hidden>
+<div class="meta"><span>刺激に応じて出た力　 /　SOD1型のマウス</span><a href="https://doi.org/10.7554/eLife.88250">Bryson ら・図5 ↗</a></div>
+<h2>新しい神経から出せる力と、筋肉全体の力</h2>
+<p class="sub">両群とも移植を受けました。筋肉につながった新しい神経を光で選んだ場合と、元からある神経も電気で刺激した場合の張力を比べます。個体ごとの治療前後は測っていません。</p>
+<div class="pair">
+<div class="box wide">
+<label class="kicker" for="setting">公開表の列を切り替える</label>
+<select id="setting"><option value="Twitch">単発　M・R</option><option value="10Hz">1列目　N・S</option><option value="20Hz" selected>2列目　O・T（原著の代表値）</option><option value="40Hz">3列目　P・U</option><option value="80Hz">4列目　Q・V</option></select>
+<div id="routes" aria-live="polite"></div>
+<p class="fine">数字は群平均。棒は0〜65 gで共通です。原表の列名と記録信号の間隔を一対一に対応づけられないため、ここでは列の順番で表示します。</p>
+</div>
+<div class="box">
+<h3>測定チャンネルを替えた記録をどう扱うか</h3>
+<p class="note">2列目の筋肉全体の群差に限った検討です。訓練なし群で別チャンネルの値と整合する3匹がありました。</p>
+<label for="switch" class="fine">比較に含める記録</label>
+<select id="switch"><option value="full_difference_T_g">全例を原表どおり使う</option><option value="omit_three_difference_T_g">3匹を除いた場合</option><option value="earlier_in_place_of_later_T_g">3匹を切り替え前の候補値に置換</option></select>
+<div class="strip"><div class="metric">訓練あり − なし（T列）<b id="sdelta" aria-live="polite"></b></div></div>
+<p class="note">強い力が出たためチャンネルを替えた可能性があります。前後の記録で測定条件が同一かも分かりません。どの選択が真値かは決められません。</p>
+</div>
+</div>
+<div class="tip"><strong>他の列も合わせて確かめる。</strong> 光で選んだ神経から出せた力は、各個体の4列の中央値を使っても訓練あり7匹が訓練なし11匹の全てを上回りました。筋肉全体の力や自分の意思で動く能力が増えたかは、これだけでは判定できません。</div>
+<article><h3>22.7％と17.9％の違い</h3><p>訓練あり群の2列目で、新しい神経から出た力をO、両方を刺激した力をEとします。各個体の <strong>O ÷（E − O）</strong> を平均すると22.7％、<strong>O ÷ E</strong> なら17.9％です。筋肉が重複して動いた可能性があり、引き算した値が元の神経だけの力だと実証されていません。</p></article>
+</section>
+<section role="tabpanel" aria-labelledby="tr" id="time" hidden>
+<div class="meta"><span>麻痺後の変化　 /　変異TDP-43ラット</span><a href="https://www.jci.org/articles/view/59130/figure/4">Huang ら・図4 ↗</a></div>
+<h2>いったん低下した力は、どこまで戻ったか</h2>
+<p class="sub">すでに麻痺がある段階で、病気を起こす変異タンパク質の発現を止めた特殊な動物モデルです。神経と筋の両方が影響を受けます。測定値は原図から読み取った概算です。</p>
+<div class="pair">
+<div class="box">
+<h3>8週後の対照群との比較</h3>
+<div id="ratmeans"></div>
+<p class="fine">移動距離は20分間の合計。対照は導入した2種類の遺伝子のうち一方だけを持つラットです。発症したまま治療を見送った群との比較はありません。発症前の自分に対する回復率は不明です。</p>
+</div>
+<div class="box ice">
+<h3>同じ個体が両方で上がったか</h3>
+<p class="fine">4週後と8週後の両方で、握力と移動距離の両方が0週を超えた個体数の、仮定に応じた下限を計算します。</p>
+<label class="slider"><span class="item">全時点・両課題に共通の個体<output for="shared" id="sharedOut"></output></span>
+<input id="shared" type="range" min="0" max="7" value="7"></label>
+<div class="controls">
+<div><label for="px" class="fine">図の読取誤差を仮定</label>
+<select id="px"><option value="1">±1 px</option><option value="2" selected>±2 px</option><option value="3">±3 px</option><option value="4">±4 px</option></select></div>
+<div><label for="gain" class="fine">上昇幅が次を超える</label>
+<select id="gain"><option value="0">0 g・0 cm</option><option value="1">50 g・500 cm</option><option value="2">100 g・1,000 cm</option></select></div>
+</div>
+<p class="note"><label><input type="checkbox" id="axis"> 各パネル内で全時点に同じ軸を使う</label></p>
+<div class="tip" id="floor" aria-live="polite"></div>
+</div>
+</div>
+<p class="note">時点別の平均と標準偏差、各7匹という図注から計算した条件付きの下限です。軸目盛りを±1ピクセル、点と誤差棒の位置を指定幅だけ動かしています。対応する個体数が不明なら、両方の上昇を保証できる数は0匹です。観測された回復数や信頼区間とは区別してください。</p>
+<article><div class="meta"><span>別研究　 /　SOD1型マウスの四肢握力</span><a href="https://doi.org/10.1038/s41467-026-74169-8">Wan ら・図4 ↗</a></div>
+<h3>比較群より低下が緩やかな場合と、開始値を超えた場合</h3>
+<div class="choices" id="cohort"><button data-cohort="C" aria-pressed="true">進行期の群</button><button data-cohort="B" aria-pressed="false">発症前後の群</button></div>
+<div id="days"></div>
+<p class="note">表の初日からの変化量の差は、介入群の変化から比較群の変化を引いた値です。各個体の介入日は不明です。後半に同じ値が何度も続く列があるため、同値の記録を独立した再測定とみなせません。</p>
+</article>
+</section>
+</main>
+<footer><div><p><b>ALS研究ノート 04</b>　2026.12.27　/　独立した探索的な二次解析</p>
+<p>研究の読み方を示す資料です。実際の診断や治療、運動の条件を決める用途には使えません。集計済みの数値をこのファイル内で表示し、外部通信はリンクを開いたときだけ発生します。</p>
+<p>手の公開表は Hayden, Murphy, Gilsenan, Nasseroleslami, Hardiman &amp; Murray, 2025, <a href="https://doi.org/10.1371/journal.pdig.0000744.s012">S1 Data</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。検査の完了状況と別の課題を説明する精度を再計算しました。</p>
+<p>反復時と反復後の波形、力の順番、個体の対応を再解析。Tremblay, Arbour, Vallée, Piovesana, Vallières, Mechichi &amp; Robitaille <a href="https://doi.org/10.17632/tj888d7mt7.1">図4 v1</a>、Tremblay, Arbour &amp; Robitaille <a href="https://doi.org/10.17632/4csgm6z25y.1">補足図S6 v1</a>、Tremblay, Mechichi &amp; Robitaille <a href="https://doi.org/10.17632/kzmcprftmr.1">図6 v1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</p>
+<p>前後の変化は <a href="https://doi.org/10.3389/fneur.2026.1823485">Morioka ら 2026</a> と <a href="https://doi.org/10.1155/2017/1436519">Jensen ら 2017</a> の図を再集計。<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</p>
+<p>波形の出典　Bryson, Kourgiantaki, Jiang, Demosthenous &amp; Greensmith. <a href="https://doi.org/10.5522/04/24638601.v1">UCL v1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。張力と信号を再集計して作図。<a href="https://github.com/YONABO29/als-transport-model/blob/main/FORCE.md">日本語の研究ノート ↗</a></p></div></footer>
+<script>
+'use strict';
+const data=/*__DATA__*/;
+const $=x=>document.getElementById(x);
+const fmt=(x,n=2)=>Number(x).toFixed(n).replace('-','−');
+const signed=(x,n=2)=>(x>0?'+':'')+fmt(x,n);
+const set=(x,s)=>{$(x).textContent=s};
+const write=(x,s)=>{$(x).innerHTML=s};
+const pct=(x,n=1)=>fmt(x,n)+'%';
+const metric=(a,b)=>'<div class="metric">'+a+'<b>'+b+'</b></div>';
+const meter=(caption,text,val,max,color)=>'<div class="meter"><div class="row"><span>'+caption+'</span><b>'+text+'</b></div><div class="range"><i style="width:'+Math.max(0,Math.min(100,100*val/max))+'%;background:var(--'+color+')"></i></div></div>';
+const docTabs=[...document.querySelectorAll('[role=tab]')];
+function select(btn,focus){
+ docTabs.forEach(b=>{let s=b===btn;b.setAttribute('aria-selected',String(s));b.tabIndex=s?0:-1;$(b.getAttribute('aria-controls')).hidden=!s;});
+ if(focus)btn.focus();
+}
+docTabs.forEach((b,i)=>{
+ b.addEventListener('click',()=>select(b,false));
+ b.addEventListener('keydown',e=>{
+ let n=docTabs.length,j=({ArrowLeft:(i+n-1)%n,ArrowRight:(i+1)%n,Home:0,End:n-1})[e.key];
+ if(j!==undefined){e.preventDefault();select(docTabs[j],true);}
+ });
+});
+function choose(parent,what,value){
+ let group=$(parent).querySelectorAll('button');
+ for(let b of group)b.setAttribute('aria-pressed',String(b.dataset[what]===value));
+}
+function handle(group,what,callback){
+ $(group).addEventListener('click',e=>{
+ if(!e.target.dataset[what])return;
+ let x=e.target.dataset[what];choose(group,what,x);callback(x);
+ });
+}
+const groupKeys=['treated','vehicle','wt'];
+const groupLabels=['処置','媒体','野生型'],groupColors=['sea','red','sky'];
+function linesPlot(prefix,panel,j,lower,upper,before){
+ const labels=groupLabels,keys=groupKeys,h=228,w=480,top=18,left=38,right=462,bottom=194;
+ const n=panel.medians.treated.length;
+ const x=k=>left+(right-left)*k/(n-1),y=v=>bottom-(v-lower)*(bottom-top)/(upper-lower);
+ let svg='<svg viewBox="0 0 '+w+' '+h+'" width="100%" aria-label="処置、媒体、野生型の相対値。選んだ場所の値を下に表示" role="img" style="display:block;margin:10px 0">';
+ for(let i=lower;i<=upper;i+=upper>100?30:25){
+  svg+='<path d="M'+left+','+y(i)+' H'+right+'" stroke="#dae3e5"/><text x="29" y="'+(y(i)+4)+'" fill="#465f6a" text-anchor="end" font-size="13">'+i+'</text>';
+ }
+ svg+='<path stroke="#526875" stroke-dasharray="4,4" d="M'+x(j)+','+top+' V'+bottom+'"/>';
+ for(let k of (before?[0,1,4,7,10,13]:[0,2,5,8,11,14,17]))svg+='<text x="'+x(k)+'" y="218" fill="#465f6a" text-anchor="middle" font-size="13">'+(before?k||'前':k+1)+'</text>';
+ keys.forEach((key,l)=>{
+  const a=panel.medians[key],color='var(--'+groupColors[l]+')';
+  if(before) svg+='<path d="M'+x(0)+','+y(a[0])+' L'+x(1)+','+y(a[1])+'" stroke="'+color+'" fill="none" stroke-width="1.7" stroke-dasharray="4 5"/>';
+  const pts=a.map((v,i)=>x(i)+','+y(v));
+  svg+='<polyline stroke="'+color+'" stroke-width="'+(l===2?1.9:2.9)+'" points="'+pts.slice(before?1:0).join(' ')+'" fill="none" '+(l===2?'stroke-dasharray="6,4"':'')+'/>';
+  a.forEach((v,i)=>{
+   const r=i===j?5:2.6,dx=x(i),dy=y(v);
+   const shape=l===0?'<circle cx="'+dx+'" cy="'+dy+'" r="'+r+'"':l===1?'<rect x="'+(dx-r)+'" y="'+(dy-r)+'" width="'+(2*r)+'" height="'+(2*r)+'"':'<path d="M'+dx+','+(dy-r-1)+' l'+r+','+(2*r)+' h-'+(r*2)+'Z"';
+   svg+=shape+' fill="'+color+'" stroke="white" stroke-width=".7"><title>'+labels[l]+'　'+fmt(v,2)+'</title>'+(l===0?'</circle>':l===1?'</rect>':'</path>');
+  });
+ });
+ write(prefix+'Plot',svg+'</svg>');
+ write(prefix+'Stats',keys.map((key,l)=>metric('<span style="color:var(--'+groupColors[l]+')">'+['●','■','▲'][l]+' '+labels[l]+'</span>',fmt(panel.medians[key][j],2))).join(''));
+}
+function updateFatigue(){
+ const method=$('repMethod').value,den=$('repDen').value,j=+$('fatigueStep').value,cut=$('repCut').value;
+ const all=data.fatigue[method],p=all.profiles[den];
+ const upper=Math.max(...Object.values(p.medians).flat())>100?150:100;
+ linesPlot('fatigue',p,j,0,upper,false);
+ set('fatigueIdx',(j+1)+' / 18　（'+(j?9:7)+' 回の平均）');
+ set('fatigueDesc','処置と媒体の組合せで処置側が大きいのは '+p.treated_greater[j]+' / '+p.pair_count+' 通り。同値 '+p.ties[j]+' 通り。'+(den==='dynamic'?'各区間で分母も動きます。':den==='own_opening'?'初期の差がすべて100にそろいます。':'基準は筋への直接の刺激が重なると考えられる8番目。'));
+ const counts=all.events['count_ge_'+cut].medians;
+ const max=Math.max(30,...Object.values(counts));
+ write('fatigueCounts',groupKeys.map((k,i)=>meter(groupLabels[i],counts[k]+' 回',counts[k],max,groupColors[i])).join('')+'<div class="scale"><span>0</span><span>棒の上限 '+max+' 回</span></div>');
+}
+function updateRest(){
+ const rule=$('restRule').value,f=$('restRead').value,j=+$('restStep').value;
+ const r=data.repair[rule][f];
+ linesPlot('rest',r,j,0,Math.max(...Object.values(r.medians).flat())>120?150:120,true);
+ const t=data.observed_s;
+ set('restIdx',j===0?'反復前の候補':j+' / 13　'+(j===1?'反復後の初回':'初回から約 '+Math.round((t[j-1][0]+t[j-1][1])/2)+' 秒'));
+ write('restPrePost',groupKeys.map((k,i)=>'<div class="item"><span>'+groupLabels[i]+(k==='vehicle'&&rule==='without_missing_end'?' 3組':'')+'</span><b>'+fmt(r.medians[k][0],1)+' → '+fmt(r.medians[k][13],1)+'</b></div>').join(''));
+ set('restSummary','最終回に処置側が大きい組合せは '+r.treated_greater[13]+' / '+r.group_pair_count+' 通り。'+(f==='first_over_second'?'反復前から群に差があります。':'自身の反復前の値は群や組で異なります。'));
+ const n=$('sigN').value,m=+$('sigM').value,s=data.signs['last_'+n];
+ set('signTol','±'+m+' ポイント');
+ const h=s.strict_counts_at_margins_pp_0_to_5[m];
+ write('sigHits',meter('両方の出力は低下、比は上昇',h+' / '+s.positions_complete+' 列',h,s.positions_complete,'sea'));
+}
+function updateOrder(){
+ const v=data.order[$('orderRows').value],x=v.by_mean_allowance_mN[$('orderMargin').value],a=x.non_reuse_treated_lower_direct_higher_nerve;
+ const tr=x.treated_lower_direct_higher_nerve,ve=x.vehicle_lower_direct_higher_nerve;
+ write('forceOrders',meter('直接で低い処置側が逆転',tr+' / '+x.treated_lower_direct+' 組',tr,x.treated_lower_direct,'sea')+meter('直接で低い媒体側が逆転',ve+' / '+x.vehicle_lower_direct+' 組',ve,x.vehicle_lower_direct,'sky'));
+ set('forceOrderDen','処置'+v.treated+'匹と媒体'+v.vehicle+'匹から計'+v.between+'組。直接の大小を決められないのは'+(v.between-x.treated_lower_direct-x.vehicle_lower_direct)+'組です。');
+ write('nonReuse',metric('処置側の逆転',a.min+' 〜 '+a.max+' 組')+metric('1通りあたり',a.pairs_per_match+' 組'));
+ set('forceMatching','小さい方の群の各個体に、もう一方の群から1匹ずつ重複なく対応させると、全'+a.matches.toLocaleString('ja-JP')+'通りのうち、処置側の逆転が0組になるのは'+a.matches_with_none.toLocaleString('ja-JP')+'通り。組み方は実際の割り付けを示しません。');
+}
+function updateMatch(){
+ const f=data.strictMatch;
+ set('strictMatch','両経路とも元表と解析表の11行中10行以上が一致し、左右の合算や表記の食い違いを除くと、処置'+f.treated+'匹、媒体'+f.vehicle+'匹しか残りません。');
+ const z=data.labels[$('matchField').value],a=z.fully_mismatched,y=a.min_mean_max_rho;
+ write('matchScore',metric('元の番号での相関',signed(z.rho,3))+metric('全員入替後の範囲',signed(y[0],3)+' 〜 '+signed(y[2],3)));
+ write('matchPlot',meter('元の対応を含むうち正',z.positive_assignments+' / 720',z.positive_assignments,720,'sky')+meter('元の対応ゼロで正',a.positive+' / 88',a.positive,88,'sea'));
+ set('matchText','処置5匹、媒体3匹の各群内だけで対応を変更。元と同等以上の順位相関は全 '+z.at_least_observed_assignments+' 通りです。');
+}
+function updateWalkJoint(){
+ const n=$('falseLines').value,x=data.gait.half_stroke_false_lines_per_chart[n].both_up;
+ write('walkJoint',metric('両方が上がり得る人数',x[0]+' 〜 '+x[1]+' 人'));
+}
+for(let id of ['repMethod','repDen','fatigueStep','repCut'])$(id).addEventListener('input',updateFatigue);
+for(let id of ['restRule','restRead','restStep','sigN','sigM'])$(id).addEventListener('input',updateRest);
+$('orderRows').addEventListener('input',updateOrder);
+$('orderMargin').addEventListener('input',updateOrder);
+updateOrder();
+$('matchField').addEventListener('input',updateMatch);
+$('falseLines').addEventListener('input',updateWalkJoint);
+updateMatch();updateFatigue();updateRest();updateWalkJoint();
+const jc=data.jensen['2.1'];
+write('jensenCounts',metric('回数が低下後に上昇',jc.chair.down_then_up[0]+' / 4 人')+metric('膝のトルクが低下',jc.knee.during_down.join('〜')+' / 5 人')+metric('脚のパワーが低下',jc.leg_power.during_down[0]+' / 5 人'));
+write('oguraBreakdown',metric('上昇',data.ogura.up+' か所')+metric('同点',data.ogura.same+' か所')+metric('低下',data.ogura.down+' か所'));
+function showRetain(k){
+ let m=data.dex.testability,b=m[k+'_unable'],z=m[k+'_unable_but_tapped'];
+ write('retained',metric('両手を集計',z.hands+' / '+b.hands+' 手')+metric('利き手',z.D+' / '+b.D)+metric('非利き手',z.ND+' / '+b.ND));
+ write('retention',Array.from({length:b.hands},(_,i)=>'<i class="'+(i<z.hands?'met':'')+'"></i>').join(''));
+ set('retainedPeople','人ごとに数えると、条件に該当する手がある'+b.people_either+'人のうち、同じ手で反復を記録できたのは'+z.people_either+'人。このうち両手とも条件に該当し反復を記録できたのは'+z.people_both+'人です。');
+}
+function updateDex(){
+ let k=$('dexPop').value, key=$('dexFeat').value, q=data.dex.hand_comparisons[k][key];
+ let primary=k==='all'&&key==='own_grip_own_tap', lower=q.reduction>0;
+ write('dexPlot',meter('基準',fmt(q.base_mae,5),q.base_mae,.12,'dim')+meter('情報を足す',fmt(q.plus_mae,5),q.plus_mae,.12,'sea'));
+ write('dexMain',metric(lower?'平均のずれが減少':'平均のずれが増加',pct(Math.abs(q.relative_pct),2))+metric('ずれが減った人',q.helped+' / '+q.people+' 人'));
+ set('dexMsg',(primary?'主な比較。':'追加の検討。')+'ずれが増えた人は'+q.hurt+'人。集団の平均と、一人ひとりで役立つかは分けて読みます。');
+ let interval=(primary?data.dex.peg.primary:q).reduction_bootstrap_025_50_975;
+ set('dexSens',interval?'人単位で復元抽出し、学習から繰り返した2,000回。誤差の減少幅の中央95％は '+signed(interval[0],5)+' ～ '+signed(interval[2],5)+'。負の値は誤差の増加です。':'主な比較では、集団を取り直して学習をやり直すと、誤差が増える場合もありました。今の選択だけで予測に適した方法は決められません。');
+ let s=data.dex.sides[k==='all'?'primary':'complete'];
+ write('sidesPlot','<b>'+s.eligible_people+'人中、同点なし '+s.non_ties+'人。うち強い手と速い手が異なる '+s.predictions_disagree+'人。</b>'+meter('握力が強い手でペグが速い',s.peg_favors_grip+' 人',s.peg_favors_grip,s.predictions_disagree,'sea')+meter('反復が速い手でペグが速い',s.peg_favors_tap+' 人',s.peg_favors_tap,s.predictions_disagree,'sky'));
+ let w=data.dex.hand_comparisons[k].within_person_difference;
+ set('sidesTxt','選択集団の'+s.eligible_people+'人で両手のペグ成績の差を直接見積もると、握力差だけの平均絶対誤差は'+fmt(w.base_mae,5)+'。反復速度の差を足すと'+fmt(w.plus_mae,5)+'。上の人数は実測の順番で、ここでは差の大きさも調べています。');
+}
+function showWalk(k){
+ let w=data.walk.three_visits,lost=k==='lost';
+ for(let [id,v,unit,places] of [['legChart',w.mean_quadriceps_kgf,' kgf',2],['walkChart',w.two_min_m,' m',1]]){
+  let part=lost?v.regained_pct_loss:v.end_pct_first,base=lost?v.lost:(id==='legChart'?19.10:157.3);
+  let value=lost?v.regained:base-v.remaining_gap;
+  write(id,meter(lost?'取り戻した幅 ÷ 失った幅':'最終値 ÷ 初回の値',pct(part),part,100,'sea')+'<p class="note">'+fmt(value,places)+unit+' ÷ '+fmt(base,places)+unit+'</p>');
+ }
+ set('walkBasis',lost?'第4回から第7回に増えた分を、第4回までに減った分で割っています。回復が続くかは不明です。':'第7回の値を初回の値で割っています。初回は既に発症後です。発症前の能力は分かりません。');
+}
+function boundsWalk(){
+ let w=data.walk.three_visits;
+ for(let [id,v] of [['leg',w.mean_quadriceps_kgf],['walk',w.two_min_m]]){
+  let a=v.pct_of_loss_by_per_reading_allowance[$(id+'Tolerance').value];
+  set(id+'Bounds',a?'失った幅の '+pct(a[0])+' ～ '+pct(a[1]):'初回から第4回に低下したと確定できず、割合を表示できません。');
+ }
+}
+handle('retains','retain',showRetain);
+handle('walkMode','walk',showWalk);
+for(let k of ['dexFeat','dexPop'])$(k).addEventListener('input',updateDex);
+for(let k of ['legTolerance','walkTolerance'])$(k).addEventListener('input',boundsWalk);
+showRetain('both');updateDex();showWalk('lost');boundsWalk();
+let unit='p',arm='early',cohort='C';
+function plot(a,units){
+ const w=innerWidth<620?340:530,h=innerWidth<620?212:233,l=43,r=w-17,t=25,b=h-32;
+ const ymax=Math.max(...a)*1.12;
+ const tick=[.05,.1,.2,.25,.5,1,2,2.5,5,10,20,25,40,50,75,100,125,200,250,300].find(x=>x>=ymax/4);
+ const m=tick*4;
+ let x=i=>l+(r-l)*i/17,y=v=>b-(b-t)*v/m;
+ let s='<svg role="img" aria-label="10回区切りの中央値。初めは'+a[0]+'、最後は'+a[17]+'。" viewBox="0 0 '+w+' '+h+'">';
+ for(let i=0;i<=4;i++){
+  let v=tick*i;s+='<path stroke="#dbe5e6" d="M'+l+' '+y(v)+'H'+r+'"/><text x="'+(l-9)+'" y="'+(y(v)+4)+'" text-anchor="end">'+Number(v.toFixed(2))+'</text>';
+ }
+ s+='<text x="9" y="13">'+units+'</text>';
+ for(let i of [0,4,8,12,17])s+='<text x="'+x(i)+'" y="'+(b+21)+'" text-anchor="middle">'+(i+1)*10+'</text>';
+ s+='<path d="M'+l+' '+b+' '+a.map((v,i)=>'L'+x(i)+' '+y(v)).join(' ')+'L'+r+' '+b+'Z" fill="#e1f4ee" opacity=".58"/>';
+ s+='<polyline fill="none" stroke="#006c63" stroke-width="2.7" stroke-linejoin="round" points="'+a.map((v,i)=>x(i)+','+y(v)).join(' ')+'"/>';
+ a.forEach((v,i)=>{s+='<circle cx="'+x(i)+'" cy="'+y(v)+'" r="'+(i%17===0?5:3.3)+'" stroke="white" stroke-width="1.4" fill="'+(i===17?'#a23d22':'#006c63')+'"><title>'+(i*10+1)+'〜'+(i*10+10)+'回　'+fmt(v,units==='g'?2:1)+' '+units+'</title></circle>'});
+ return s+'</svg>';
+}
+function updateWaves(){
+ let f=data.waves[$('record').value],a=f[unit],time=unit==='t',u=time?'ms':'g',d=time?0:2;
+ set('waveid','UCL '+f.id+' ・ Ch 1');
+ write('curve',plot(a,u));
+ set('wavecap','横軸は各区間の最終回。点は10回ごとの中央値。'+(time?'入力終了からピークの半分未満になるまでの時間です。':'グラフは0から表示しています。'));
+ set('start',fmt(a[0],d)+' '+u);set('end',fmt(a[17],d)+' '+u);set('ratio',pct(100*a[17]/a[0]));
+ set('window','ピークで比べた場合、最終回 ÷ 初回は'+pct(f.ratio['1'])+'。各10回の中央値で比べると'+pct(f.ratio['10'])+'です。');
+ updateJoint();
+}
+function shiftComparison(){
+ let f=data.waves[$('record').value].block,i=+$('shiftBlock').value,t=f.rel_10_by_10_median_ms,a=f.rel_10_blocks_vs_last10;
+ let label=(1+i*10)+'〜'+((i+1)*10)+'回目';
+ set('blockOut',label);$('shiftBlock').setAttribute('aria-valuetext',label);
+ write('blockBars',a.map((n,k)=>'<i class="'+(k===i?'selected':'')+'" style="height:'+n+'%" title="'+(10*k+1)+'〜'+(10*k+10)+'回目　'+n+'組"></i>').join(''));
+ let x=f.rel_10_variable_width['90'];
+ write('shiftText','<strong>'+label+'と比べ、最後の10回で強く保てて下がるまでが遅かったのは '+a[i]+' / 100組。</strong> 下がるまでの時間の中央値は '+t[i]+' → '+t[17]+' ms。棒の上端は100組です。最初の90回と最後の90回に広げると '+x.higher_and_later+' / 8,100組です。途中で同じ傾向が続くとは限りません。');
+}
+$('shiftBlock').addEventListener('input',shiftComparison);
+function sensorScenario(){
+ let p=data.waves['46'].phase.illustrative_constant_mixing[+$('mix').value];
+ set('whatIf','仮定した比は '+signed(100*p.assumed_signed_fraction,3)+'％。最初と最後で「強く保てて下がるまでが遅い」は '+p.higher_and_later_10+' / 100 組。10％未満までの時間の中央値は、1〜10回、31〜40回、171〜180回の順に '+p.rel_10_ms_blocks_1_4_18.join(' → ')+' ms です。');
+}
+$('mix').addEventListener('input',sensorScenario);
+function comparePairs(f,j){
+ $('sensorCoupling').hidden=$('record').value!=='46';
+ sensorScenario();
+ shiftComparison();
+ let q=f.next;
+ write('realNext','<b>'+q.low_for_40_ms_within_940_ms+' / '+q.observed_intervals+' 区間</b>で、力は基準を下回りました。確認後の残り時間は最短 '+q.min_gap_after_confirmation_ms+' ms。次の入力直前の40 msに限っても、'+q.low_during_final_40_ms+' 区間で基準を下回っています。');
+ let ph=f.phase;
+ $('phaseCheck').hidden=!ph;
+ if(ph) {
+ let z=ph.full_match;
+ set('phaseCheck','別のチャンネルにも、少し違う間隔の入力があります。相対的なタイミングが近い回を '+ph.lag+' 回ずらして一対一で比べると、同じ二条件を満たすのは '+z.higher_and_later_10+' / '+z.pairs+' 組です。同時に測った別の信号や装置の影響を切り分けられません。');
+ }
+ let s='<small></small>'+Array.from({length:10},(_,i)=>'<small>'+(i+1)+'</small>').join('');
+ f.q[1].forEach((b,k)=>{
+ s+='<small>'+(k+171)+'</small>';
+ f.q[0].forEach((a,i)=>{
+ let up=b[0]>a[0],slow=b[j]>a[j],fast=b[j]<a[j];
+ let tag=(up?'↑':b[0]<a[0]?'↓':'＝')+(slow?'遅':fast?'早':'同');
+ let title=(i+1)+'回目 → '+(171+k)+'回目　'+fmt(a[0])+' → '+fmt(b[0])+' g　'+fmt(a[j],1)+' → '+fmt(b[j],1)+' ms';
+ s+='<i title="'+title+'" class="'+(up?(slow?'us':'uf'):(slow?'ds':'df'))+'">'+tag+'</i>';
+ });
+ });
+ write('gridCells',s);
+ let x=f.stricter[j===1?'rel_10':'fixed_10'];
+ write('pairSummary','<div class="strip">'+metric(j===1?'各回のピークが基準':'最初の10回のピーク中央値が基準',x.higher_and_later+' / 100 組')+'</div>'+
+ '<p>最後の側で高い力を保てたのは '+x.hold_higher+' 組。力が下がるのに時間がかかったのは '+x.fall_later+' 組です。</p>'+
+ '<p class="note">上に示す数は、この2つが同時に当てはまる組です。信号が終わってから測っています。自分の意思で手を離す速さは測れません。</p>');
+ set('limits','最初の1回を除き、2〜11回目と171〜180回目を比べ直すと、保持時間・基準・集計の細かさなど216通りで '+(f.limits[0]===f.limits[1]?f.limits[0]:f.limits.join('〜'))+' / 100 組でした。');
+}
+function updateJoint(){
+ let f=data.waves[$('record').value],g=+$('force').value,t=+$('wait').value,j=+$('reference').value;
+ set('forceOut',fmt(g,1)+' g');set('waitOut',t+' ms');
+ comparePairs(f,j);
+ let counts=[],cap=[];
+ write('hits',f.q.map((a,i)=>{
+ let flags=a.map(p=>p[0]<g?0:(p[j]!==null&&p[j]<=t?2:1)),n=flags.filter(z=>z===2).length;counts.push(n);
+ cap.push([Math.min(...a.map(p=>p[0])),Math.max(...a.map(p=>p[j]??Infinity))]);
+ return '<div class="hitrow"><span>'+(i===0?'最初':'最後')+'10回</span><div class="cells" aria-hidden="true">'+flags.map((q,k)=>'<span title="'+(k+1+170*i)+'回目　'+fmt(a[k][0])+' g / '+fmt(a[k][j],1)+' ms" class="'+['','late','ok'][q]+'">'+['−','△','○'][q]+'</span>').join('')+'</div><strong>'+n+' / 10</strong></div>';
+ }).join(''));
+ write('joint','<strong>両方を満たした回数は '+counts[0]+' 回 → '+counts[1]+' 回。</strong> 最後の10回すべてで保てた力の上限は約 '+fmt(cap[1][0])+' g、最も遅く力が下がった回は '+fmt(cap[1][1],0)+' ms でした。許容時間を変えると同じ筋力の記録でも判定が変わります。');
+}
+function updateRag(){
+ const a=data.chen.first_to_last,b=a.knee_grade_with_walk,c=a.knee_grade_without_walk;
+ const v=data.chen.same_interval_drop_then_two_higher_visits[$('ragMuscle').value][$('ragTask').value];
+ write('kneeScore',metric('歩行表あり、膝が上向いた人',b.any_up+' / '+b.people+' 人')+metric('歩行表なし、膝が上向いた人',c.any_up+' / '+c.people+' 人'));
+ write('ragStats',metric('条件に合った人',v.people+' / '+b.people+' 人')+metric('該当した区間',v.qualifying_intervals+' / '+v.intervals_examined));
+ set('ragText','1人あたり'+(v.intervals_examined/b.people)+'通りの低下区間を調べました。同じ測定を複数の区間に使うため、各区間は独立ではありません。'+($('ragTask').value==='chair_score'?'3人中2人は初回から立ち上がり点が上限でした。':''));
+}
+function updateArm(){
+ const rates=arm==='early'?[27.3,21]:[10.7,17.3],lim=data.clinical[arm][$('slack').value].overlap;
+ write('margins',meter('筋力の総合指標が上昇',pct(rates[0]),rates[0],100,'sky')+meter('生活機能の総合点が上昇',pct(rates[1]),rates[1],100,'sea')+meter('両方が上昇し得る範囲','0〜'+pct(lim[1],2),lim[1],100,'red'));
+ write('logical','<strong>同じ人が両方で改善した割合は、公表値だけでは確定できません。</strong> この仮定なら、重なりゼロでも最大約'+pct(lim[1],2)+'の重なりでも集計と矛盾しません。');
+}
+function updateHuman(){
+ let q=data.hhd[$('cut').value];
+ write('jointHuman',metric('筋力が条件を満たす',q.hhd_higher_than_cut+' / 6人')+metric('生活機能も上昇',q.and_alsfrs_r_up+' / 6人'));
+}
+function updateRoute(){
+ let v=data.route[$('setting').value],s='';
+ for(let [key,label] of [['isolated','新しい神経から'],['combined','元の神経も含む']]){
+ let q=v[key];s+='<div class="item" style="margin-top:14px"><b>'+label+'</b><span class="fine">差 '+signed(q.difference)+' g</span></div>';
+ for(let [k,n,col] of [['untrained','訓練なし','sky'],['trained','訓練あり','sea']])s+=meter(n+' '+q[k].n+'匹',fmt(q[k].mean)+' g',q[k].mean,65,col);
+ }
+ write('routes',s);set('sdelta',signed(data.sensor[$('switch').value])+' g');
+}
+function updateRat(){
+ const g=data.rat.grip,d=data.rat.distance;
+ write('ratmeans',meter('後ろ足の握力',pct(g.week8_pct_control),g.week8_pct_control,100,'sky')+meter('自発的な移動距離',pct(d.week8_pct_control),d.week8_pct_control,100,'sea')
+ +'<table><caption>各時点の群平均（概算）</caption><thead><tr><th>時点</th><th>握力 g</th><th>移動 cm</th></tr></thead><tbody>'+[0,4,5,6].map((i,k)=>'<tr><td>'+['0週','4週','8週','対照 8週'][k]+'</td><td>'+Math.round(i===6?g.control_week8:g.means[i])+'</td><td>'+Math.round(i===6?d.control_week8:d.means[i])+'</td></tr>').join('')+'</tbody></table>');
+ let n=+$('shared').value,k=data.bounds[$('px').value][$('axis').checked?'common_axis_sensitivity':'tests'][+$('gain').value][n];
+ set('sharedOut',n+'匹');write('floor','この仮定の下限　<strong>'+k+'匹</strong>。'+(k?'同じ個体が2時点とも、2課題とも基準を超える場合の下限です。':'両方を満たす個体の存在は、この集計からは保証できません。'));
+}
+function updateDays(){
+ let x=data.wan[cohort].grip_g,days=Object.keys(x).filter(k=>x[k][2]!==null);
+ write('days','<table><caption>'+(cohort==='C'?'介入群29列（介入は105〜125日齢）':'介入群25列（介入は90日齢）')+'、比較群7列。単位は g。</caption><thead><tr><th>日齢</th><th>介入群の<br>平均</th><th>初日からの<br>変化</th><th>比較群との<br>変化量の差</th></tr></thead><tbody>'+
+ days.map(k=>'<tr class="'+(k==='125'?'key':'')+'"><td>'+k+'</td><td>'+fmt(x[k][0],1)+'</td><td>'+signed(x[k][1],1)+'</td><td>'+signed(x[k][2],1)+'</td></tr>').join('')+'</tbody></table>');
+}
+function updateHand(){
+ let i=+$('steftol').value,j=+$('kgtol').value,r=data.hand.direction_sensitivity[8*i+j];
+ let a=r.points_per_reading,b=r.kg_per_reading;
+ set('stefTolOut','±'+a+' 点');set('kgTolOut','±'+fmt(b,1)+' kg');
+ $('steftol').setAttribute('aria-valuetext','プラスマイナス'+a+'点');
+ $('kgtol').setAttribute('aria-valuetext','プラスマイナス'+b+'キログラム');
+ function line(label,up,down){
+ let uncertain=4-up-down;
+ return '<div class="handrow" role="img" aria-label="'+label+' 上昇'+up+' 低下'+down+' 保留'+uncertain+'"><b>'+label+'</b>'+
+ '<i class="rise">↑</i>'.repeat(up)+'<i class="drop">↓</i>'.repeat(down)+'<i>？</i>'.repeat(uncertain)+'</div>';
+ }
+ write('fingers',line('手の検査',r.up_task,0)+line('握力',0,r.down_grip)+line('つまむ力',r.up_pinch,r.down_pinch));
+ write('handCount','<span><b>検査点が上がり、握力は下がった手</b><br><strong class="num">'+r.both+' / 4</strong>　'+((a||b)?'このずれを許しても方向が残る手':'記載値でみた方向')+'</span>');
+}
+function pegSetting(v){
+ let key=v==='skip'?'strict_omit_both_transitions_touching_position_change':v;
+ if(v==='complete')key='strict_omit_position_and_incomplete_interval';
+ let h='<table><caption>握力と正しく差せた本数の変化。単位は区間。</caption><thead><tr><th>手</th><th>握力↑<br>本数↓</th><th>握力↓<br>本数↑</th><th>両方↑</th><th>両方↓</th><th>保留</th><th>計</th></tr></thead><tbody>';
+ for(let [k,name] of [['right','右'],['left','左']]){
+ let t=data.peg[k][key];h+='<tr><td>'+name+'</td><td class="key">'+t.grip_up_peg_down+'</td><td>'+t.grip_down_peg_up+'</td><td>'+t.both_up+'</td><td>'+t.both_down+'</td><td>'+t.unresolved_or_tied+'</td><td>'+t.transitions+'</td></tr>';
+ }
+ write('pegChanges',h+'</tbody></table>');
+}
+handle('pegOption','peg',pegSetting);pegSetting('strict');
+function showVisit(i){
+ let d=data.musaro,r=d.real_normalized[i],s=d.sham_normalized[i];
+ write('gripMeters',meter('実刺激側',fmt(r,1),r,130,'sea')+meter('偽刺激側',fmt(s,1),s,130,'sky'));
+ set('gripMessage','実刺激側 − 偽刺激側は約'+signed(d.difference_points[i],1)+'ポイント。'+
+ (i===3?'実刺激側が偽刺激側を上回っても、どちらも開始時の100を下回りました。':'2週時点の握力では時点と刺激条件の交互作用が報告されています。追跡時まで増加が続くかは別に検討します。'));
+}
+function showBox(k){
+ let pairs=[['STEF','手の検査（点）'],['grip_kg','握力（kg）']];
+ let table='<table><caption>2週間の前と後に各記号が示す位置（概算）</caption><thead><tr><th>測定</th><th>使用側</th><th>反対側</th></tr></thead><tbody>';
+ for(let [v,name] of pairs){
+ table+='<tr><td>'+name+'</td>';
+ for(let arm of ['training_hand','comparison_hand']){
+ let z=data.shiga[v+'_'+arm][k];table+='<td>'+fmt(z.before,1)+' → '+fmt(z.after,1)+'</td>';
+ }
+ table+='</tr>';
+ }
+ write('stefTable',table+'</tbody></table>');
+}
+function updateSignal(){
+ let k=$('algo').value,r=data.intent[k],w=+$('burst').value;
+ let together=r.adjacent_pair_both_hit,clean=r['both_hit_gap_no_run_at_least_'+w];
+ write('signalStats',metric('印の中で検出',r.marks_hit+' / '+r.marks)+metric('両方で検出 ＋ 間は静か',clean+' / '+r.gaps));
+ write('signalPairs',meter('両方で検出、間は静か',clean+' 組',clean,32,'sea')+
+ meter('両方で検出、間にも陽性',(together-clean)+' 組',together-clean,32,'red')+
+ meter('少なくとも片方を拾えず',(32-together)+' 組',32-together,32,'dim'));
+ let note='<p>印の外の判定は全'+r.outside.toLocaleString('ja-JP')+'窓。このうち陽性は <b>'+r.positive_outside+'窓</b>、陰性は '+pct(r.negative_outside_pct,2)+' です。</p>';
+ if(k==='released')note+='<p class="note">ここでは分母を補正前と同じに固定しました。公開コードは除いた'+data.review.removed+'窓を分母からも引くため、陰性は '+pct(data.review.negative_outside_released_pct,2)+' です。</p>';
+ else if(k==='own')note+='<p class="note">周辺の判定を一括で取り消さず、各陽性を個別に見直した仮定です。</p>';
+ else if(k==='available')note+='<p class="note">陽性から0.5秒以内に確認データが揃うものだけを見直しました。実際の装置の遅延は分かりません。</p>';
+ write('rateDetails',note+'<p class="note">印と印の間に1窓以上の陽性があるのは '+r.gaps_with_positive+' / 32 区間。この数には両方の印を拾えなかった組も含みます。</p>');
+ set('timing','選択中の方法での最初の陽性は、公開された印から平均 '+signed(r.first_minus_mark_ms_mean,1)+' ms。印の高さと位置を使って信号の時刻に合わせ直すと '+signed(data.clock[k].first_minus_mark_ms_mean,1)+' ms です。どちらが正しい時刻かは決められません。');
+}
+handle('visit','visit',v=>showVisit(+v));
+handle('boxChoice','box',v=>showBox(v));
+for(let k of ['steftol','kgtol'])$(k).addEventListener('input',updateHand);
+for(let k of ['algo','burst'])$(k).addEventListener('input',updateSignal);
+$('halfKG').addEventListener('click',()=>{$('steftol').value=1;$('kgtol').value=3;updateHand()});
+$('asRead').addEventListener('click',()=>{$('steftol').value=0;$('kgtol').value=0;updateHand()});
+const ct=data.click;
+set('clicks','同じ指筋力の段階に入る2人を組にすると、'+ct.same_kendall_grade_pairs+'組のうち'+ct.pairs_with_different_counts+'組で、30秒の間に押して離せた回数が違いました。差の中央値は'+ct.same_grade_pair_gap_median+'回です。');
+updateHand();showVisit(2);showBox('inner_bar');updateSignal();
+handle('measure','unit',u=>{unit=u;updateWaves()});
+handle('arm','arm',s=>{arm=s;updateArm()});
+handle('cohort','cohort',s=>{cohort=s;updateDays()});
+for(let k of ['force','wait','reference'])$(k).addEventListener('input',updateJoint);
+for(let k of ['shared','gain','px','axis'])$(k).addEventListener('input',updateRat);
+for(let k of ['setting','switch'])$(k).addEventListener('input',updateRoute);
+$('record').addEventListener('input',updateWaves);
+$('slow').addEventListener('click',()=>{$('wait').value='500';updateJoint()});
+$('reset').addEventListener('click',()=>{unit='p';choose('measure','unit',unit);$('record').value='46';$('shiftBlock').value=0;$('mix').value=0;$('wait').value='300';$('force').value='1';$('reference').value='1';updateWaves()});
+$('slack').addEventListener('input',updateArm);
+$('cut').addEventListener('input',updateHuman);
+$('ragMuscle').addEventListener('input',updateRag);
+$('ragTask').addEventListener('input',updateRag);
+window.addEventListener('resize',updateWaves);
+select(docTabs[0],false);updateWaves();updateJoint();updateHuman();updateRag();updateArm();updateRoute();updateRat();updateDays();
+</script></body></html>

@@ -1,0 +1,1031 @@
+{
+  "4_and_S6": {
+    "different_P_number": 3,
+    "largest_absolute_difference": 1,
+    "same_label": 11
+  },
+  "5_and_S6_same_label": 0,
+  "80Hz_files_vs_5C_5D": {
+    "5_vs_end": {
+      "treated": {
+        "both": 6,
+        "direct": 6,
+        "files": 6,
+        "nerve": 6
+      },
+      "vehicle": {
+        "both": 7,
+        "direct": 7,
+        "files": 8,
+        "nerve": 8
+      }
+    },
+    "5_vs_p520": {
+      "treated": {
+        "both": 0,
+        "direct": 0,
+        "files": 6,
+        "nerve": 0
+      },
+      "vehicle": {
+        "both": 0,
+        "direct": 1,
+        "files": 8,
+        "nerve": 0
+      }
+    },
+    "S6_vs_p520": {
+      "treated": {
+        "both": 2,
+        "direct": 2,
+        "files": 7,
+        "nerve": 3
+      },
+      "vehicle": {
+        "both": 3,
+        "direct": 3,
+        "files": 6,
+        "nerve": 3
+      }
+    }
+  },
+  "absolute_tolerance_mN": 0.0001,
+  "caution": "File names are provisional, including P numbers and left-side labels. Exact numerical agreement to the stated tolerance does not establish identity or a cause of overlap.",
+  "count_audit": {
+    "order": "4b/4c/4d/4i treated, vehicle (4i labels, not available n by row). 5c/5d treated P520, treated end, vehicle P520, vehicle end.",
+    "panels": {
+      "4b": {
+        "statistical_information": [
+          7,
+          8
+        ],
+        "support": [
+          7,
+          7
+        ]
+      },
+      "4c": {
+        "statistical_information": [
+          8,
+          8
+        ],
+        "support": [
+          8,
+          8
+        ]
+      },
+      "4d": {
+        "statistical_information": [
+          7,
+          7
+        ],
+        "support": [
+          7,
+          8
+        ]
+      },
+      "4i": {
+        "statistical_information": [
+          7,
+          8
+        ],
+        "support": [
+          8,
+          7
+        ]
+      },
+      "5c": {
+        "statistical_information": [
+          9,
+          6,
+          10,
+          8
+        ],
+        "support": [
+          9,
+          6,
+          10,
+          8
+        ]
+      },
+      "5d": {
+        "statistical_information": [
+          9,
+          6,
+          11,
+          7
+        ],
+        "support": [
+          9,
+          6,
+          11,
+          7
+        ]
+      }
+    }
+  },
+  "file_labels": {
+    "4": {
+      "A1_differs_from_filename": 0,
+      "A1_with_label": 0,
+      "left_in_filename": 14,
+      "min_max_P_label": [
+        506,
+        549
+      ]
+    },
+    "5": {
+      "A1_differs_from_filename": 1,
+      "A1_with_label": 1,
+      "left_in_filename": 14,
+      "min_max_P_label": [
+        515,
+        567
+      ]
+    },
+    "S6": {
+      "A1_differs_from_filename": 7,
+      "A1_with_label": 13,
+      "left_in_filename": 13,
+      "min_max_P_label": [
+        505,
+        550
+      ]
+    }
+  },
+  "force_sensitivity": {
+    "4BC_all_11_agree_with_edl": {
+      "n": {
+        "treated": 5,
+        "vehicle": 4
+      },
+      "treated_minus_vehicle": {
+        "gap_mN": -37.293831,
+        "mean_row_ratio_pct": 26.123164,
+        "muscle_mN": 11.532882,
+        "nerve_mN": 48.826712
+      }
+    },
+    "4BC_at_least_10_agree_with_edl": {
+      "n": {
+        "treated": 6,
+        "vehicle": 5
+      },
+      "treated_minus_vehicle": {
+        "gap_mN": -42.810621,
+        "mean_row_ratio_pct": 31.031908,
+        "muscle_mN": 13.373288,
+        "nerve_mN": 56.183909
+      }
+    },
+    "4BC_drop_direct_overlap_with_soleus": {
+      "n": {
+        "treated": 7,
+        "vehicle": 6
+      },
+      "treated_minus_vehicle": {
+        "gap_mN": -35.979817,
+        "mean_row_ratio_pct": 26.258668,
+        "muscle_mN": 13.17716,
+        "nerve_mN": 49.156977
+      }
+    },
+    "4C_all_eleven_match_soleus_direct": 2,
+    "4C_shared_with_soleus_by_number_and_arm": 13,
+    "also_in_4B": 1,
+    "edl_first_11_both_routes_rows_by_book": {
+      "0": 3,
+      "10": 2,
+      "11": 9
+    },
+    "force_order": {
+      "all_11_match": {
+        "between": 20,
+        "by_mean_allowance_mN": {
+          "0": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 120,
+              "matches_with_none": 8,
+              "max": 3,
+              "min": 0,
+              "pairs_per_match": 4
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 120,
+              "matches_with_none": 120,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 4
+            },
+            "treated_lower_direct": 9,
+            "treated_lower_direct_higher_nerve": 7,
+            "vehicle_lower_direct": 11,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "1": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 120,
+              "matches_with_none": 8,
+              "max": 3,
+              "min": 0,
+              "pairs_per_match": 4
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 120,
+              "matches_with_none": 120,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 4
+            },
+            "treated_lower_direct": 9,
+            "treated_lower_direct_higher_nerve": 7,
+            "vehicle_lower_direct": 11,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "10": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 120,
+              "matches_with_none": 72,
+              "max": 1,
+              "min": 0,
+              "pairs_per_match": 4
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 120,
+              "matches_with_none": 120,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 4
+            },
+            "treated_lower_direct": 6,
+            "treated_lower_direct_higher_nerve": 2,
+            "vehicle_lower_direct": 9,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "2": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 120,
+              "matches_with_none": 24,
+              "max": 2,
+              "min": 0,
+              "pairs_per_match": 4
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 120,
+              "matches_with_none": 120,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 4
+            },
+            "treated_lower_direct": 7,
+            "treated_lower_direct_higher_nerve": 5,
+            "vehicle_lower_direct": 11,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "5": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 120,
+              "matches_with_none": 24,
+              "max": 2,
+              "min": 0,
+              "pairs_per_match": 4
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 120,
+              "matches_with_none": 120,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 4
+            },
+            "treated_lower_direct": 7,
+            "treated_lower_direct_higher_nerve": 5,
+            "vehicle_lower_direct": 11,
+            "vehicle_lower_direct_higher_nerve": 0
+          }
+        },
+        "treated": 5,
+        "vehicle": 4,
+        "within_arm_pairs": {
+          "treated": 10,
+          "vehicle": 6
+        },
+        "within_arm_reversals": {
+          "treated": 1,
+          "vehicle": 2
+        }
+      },
+      "all_18": {
+        "between": 49,
+        "by_mean_allowance_mN": {
+          "0": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 1344,
+              "max": 3,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 4320,
+              "max": 1,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "treated_lower_direct": 11,
+            "treated_lower_direct_higher_nerve": 7,
+            "vehicle_lower_direct": 38,
+            "vehicle_lower_direct_higher_nerve": 1
+          },
+          "1": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 1344,
+              "max": 3,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 4320,
+              "max": 1,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "treated_lower_direct": 11,
+            "treated_lower_direct_higher_nerve": 7,
+            "vehicle_lower_direct": 38,
+            "vehicle_lower_direct_higher_nerve": 1
+          },
+          "10": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 3720,
+              "max": 2,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "treated_lower_direct": 9,
+            "treated_lower_direct_higher_nerve": 2,
+            "vehicle_lower_direct": 29,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "2": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 1344,
+              "max": 3,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "treated_lower_direct": 11,
+            "treated_lower_direct_higher_nerve": 7,
+            "vehicle_lower_direct": 37,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "5": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 1824,
+              "max": 3,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "treated_lower_direct": 11,
+            "treated_lower_direct_higher_nerve": 6,
+            "vehicle_lower_direct": 32,
+            "vehicle_lower_direct_higher_nerve": 0
+          }
+        },
+        "treated": 7,
+        "vehicle": 7,
+        "within_arm_pairs": {
+          "treated": 21,
+          "vehicle": 21
+        },
+        "within_arm_reversals": {
+          "treated": 0,
+          "vehicle": 3
+        }
+      },
+      "at_least_10_of_11": {
+        "between": 30,
+        "by_mean_allowance_mN": {
+          "0": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 720,
+              "matches_with_none": 28,
+              "max": 4,
+              "min": 0,
+              "pairs_per_match": 5
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 720,
+              "matches_with_none": 720,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 5
+            },
+            "treated_lower_direct": 13,
+            "treated_lower_direct_higher_nerve": 10,
+            "vehicle_lower_direct": 17,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "1": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 720,
+              "matches_with_none": 28,
+              "max": 4,
+              "min": 0,
+              "pairs_per_match": 5
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 720,
+              "matches_with_none": 720,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 5
+            },
+            "treated_lower_direct": 13,
+            "treated_lower_direct_higher_nerve": 10,
+            "vehicle_lower_direct": 16,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "10": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 720,
+              "matches_with_none": 480,
+              "max": 1,
+              "min": 0,
+              "pairs_per_match": 5
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 720,
+              "matches_with_none": 720,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 5
+            },
+            "treated_lower_direct": 6,
+            "treated_lower_direct_higher_nerve": 2,
+            "vehicle_lower_direct": 12,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "2": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 720,
+              "matches_with_none": 108,
+              "max": 3,
+              "min": 0,
+              "pairs_per_match": 5
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 720,
+              "matches_with_none": 720,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 5
+            },
+            "treated_lower_direct": 9,
+            "treated_lower_direct_higher_nerve": 7,
+            "vehicle_lower_direct": 16,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "5": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 720,
+              "matches_with_none": 216,
+              "max": 2,
+              "min": 0,
+              "pairs_per_match": 5
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 720,
+              "matches_with_none": 720,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 5
+            },
+            "treated_lower_direct": 7,
+            "treated_lower_direct_higher_nerve": 5,
+            "vehicle_lower_direct": 16,
+            "vehicle_lower_direct_higher_nerve": 0
+          }
+        },
+        "treated": 6,
+        "vehicle": 5,
+        "within_arm_pairs": {
+          "treated": 15,
+          "vehicle": 10
+        },
+        "within_arm_reversals": {
+          "treated": 2,
+          "vehicle": 3
+        }
+      },
+      "edl_individual_books": {
+        "between": 49,
+        "by_mean_allowance_mN": {
+          "0": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 540,
+              "max": 4,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "treated_lower_direct": 18,
+            "treated_lower_direct_higher_nerve": 10,
+            "vehicle_lower_direct": 31,
+            "vehicle_lower_direct_higher_nerve": 0
+          }
+        },
+        "treated": 7,
+        "vehicle": 7,
+        "within_arm_pairs": {
+          "treated": 21,
+          "vehicle": 21
+        },
+        "within_arm_reversals": {
+          "treated": 2,
+          "vehicle": 4
+        }
+      },
+      "first_10": {
+        "between": 49,
+        "by_mean_allowance_mN": {
+          "0": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 284,
+              "max": 5,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "treated_lower_direct": 20,
+            "treated_lower_direct_higher_nerve": 14,
+            "vehicle_lower_direct": 29,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "1": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 376,
+              "max": 5,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "treated_lower_direct": 19,
+            "treated_lower_direct_higher_nerve": 13,
+            "vehicle_lower_direct": 29,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "10": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 2640,
+              "max": 2,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "treated_lower_direct": 11,
+            "treated_lower_direct_higher_nerve": 4,
+            "vehicle_lower_direct": 22,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "2": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 376,
+              "max": 5,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "treated_lower_direct": 19,
+            "treated_lower_direct_higher_nerve": 13,
+            "vehicle_lower_direct": 28,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "5": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 1152,
+              "max": 3,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "treated_lower_direct": 14,
+            "treated_lower_direct_higher_nerve": 8,
+            "vehicle_lower_direct": 26,
+            "vehicle_lower_direct_higher_nerve": 0
+          }
+        },
+        "treated": 7,
+        "vehicle": 7,
+        "within_arm_pairs": {
+          "treated": 21,
+          "vehicle": 21
+        },
+        "within_arm_reversals": {
+          "treated": 2,
+          "vehicle": 8
+        }
+      },
+      "first_11": {
+        "between": 49,
+        "by_mean_allowance_mN": {
+          "0": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 376,
+              "max": 5,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "treated_lower_direct": 19,
+            "treated_lower_direct_higher_nerve": 13,
+            "vehicle_lower_direct": 30,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "1": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 376,
+              "max": 5,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "treated_lower_direct": 19,
+            "treated_lower_direct_higher_nerve": 13,
+            "vehicle_lower_direct": 29,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "10": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 2640,
+              "max": 2,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "treated_lower_direct": 12,
+            "treated_lower_direct_higher_nerve": 4,
+            "vehicle_lower_direct": 22,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "2": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 792,
+              "max": 4,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "treated_lower_direct": 15,
+            "treated_lower_direct_higher_nerve": 10,
+            "vehicle_lower_direct": 28,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "5": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 1488,
+              "max": 3,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 7
+            },
+            "treated_lower_direct": 13,
+            "treated_lower_direct_higher_nerve": 7,
+            "vehicle_lower_direct": 27,
+            "vehicle_lower_direct_higher_nerve": 0
+          }
+        },
+        "treated": 7,
+        "vehicle": 7,
+        "within_arm_pairs": {
+          "treated": 21,
+          "vehicle": 21
+        },
+        "within_arm_reversals": {
+          "treated": 2,
+          "vehicle": 8
+        }
+      },
+      "note": "All comparisons are descriptive, not independent replicates or treatment effects. Allowances per route mean are illustrative. Cross-muscle contrasts subtract the SOL direct-minus-nerve gap from the EDL gap using individual analysis workbooks. Identity and recording date are not established.",
+      "omit_direct_overlap": {
+        "between": 42,
+        "by_mean_allowance_mN": {
+          "0": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 404,
+              "max": 5,
+              "min": 0,
+              "pairs_per_match": 6
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 6
+            },
+            "treated_lower_direct": 18,
+            "treated_lower_direct_higher_nerve": 12,
+            "vehicle_lower_direct": 24,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "1": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 404,
+              "max": 5,
+              "min": 0,
+              "pairs_per_match": 6
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 6
+            },
+            "treated_lower_direct": 18,
+            "treated_lower_direct_higher_nerve": 12,
+            "vehicle_lower_direct": 23,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "10": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 3120,
+              "max": 2,
+              "min": 0,
+              "pairs_per_match": 6
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 6
+            },
+            "treated_lower_direct": 11,
+            "treated_lower_direct_higher_nerve": 3,
+            "vehicle_lower_direct": 18,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "2": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 900,
+              "max": 4,
+              "min": 0,
+              "pairs_per_match": 6
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 6
+            },
+            "treated_lower_direct": 14,
+            "treated_lower_direct_higher_nerve": 9,
+            "vehicle_lower_direct": 22,
+            "vehicle_lower_direct_higher_nerve": 0
+          },
+          "5": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 1704,
+              "max": 3,
+              "min": 0,
+              "pairs_per_match": 6
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 5040,
+              "max": 0,
+              "min": 0,
+              "pairs_per_match": 6
+            },
+            "treated_lower_direct": 12,
+            "treated_lower_direct_higher_nerve": 6,
+            "vehicle_lower_direct": 22,
+            "vehicle_lower_direct_higher_nerve": 0
+          }
+        },
+        "treated": 7,
+        "vehicle": 6,
+        "within_arm_pairs": {
+          "treated": 21,
+          "vehicle": 15
+        },
+        "within_arm_reversals": {
+          "treated": 2,
+          "vehicle": 5
+        }
+      },
+      "same_label_gap_edl_minus_sol": {
+        "also_age_label_inside_515_535": {
+          "treated": {
+            "mean_mN": 4.635818,
+            "n": 1
+          },
+          "vehicle": {
+            "mean_mN": null,
+            "n": 0
+          }
+        },
+        "also_edl_agrees_both_routes_all_11": {
+          "treated": {
+            "mean_mN": 4.642514,
+            "n": 3
+          },
+          "vehicle": {
+            "mean_mN": 37.300261,
+            "n": 1
+          }
+        },
+        "also_equal_age_label": {
+          "treated": {
+            "mean_mN": 7.507952,
+            "n": 5
+          },
+          "vehicle": {
+            "mean_mN": 51.17738,
+            "n": 3
+          }
+        },
+        "also_s6_both_rows_found_in_80Hz_columns": {
+          "treated": {
+            "mean_mN": null,
+            "n": 0
+          },
+          "vehicle": {
+            "mean_mN": null,
+            "n": 0
+          }
+        },
+        "also_s6_internal_label_matches": {
+          "treated": {
+            "mean_mN": 8.569187,
+            "n": 4
+          },
+          "vehicle": {
+            "mean_mN": 44.066615,
+            "n": 2
+          }
+        },
+        "same_arm_and_filename_number": {
+          "treated": {
+            "mean_mN": 6.244899,
+            "n": 6
+          },
+          "vehicle": {
+            "mean_mN": 37.311314,
+            "n": 5
+          }
+        }
+      },
+      "sol_s6_individual_books": {
+        "between": 42,
+        "by_mean_allowance_mN": {
+          "0": {
+            "non_reuse_treated_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 3600,
+              "max": 1,
+              "min": 0,
+              "pairs_per_match": 6
+            },
+            "non_reuse_vehicle_lower_direct_higher_nerve": {
+              "matches": 5040,
+              "matches_with_none": 4320,
+              "max": 1,
+              "min": 0,
+              "pairs_per_match": 6
+            },
+            "treated_lower_direct": 19,
+            "treated_lower_direct_higher_nerve": 2,
+            "vehicle_lower_direct": 23,
+            "vehicle_lower_direct_higher_nerve": 1
+          }
+        },
+        "treated": 7,
+        "vehicle": 6,
+        "within_arm_pairs": {
+          "treated": 21,
+          "vehicle": 15
+        },
+        "within_arm_reversals": {
+          "treated": 3,
+          "vehicle": 0
+        }
+      }
+    }
+  },
+  "sources": [
+    "10.17632/tj888d7mt7.1",
+    "10.17632/4csgm6z25y.1"
+  ]
+}

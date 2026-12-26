@@ -1,0 +1,18 @@
+{
+  "baseline_table_clicks": {
+    "mean": 24.95,
+    "n": 20,
+    "sample_sd": 12.024
+  },
+  "bell_only": 2,
+  "cross_purpose_ordered_clicks": 1.0,
+  "cross_purpose_ordered_strength": 1.0,
+  "cross_purpose_pairs": 36,
+  "grade_groups_with_distinct_counts": 4,
+  "kendall_strength_and_clicks_spearman": 0.79895,
+  "pairs_with_different_counts": 46,
+  "same_grade_pair_gap_max": 18,
+  "same_grade_pair_gap_median": 3.0,
+  "same_kendall_grade_pairs": 51,
+  "with_scanning_listed": 18
+}

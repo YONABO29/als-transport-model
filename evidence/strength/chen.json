@@ -1,0 +1,120 @@
+{
+  "doi": "10.1038/s41591-026-04491-7",
+  "first_to_last": {
+    "any_of_five_muscle_groups_down_among_walkers": 1,
+    "any_of_five_muscle_groups_up_among_walkers": 3,
+    "chair_score_initial_max": 2,
+    "chair_score_up": 0,
+    "faster_and_any_of_five_muscle_groups_up": 1,
+    "knee_grade_all": {
+      "any_down": 3,
+      "any_up": 3,
+      "both_down": 1,
+      "both_up": 0,
+      "neither_changed": 2,
+      "opposite": 2,
+      "people": 6
+    },
+    "knee_grade_with_walk": {
+      "any_down": 1,
+      "any_up": 0,
+      "both_down": 1,
+      "both_up": 0,
+      "neither_changed": 2,
+      "opposite": 0,
+      "people": 3
+    },
+    "knee_grade_without_walk": {
+      "any_down": 2,
+      "any_up": 3,
+      "both_down": 0,
+      "both_up": 0,
+      "neither_changed": 0,
+      "opposite": 2,
+      "people": 3
+    },
+    "same_people_speed_and_time": true,
+    "sppb_gait_up": 1,
+    "walk_faster": 1,
+    "walk_faster_and_any_knee_grade_up": 0,
+    "walk_faster_and_both_knee_grades_down": 1,
+    "walk_time_shorter": 1
+  },
+  "same_interval_drop_then_two_higher_visits": {
+    "any_of_five": {
+      "chair_score": {
+        "intervals_examined": 18,
+        "people": 0,
+        "qualifying_intervals": 0
+      },
+      "speed": {
+        "intervals_examined": 18,
+        "people": 1,
+        "qualifying_intervals": 1
+      },
+      "speed_adjacent": {
+        "intervals_examined": 9,
+        "people": 0,
+        "qualifying_intervals": 0
+      },
+      "speed_from_initial": {
+        "intervals_examined": 9,
+        "people": 0,
+        "qualifying_intervals": 0
+      },
+      "speed_over_0.02_m_s": {
+        "intervals_examined": 18,
+        "people": 1,
+        "qualifying_intervals": 1
+      },
+      "speed_over_0.05_m_s": {
+        "intervals_examined": 18,
+        "people": 0,
+        "qualifying_intervals": 0
+      },
+      "time": {
+        "intervals_examined": 18,
+        "people": 1,
+        "qualifying_intervals": 1
+      }
+    },
+    "knee_only": {
+      "chair_score": {
+        "intervals_examined": 18,
+        "people": 0,
+        "qualifying_intervals": 0
+      },
+      "speed": {
+        "intervals_examined": 18,
+        "people": 0,
+        "qualifying_intervals": 0
+      },
+      "speed_adjacent": {
+        "intervals_examined": 9,
+        "people": 0,
+        "qualifying_intervals": 0
+      },
+      "speed_from_initial": {
+        "intervals_examined": 9,
+        "people": 0,
+        "qualifying_intervals": 0
+      },
+      "speed_over_0.02_m_s": {
+        "intervals_examined": 18,
+        "people": 0,
+        "qualifying_intervals": 0
+      },
+      "speed_over_0.05_m_s": {
+        "intervals_examined": 18,
+        "people": 0,
+        "qualifying_intervals": 0
+      },
+      "time": {
+        "intervals_examined": 18,
+        "people": 0,
+        "qualifying_intervals": 0
+      }
+    }
+  },
+  "visits_per_person": 6
+}

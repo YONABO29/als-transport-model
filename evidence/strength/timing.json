@@ -1,0 +1,457 @@
+{
+  "4G_consistency_only": {
+    "columns": 15,
+    "whole_sequences_equal_to_any_4K_column": 1,
+    "whole_sequences_matching_any_same_group_book": 13,
+    "whole_sequences_matching_same_label_book": 9
+  },
+  "4I": {
+    "coverage": {
+      "treated": {
+        "labels": 8,
+        "mean_pct_at_block_boundaries": [
+          82.4958,
+          15.78986,
+          25.54936,
+          96.60443
+        ],
+        "n_by_row": [
+          7,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "vehicle": {
+        "labels": 7,
+        "mean_pct_at_block_boundaries": [
+          82.10032,
+          18.70841,
+          32.54462,
+          106.69023
+        ],
+        "n_by_row": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          6,
+          6
+        ]
+      },
+      "wt": {
+        "labels": 5,
+        "mean_pct_at_block_boundaries": [
+          79.92369,
+          7.78722,
+          13.83016,
+          97.58679
+        ],
+        "n_by_row": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "initial_18": {
+      "-1": {
+        "all_observed_agree_books": 0,
+        "all_positions_agree_books": 0,
+        "observed": 237,
+        "positions": 238,
+        "within_tolerance": 0
+      },
+      "0": {
+        "all_observed_agree_books": 13,
+        "all_positions_agree_books": 12,
+        "observed": 251,
+        "positions": 252,
+        "within_tolerance": 233
+      },
+      "1": {
+        "all_observed_agree_books": 0,
+        "all_positions_agree_books": 0,
+        "observed": 238,
+        "positions": 238,
+        "within_tolerance": 0
+      },
+      "common_positions": {
+        "agreements_at_minus_one_zero_plus_one": [
+          0,
+          160,
+          0
+        ],
+        "books_after_excluding_both_in_each_equal_peak_pair": 10,
+        "positions_shared_by_all_three_shifts": 160
+      },
+      "strict_agreements_by_shift": [
+        0,
+        12,
+        0
+      ]
+    },
+    "later_13": {
+      "-1": {
+        "all_observed_agree_books": 0,
+        "all_positions_agree_books": 0,
+        "observed": 166,
+        "positions": 168,
+        "within_tolerance": 1
+      },
+      "0": {
+        "all_observed_agree_books": 12,
+        "all_positions_agree_books": 12,
+        "observed": 179,
+        "positions": 182,
+        "within_tolerance": 156
+      },
+      "1": {
+        "all_observed_agree_books": 0,
+        "all_positions_agree_books": 0,
+        "observed": 165,
+        "positions": 168,
+        "within_tolerance": 1
+      },
+      "common_positions": {
+        "agreements_at_minus_one_zero_plus_one": [
+          1,
+          110,
+          1
+        ],
+        "books_after_excluding_both_in_each_equal_peak_pair": 10,
+        "positions_shared_by_all_three_shifts": 110
+      },
+      "strict_agreements_by_shift": [
+        0,
+        12,
+        0
+      ]
+    }
+  },
+  "4K": {
+    "coverage": {
+      "treated": {
+        "labels": 8,
+        "mean_pct_at_block_boundaries": [
+          100.0,
+          61.36139,
+          67.62344,
+          91.15188
+        ],
+        "n_by_row": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "vehicle": {
+        "labels": 8,
+        "mean_pct_at_block_boundaries": [
+          100.0,
+          76.59844,
+          76.22988,
+          96.30268
+        ],
+        "n_by_row": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          7,
+          7,
+          7
+        ]
+      },
+      "wt": {
+        "labels": 5,
+        "mean_pct_at_block_boundaries": [
+          100.0,
+          55.3182,
+          54.70234,
+          93.69118
+        ],
+        "n_by_row": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    "initial_18": {
+      "-1": {
+        "all_observed_agree_books": 0,
+        "all_positions_agree_books": 0,
+        "observed": 238,
+        "positions": 238,
+        "within_tolerance": 1
+      },
+      "0": {
+        "all_observed_agree_books": 0,
+        "all_positions_agree_books": 0,
+        "observed": 252,
+        "positions": 252,
+        "within_tolerance": 5
+      },
+      "1": {
+        "all_observed_agree_books": 13,
+        "all_positions_agree_books": 13,
+        "observed": 238,
+        "positions": 238,
+        "within_tolerance": 221
+      },
+      "common_positions": {
+        "agreements_at_minus_one_zero_plus_one": [
+          0,
+          2,
+          160
+        ],
+        "books_after_excluding_both_in_each_equal_peak_pair": 10,
+        "positions_shared_by_all_three_shifts": 160
+      },
+      "strict_agreements_by_shift": [
+        0,
+        0,
+        13
+      ]
+    },
+    "later_13": {
+      "-1": {
+        "all_observed_agree_books": 0,
+        "all_positions_agree_books": 0,
+        "observed": 166,
+        "positions": 168,
+        "within_tolerance": 0
+      },
+      "0": {
+        "all_observed_agree_books": 10,
+        "all_positions_agree_books": 10,
+        "observed": 179,
+        "positions": 182,
+        "within_tolerance": 142
+      },
+      "1": {
+        "all_observed_agree_books": 0,
+        "all_positions_agree_books": 0,
+        "observed": 165,
+        "positions": 168,
+        "within_tolerance": 0
+      },
+      "common_positions": {
+        "agreements_at_minus_one_zero_plus_one": [
+          0,
+          110,
+          0
+        ],
+        "books_after_excluding_both_in_each_equal_peak_pair": 10,
+        "positions_shared_by_all_three_shifts": 110
+      },
+      "strict_agreements_by_shift": [
+        0,
+        10,
+        0
+      ]
+    }
+  },
+  "books": 14,
+  "first_4K_values_equal_to_100": 21,
+  "peak_cells": {
+    "equal_where_observed_with_missing_entries_pairs": 1,
+    "fully_equal_178_position_pairs": 1,
+    "incomplete_blocks": 1,
+    "missing_peak_entries": 6
+  },
+  "table_axis_s": [
+    11.0,
+    22.0,
+    33.0,
+    44.0,
+    55.0,
+    66.0,
+    77.0,
+    88.0,
+    99.0,
+    110.0,
+    121.0,
+    132.0,
+    143.0,
+    154.0,
+    165.0,
+    176.0,
+    187.0,
+    198.0,
+    211.0,
+    216.0,
+    221.0,
+    226.0,
+    241.0,
+    255.0,
+    270.0,
+    300.0,
+    330.0,
+    511.0,
+    811.0,
+    1411.0,
+    2011.0
+  ]
+}

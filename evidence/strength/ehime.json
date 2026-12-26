@@ -1,0 +1,703 @@
+{
+  "direction_sensitivity": [
+    {
+      "both": 4,
+      "both_upper": 4,
+      "down_grip": 4,
+      "down_pinch": 2,
+      "kg_per_reading": 0,
+      "points_per_reading": 0,
+      "up_pinch": 2,
+      "up_task": 4
+    },
+    {
+      "both": 3,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.1,
+      "points_per_reading": 0,
+      "up_pinch": 2,
+      "up_task": 4
+    },
+    {
+      "both": 3,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.2,
+      "points_per_reading": 0,
+      "up_pinch": 2,
+      "up_task": 4
+    },
+    {
+      "both": 3,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.5,
+      "points_per_reading": 0,
+      "up_pinch": 2,
+      "up_task": 4
+    },
+    {
+      "both": 2,
+      "both_upper": 4,
+      "down_grip": 2,
+      "down_pinch": 0,
+      "kg_per_reading": 0.7,
+      "points_per_reading": 0,
+      "up_pinch": 1,
+      "up_task": 4
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 1,
+      "down_pinch": 0,
+      "kg_per_reading": 0.9,
+      "points_per_reading": 0,
+      "up_pinch": 0,
+      "up_task": 4
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 1,
+      "down_pinch": 0,
+      "kg_per_reading": 1,
+      "points_per_reading": 0,
+      "up_pinch": 0,
+      "up_task": 4
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 0,
+      "down_pinch": 0,
+      "kg_per_reading": 1.2,
+      "points_per_reading": 0,
+      "up_pinch": 0,
+      "up_task": 4
+    },
+    {
+      "both": 4,
+      "both_upper": 4,
+      "down_grip": 4,
+      "down_pinch": 2,
+      "kg_per_reading": 0,
+      "points_per_reading": 1,
+      "up_pinch": 2,
+      "up_task": 4
+    },
+    {
+      "both": 3,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.1,
+      "points_per_reading": 1,
+      "up_pinch": 2,
+      "up_task": 4
+    },
+    {
+      "both": 3,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.2,
+      "points_per_reading": 1,
+      "up_pinch": 2,
+      "up_task": 4
+    },
+    {
+      "both": 3,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.5,
+      "points_per_reading": 1,
+      "up_pinch": 2,
+      "up_task": 4
+    },
+    {
+      "both": 2,
+      "both_upper": 4,
+      "down_grip": 2,
+      "down_pinch": 0,
+      "kg_per_reading": 0.7,
+      "points_per_reading": 1,
+      "up_pinch": 1,
+      "up_task": 4
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 1,
+      "down_pinch": 0,
+      "kg_per_reading": 0.9,
+      "points_per_reading": 1,
+      "up_pinch": 0,
+      "up_task": 4
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 1,
+      "down_pinch": 0,
+      "kg_per_reading": 1,
+      "points_per_reading": 1,
+      "up_pinch": 0,
+      "up_task": 4
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 0,
+      "down_pinch": 0,
+      "kg_per_reading": 1.2,
+      "points_per_reading": 1,
+      "up_pinch": 0,
+      "up_task": 4
+    },
+    {
+      "both": 4,
+      "both_upper": 4,
+      "down_grip": 4,
+      "down_pinch": 2,
+      "kg_per_reading": 0,
+      "points_per_reading": 2,
+      "up_pinch": 2,
+      "up_task": 4
+    },
+    {
+      "both": 3,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.1,
+      "points_per_reading": 2,
+      "up_pinch": 2,
+      "up_task": 4
+    },
+    {
+      "both": 3,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.2,
+      "points_per_reading": 2,
+      "up_pinch": 2,
+      "up_task": 4
+    },
+    {
+      "both": 3,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.5,
+      "points_per_reading": 2,
+      "up_pinch": 2,
+      "up_task": 4
+    },
+    {
+      "both": 2,
+      "both_upper": 4,
+      "down_grip": 2,
+      "down_pinch": 0,
+      "kg_per_reading": 0.7,
+      "points_per_reading": 2,
+      "up_pinch": 1,
+      "up_task": 4
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 1,
+      "down_pinch": 0,
+      "kg_per_reading": 0.9,
+      "points_per_reading": 2,
+      "up_pinch": 0,
+      "up_task": 4
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 1,
+      "down_pinch": 0,
+      "kg_per_reading": 1,
+      "points_per_reading": 2,
+      "up_pinch": 0,
+      "up_task": 4
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 0,
+      "down_pinch": 0,
+      "kg_per_reading": 1.2,
+      "points_per_reading": 2,
+      "up_pinch": 0,
+      "up_task": 4
+    },
+    {
+      "both": 3,
+      "both_upper": 4,
+      "down_grip": 4,
+      "down_pinch": 2,
+      "kg_per_reading": 0,
+      "points_per_reading": 3,
+      "up_pinch": 2,
+      "up_task": 3
+    },
+    {
+      "both": 2,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.1,
+      "points_per_reading": 3,
+      "up_pinch": 2,
+      "up_task": 3
+    },
+    {
+      "both": 2,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.2,
+      "points_per_reading": 3,
+      "up_pinch": 2,
+      "up_task": 3
+    },
+    {
+      "both": 2,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.5,
+      "points_per_reading": 3,
+      "up_pinch": 2,
+      "up_task": 3
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 2,
+      "down_pinch": 0,
+      "kg_per_reading": 0.7,
+      "points_per_reading": 3,
+      "up_pinch": 1,
+      "up_task": 3
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 1,
+      "down_pinch": 0,
+      "kg_per_reading": 0.9,
+      "points_per_reading": 3,
+      "up_pinch": 0,
+      "up_task": 3
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 1,
+      "down_pinch": 0,
+      "kg_per_reading": 1,
+      "points_per_reading": 3,
+      "up_pinch": 0,
+      "up_task": 3
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 0,
+      "down_pinch": 0,
+      "kg_per_reading": 1.2,
+      "points_per_reading": 3,
+      "up_pinch": 0,
+      "up_task": 3
+    },
+    {
+      "both": 2,
+      "both_upper": 4,
+      "down_grip": 4,
+      "down_pinch": 2,
+      "kg_per_reading": 0,
+      "points_per_reading": 4,
+      "up_pinch": 2,
+      "up_task": 2
+    },
+    {
+      "both": 2,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.1,
+      "points_per_reading": 4,
+      "up_pinch": 2,
+      "up_task": 2
+    },
+    {
+      "both": 2,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.2,
+      "points_per_reading": 4,
+      "up_pinch": 2,
+      "up_task": 2
+    },
+    {
+      "both": 2,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.5,
+      "points_per_reading": 4,
+      "up_pinch": 2,
+      "up_task": 2
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 2,
+      "down_pinch": 0,
+      "kg_per_reading": 0.7,
+      "points_per_reading": 4,
+      "up_pinch": 1,
+      "up_task": 2
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 1,
+      "down_pinch": 0,
+      "kg_per_reading": 0.9,
+      "points_per_reading": 4,
+      "up_pinch": 0,
+      "up_task": 2
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 1,
+      "down_pinch": 0,
+      "kg_per_reading": 1,
+      "points_per_reading": 4,
+      "up_pinch": 0,
+      "up_task": 2
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 0,
+      "down_pinch": 0,
+      "kg_per_reading": 1.2,
+      "points_per_reading": 4,
+      "up_pinch": 0,
+      "up_task": 2
+    },
+    {
+      "both": 2,
+      "both_upper": 4,
+      "down_grip": 4,
+      "down_pinch": 2,
+      "kg_per_reading": 0,
+      "points_per_reading": 5,
+      "up_pinch": 2,
+      "up_task": 2
+    },
+    {
+      "both": 2,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.1,
+      "points_per_reading": 5,
+      "up_pinch": 2,
+      "up_task": 2
+    },
+    {
+      "both": 2,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.2,
+      "points_per_reading": 5,
+      "up_pinch": 2,
+      "up_task": 2
+    },
+    {
+      "both": 2,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.5,
+      "points_per_reading": 5,
+      "up_pinch": 2,
+      "up_task": 2
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 2,
+      "down_pinch": 0,
+      "kg_per_reading": 0.7,
+      "points_per_reading": 5,
+      "up_pinch": 1,
+      "up_task": 2
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 1,
+      "down_pinch": 0,
+      "kg_per_reading": 0.9,
+      "points_per_reading": 5,
+      "up_pinch": 0,
+      "up_task": 2
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 1,
+      "down_pinch": 0,
+      "kg_per_reading": 1,
+      "points_per_reading": 5,
+      "up_pinch": 0,
+      "up_task": 2
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 0,
+      "down_pinch": 0,
+      "kg_per_reading": 1.2,
+      "points_per_reading": 5,
+      "up_pinch": 0,
+      "up_task": 2
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 4,
+      "down_pinch": 2,
+      "kg_per_reading": 0,
+      "points_per_reading": 7,
+      "up_pinch": 2,
+      "up_task": 1
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.1,
+      "points_per_reading": 7,
+      "up_pinch": 2,
+      "up_task": 1
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.2,
+      "points_per_reading": 7,
+      "up_pinch": 2,
+      "up_task": 1
+    },
+    {
+      "both": 1,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.5,
+      "points_per_reading": 7,
+      "up_pinch": 2,
+      "up_task": 1
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 2,
+      "down_pinch": 0,
+      "kg_per_reading": 0.7,
+      "points_per_reading": 7,
+      "up_pinch": 1,
+      "up_task": 1
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 1,
+      "down_pinch": 0,
+      "kg_per_reading": 0.9,
+      "points_per_reading": 7,
+      "up_pinch": 0,
+      "up_task": 1
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 1,
+      "down_pinch": 0,
+      "kg_per_reading": 1,
+      "points_per_reading": 7,
+      "up_pinch": 0,
+      "up_task": 1
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 0,
+      "down_pinch": 0,
+      "kg_per_reading": 1.2,
+      "points_per_reading": 7,
+      "up_pinch": 0,
+      "up_task": 1
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 4,
+      "down_pinch": 2,
+      "kg_per_reading": 0,
+      "points_per_reading": 8,
+      "up_pinch": 2,
+      "up_task": 0
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.1,
+      "points_per_reading": 8,
+      "up_pinch": 2,
+      "up_task": 0
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.2,
+      "points_per_reading": 8,
+      "up_pinch": 2,
+      "up_task": 0
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 3,
+      "down_pinch": 0,
+      "kg_per_reading": 0.5,
+      "points_per_reading": 8,
+      "up_pinch": 2,
+      "up_task": 0
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 2,
+      "down_pinch": 0,
+      "kg_per_reading": 0.7,
+      "points_per_reading": 8,
+      "up_pinch": 1,
+      "up_task": 0
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 1,
+      "down_pinch": 0,
+      "kg_per_reading": 0.9,
+      "points_per_reading": 8,
+      "up_pinch": 0,
+      "up_task": 0
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 1,
+      "down_pinch": 0,
+      "kg_per_reading": 1,
+      "points_per_reading": 8,
+      "up_pinch": 0,
+      "up_task": 0
+    },
+    {
+      "both": 0,
+      "both_upper": 4,
+      "down_grip": 0,
+      "down_pinch": 0,
+      "kg_per_reading": 1.2,
+      "points_per_reading": 8,
+      "up_pinch": 0,
+      "up_task": 0
+    }
+  ],
+  "endpoints_matching_english": 3,
+  "endpoints_matching_figure_increment": 4,
+  "grip_change_kg": {
+    "down": 4,
+    "range": [
+      -2.4,
+      -0.2
+    ],
+    "same": 0,
+    "up": 0
+  },
+  "hands": 4,
+  "hands_stef_up_both_forces_down": 2,
+  "hands_stef_up_grip_down": 4,
+  "hands_stef_up_grip_down_if_abstract": 4,
+  "people_in_report": 5,
+  "people_unchanged_alsfrs": 2,
+  "people_with_serial_task": 2,
+  "pinch_change_kg": {
+    "down": 2,
+    "range": [
+      -0.2,
+      1.8
+    ],
+    "same": 0,
+    "up": 2
+  },
+  "stef_case_2_both_hands": {
+    "change_between_periods": {
+      "negative_steps": 5,
+      "positive_steps": 5,
+      "sum_by_hand_sorted": [
+        -2,
+        9
+      ],
+      "ties": 0
+    },
+    "change_inside_six_marked_periods": {
+      "negative_steps": 6,
+      "positive_steps": 4,
+      "sum_by_hand_sorted": [
+        -1,
+        8
+      ],
+      "ties": 2
+    },
+    "final_gain_with_nonpositive_sum_inside": 1,
+    "hands_with_a_dip_below_start_and_last_two_above": 1,
+    "vector_knots_per_hand": 12
+  },
+  "stef_change_points": {
+    "down": 0,
+    "range": [
+      6.0,
+      16.0
+    ],
+    "same": 0,
+    "up": 4
+  }
+}

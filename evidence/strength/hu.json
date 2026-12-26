@@ -1,0 +1,148 @@
+{
+  "left": {
+    "last_grip_delta_kg_over_9_reads": [
+      -0.786,
+      -0.771
+    ],
+    "last_peg_delta_over_9_reads": [
+      -4,
+      -4
+    ],
+    "matched_dates": 13,
+    "nominal": {
+      "both_down": 4,
+      "both_up": 3,
+      "grip_down_peg_up": 2,
+      "grip_up_peg_down": 3,
+      "transitions": 12,
+      "unresolved_or_tied": 0
+    },
+    "printed_date_points_peg": 14,
+    "strict": {
+      "both_down": 1,
+      "both_up": 2,
+      "grip_down_peg_up": 2,
+      "grip_up_peg_down": 0,
+      "transitions": 12,
+      "unresolved_or_tied": 7
+    },
+    "strict_counts_over_9_marker_reads": {
+      "both_down": [
+        1,
+        1
+      ],
+      "both_up": [
+        2,
+        2
+      ],
+      "grip_down_peg_up": [
+        2,
+        2
+      ],
+      "grip_up_peg_down": [
+        0,
+        0
+      ],
+      "transitions": [
+        12,
+        12
+      ],
+      "unresolved_or_tied": [
+        7,
+        7
+      ]
+    },
+    "strict_omit_both_transitions_touching_position_change": {
+      "both_down": 1,
+      "both_up": 2,
+      "grip_down_peg_up": 1,
+      "grip_up_peg_down": 0,
+      "transitions": 10,
+      "unresolved_or_tied": 6
+    },
+    "strict_omit_position_and_incomplete_interval": {
+      "both_down": 1,
+      "both_up": 1,
+      "grip_down_peg_up": 1,
+      "grip_up_peg_down": 0,
+      "transitions": 9,
+      "unresolved_or_tied": 6
+    }
+  },
+  "people": 1,
+  "per_reading_tolerance_peg_kg": [
+    1,
+    0.3
+  ],
+  "right": {
+    "last_grip_delta_kg_over_9_reads": [
+      1.696,
+      1.696
+    ],
+    "last_peg_delta_over_9_reads": [
+      -8,
+      -8
+    ],
+    "matched_dates": 13,
+    "nominal": {
+      "both_down": 2,
+      "both_up": 2,
+      "grip_down_peg_up": 5,
+      "grip_up_peg_down": 2,
+      "transitions": 12,
+      "unresolved_or_tied": 1
+    },
+    "printed_date_points_peg": 14,
+    "strict": {
+      "both_down": 0,
+      "both_up": 0,
+      "grip_down_peg_up": 1,
+      "grip_up_peg_down": 2,
+      "transitions": 12,
+      "unresolved_or_tied": 9
+    },
+    "strict_counts_over_9_marker_reads": {
+      "both_down": [
+        0,
+        0
+      ],
+      "both_up": [
+        0,
+        0
+      ],
+      "grip_down_peg_up": [
+        1,
+        1
+      ],
+      "grip_up_peg_down": [
+        2,
+        2
+      ],
+      "transitions": [
+        12,
+        12
+      ],
+      "unresolved_or_tied": [
+        9,
+        9
+      ]
+    },
+    "strict_omit_both_transitions_touching_position_change": {
+      "both_down": 0,
+      "both_up": 0,
+      "grip_down_peg_up": 0,
+      "grip_up_peg_down": 2,
+      "transitions": 10,
+      "unresolved_or_tied": 8
+    },
+    "strict_omit_position_and_incomplete_interval": {
+      "both_down": 0,
+      "both_up": 0,
+      "grip_down_peg_up": 0,
+      "grip_up_peg_down": 2,
+      "transitions": 9,
+      "unresolved_or_tied": 7
+    }
+  },
+  "source": "10.1097/MD.0000000000037401"
+}

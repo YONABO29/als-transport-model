@@ -1,0 +1,515 @@
+{
+  "2B_grip_g": {
+    "age_days": [
+      447,
+      454,
+      460,
+      466,
+      473,
+      480,
+      486,
+      493,
+      500,
+      507,
+      512,
+      518,
+      523
+    ],
+    "treated": {
+      "change_in_mean": -75.533333,
+      "columns": 18,
+      "last_above_first_if_same_column": 0,
+      "last_above_first_unknown_matching": [
+        0,
+        2
+      ],
+      "mean_and_sem_verified_rows": 13,
+      "means": [
+        227.505556,
+        222.766667,
+        215.822222,
+        197.616667,
+        204.594444,
+        196.983333,
+        185.755556,
+        188.966667,
+        179.705556,
+        171.455556,
+        161.944444,
+        149.444444,
+        151.972222
+      ]
+    },
+    "vehicle": {
+      "change_in_mean": -92.181818,
+      "columns": 22,
+      "last_above_first_if_same_column": 0,
+      "last_above_first_unknown_matching": [
+        0,
+        0
+      ],
+      "mean_and_sem_verified_rows": 13,
+      "means": [
+        223.409091,
+        220.909091,
+        209.536364,
+        204.631818,
+        195.609091,
+        189.495455,
+        184.636364,
+        168.581818,
+        160.531818,
+        152.659091,
+        141.65,
+        135.136364,
+        131.227273
+      ]
+    }
+  },
+  "2C_latency_to_fall_s": {
+    "age_days": [
+      450,
+      457,
+      464,
+      471,
+      480,
+      485,
+      492,
+      499,
+      506,
+      515,
+      520,
+      527
+    ],
+    "treated": {
+      "change_in_mean": -21.286364,
+      "columns": 22,
+      "last_above_first_if_same_column": 2,
+      "last_above_first_unknown_matching": [
+        1,
+        10
+      ],
+      "mean_and_sem_verified_rows": 12,
+      "means": [
+        37.063636,
+        36.75,
+        38.695455,
+        38.936364,
+        34.577273,
+        36.240909,
+        33.559091,
+        28.85,
+        23.809091,
+        21.627273,
+        18.736364,
+        15.777273
+      ]
+    },
+    "vehicle": {
+      "change_in_mean": -35.495455,
+      "columns": 22,
+      "last_above_first_if_same_column": 0,
+      "last_above_first_unknown_matching": [
+        0,
+        4
+      ],
+      "mean_and_sem_verified_rows": 12,
+      "means": [
+        39.968182,
+        38.022727,
+        40.777273,
+        35.236364,
+        29.159091,
+        32.659091,
+        23.295455,
+        20.827273,
+        17.490909,
+        12.772727,
+        8.531818,
+        4.472727
+      ]
+    }
+  },
+  "4B_4C_4D": {
+    "group_contrasts": {
+      "10": {
+        "gap_mN": {
+          "comparisons": 49,
+          "leave_one_animal_out_delta": [
+            -45.727888,
+            -33.053735
+          ],
+          "ties": 0,
+          "treated": {
+            "mean": 17.69561,
+            "median": 18.9198,
+            "n": 7,
+            "sem": 3.478476
+          },
+          "treated_greater": 4,
+          "treated_minus_vehicle": -39.56526,
+          "vehicle": {
+            "mean": 57.26087,
+            "median": 51.61812,
+            "n": 7,
+            "sem": 10.652922
+          }
+        },
+        "mean_row_ratio_pct": {
+          "comparisons": 49,
+          "leave_one_animal_out_delta": [
+            24.937772,
+            33.724569
+          ],
+          "ties": 0,
+          "treated": {
+            "mean": 85.932485,
+            "median": 84.798786,
+            "n": 7,
+            "sem": 2.797427
+          },
+          "treated_greater": 47,
+          "treated_minus_vehicle": 29.679883,
+          "vehicle": {
+            "mean": 56.252603,
+            "median": 56.502985,
+            "n": 7,
+            "sem": 7.533092
+          }
+        },
+        "muscle_mN": {
+          "comparisons": 49,
+          "leave_one_animal_out_delta": [
+            5.257546,
+            21.475846
+          ],
+          "ties": 0,
+          "treated": {
+            "mean": 143.136099,
+            "median": 142.03092,
+            "n": 7,
+            "sem": 12.678515
+          },
+          "treated_greater": 29,
+          "treated_minus_vehicle": 12.787079,
+          "vehicle": {
+            "mean": 130.34902,
+            "median": 132.965683,
+            "n": 7,
+            "sem": 9.693636
+          }
+        },
+        "nerve_mN": {
+          "comparisons": 49,
+          "leave_one_animal_out_delta": [
+            42.424487,
+            61.245137
+          ],
+          "ties": 0,
+          "treated": {
+            "mean": 125.440489,
+            "median": 115.132383,
+            "n": 7,
+            "sem": 13.699311
+          },
+          "treated_greater": 43,
+          "treated_minus_vehicle": 52.352339,
+          "vehicle": {
+            "mean": 73.088149,
+            "median": 67.2291,
+            "n": 7,
+            "sem": 11.402487
+          }
+        }
+      },
+      "11": {
+        "gap_mN": {
+          "comparisons": 49,
+          "leave_one_animal_out_delta": [
+            -44.898933,
+            -32.722543
+          ],
+          "ties": 0,
+          "treated": {
+            "mean": 18.494881,
+            "median": 19.057091,
+            "n": 7,
+            "sem": 3.572291
+          },
+          "treated_greater": 4,
+          "treated_minus_vehicle": -38.812557,
+          "vehicle": {
+            "mean": 57.307438,
+            "median": 55.507473,
+            "n": 7,
+            "sem": 10.43356
+          }
+        },
+        "mean_row_ratio_pct": {
+          "comparisons": 49,
+          "leave_one_animal_out_delta": [
+            24.817383,
+            33.599865
+          ],
+          "ties": 0,
+          "treated": {
+            "mean": 86.003752,
+            "median": 85.289936,
+            "n": 7,
+            "sem": 2.700763
+          },
+          "treated_greater": 46,
+          "treated_minus_vehicle": 29.446992,
+          "vehicle": {
+            "mean": 56.556759,
+            "median": 57.290083,
+            "n": 7,
+            "sem": 7.451349
+          }
+        },
+        "muscle_mN": {
+          "comparisons": 49,
+          "leave_one_animal_out_delta": [
+            7.843403,
+            24.417312
+          ],
+          "ties": 0,
+          "treated": {
+            "mean": 147.276125,
+            "median": 150.279382,
+            "n": 7,
+            "sem": 13.01235
+          },
+          "treated_greater": 30,
+          "treated_minus_vehicle": 15.458337,
+          "vehicle": {
+            "mean": 131.817788,
+            "median": 131.092539,
+            "n": 7,
+            "sem": 9.717209
+          }
+        },
+        "nerve_mN": {
+          "comparisons": 49,
+          "leave_one_animal_out_delta": [
+            44.055253,
+            63.323571
+          ],
+          "ties": 0,
+          "treated": {
+            "mean": 128.781244,
+            "median": 119.113666,
+            "n": 7,
+            "sem": 14.035389
+          },
+          "treated_greater": 43,
+          "treated_minus_vehicle": 54.270894,
+          "vehicle": {
+            "mean": 74.51035,
+            "median": 69.495545,
+            "n": 7,
+            "sem": 11.659742
+          }
+        }
+      },
+      "18": {
+        "gap_mN": {
+          "comparisons": 49,
+          "leave_one_animal_out_delta": [
+            -34.376594,
+            -23.878409
+          ],
+          "ties": 0,
+          "treated": {
+            "mean": 18.130886,
+            "median": 15.75281,
+            "n": 7,
+            "sem": 4.751181
+          },
+          "treated_greater": 6,
+          "treated_minus_vehicle": -29.521035,
+          "vehicle": {
+            "mean": 47.65192,
+            "median": 44.644494,
+            "n": 7,
+            "sem": 8.861874
+          }
+        },
+        "mean_row_ratio_pct": {
+          "comparisons": 49,
+          "leave_one_animal_out_delta": [
+            18.892869,
+            28.03267
+          ],
+          "ties": 0,
+          "treated": {
+            "mean": 88.360314,
+            "median": 87.164831,
+            "n": 7,
+            "sem": 2.321101
+          },
+          "treated_greater": 45,
+          "treated_minus_vehicle": 24.154037,
+          "vehicle": {
+            "mean": 64.206277,
+            "median": 64.418411,
+            "n": 7,
+            "sem": 6.704322
+          }
+        },
+        "muscle_mN": {
+          "comparisons": 49,
+          "leave_one_animal_out_delta": [
+            22.589373,
+            42.76104
+          ],
+          "ties": 0,
+          "treated": {
+            "mean": 156.145545,
+            "median": 163.566308,
+            "n": 7,
+            "sem": 15.699446
+          },
+          "treated_greater": 38,
+          "treated_minus_vehicle": 32.560699,
+          "vehicle": {
+            "mean": 123.584846,
+            "median": 119.431228,
+            "n": 7,
+            "sem": 10.637681
+          }
+        },
+        "nerve_mN": {
+          "comparisons": 49,
+          "leave_one_animal_out_delta": [
+            49.16801,
+            71.945191
+          ],
+          "ties": 0,
+          "treated": {
+            "mean": 138.014659,
+            "median": 131.279535,
+            "n": 7,
+            "sem": 15.70895
+          },
+          "treated_greater": 44,
+          "treated_minus_vehicle": 62.081734,
+          "vehicle": {
+            "mean": 75.932925,
+            "median": 69.4455,
+            "n": 7,
+            "sem": 12.367039
+          }
+        }
+      }
+    },
+    "treated": {
+      "4B_4C_mean_and_sem_verified_rows_each": 18,
+      "4B_and_4C_common_n": 7,
+      "4B_common_band_mean_mN": {
+        "mean": 128.781244,
+        "median": 119.113666,
+        "n": 7,
+        "sem": 14.035389
+      },
+      "4B_n": 7,
+      "4C_common_band_mean_mN": {
+        "mean": 147.276125,
+        "median": 150.279382,
+        "n": 7,
+        "sem": 13.01235
+      },
+      "4C_n": 8,
+      "4D_as_tabulated_pct": {
+        "mean": 86.151429,
+        "median": 86.35,
+        "n": 7,
+        "sem": 2.790806
+      },
+      "4D_inclusive_reported_band": {
+        "maximum_abs_difference_pp": 2.088504,
+        "mean_abs_difference_pp": 0.940138,
+        "recalculated_pct": {
+          "mean": 86.003752,
+          "median": 85.289936,
+          "n": 7,
+          "sem": 2.700763
+        },
+        "rows": 11,
+        "within_half_last_decimal": 0
+      },
+      "4D_matched_labels_pct": {
+        "mean": 86.151429,
+        "median": 86.35,
+        "n": 7,
+        "sem": 2.790806
+      },
+      "4D_omitting_band_endpoint": {
+        "maximum_abs_difference_pp": 1.551214,
+        "mean_abs_difference_pp": 0.224675,
+        "recalculated_pct": {
+          "mean": 85.932485,
+          "median": 84.798786,
+          "n": 7,
+          "sem": 2.797427
+        },
+        "rows": 10,
+        "within_half_last_decimal": 5
+      }
+    },
+    "vehicle": {
+      "4B_4C_mean_and_sem_verified_rows_each": 18,
+      "4B_and_4C_common_n": 7,
+      "4B_common_band_mean_mN": {
+        "mean": 74.51035,
+        "median": 69.495545,
+        "n": 7,
+        "sem": 11.659742
+      },
+      "4B_n": 7,
+      "4C_common_band_mean_mN": {
+        "mean": 131.817788,
+        "median": 131.092539,
+        "n": 7,
+        "sem": 9.717209
+      },
+      "4C_n": 8,
+      "4D_as_tabulated_pct": {
+        "mean": 52.92625,
+        "median": 52.27,
+        "n": 8,
+        "sem": 7.287524
+      },
+      "4D_inclusive_reported_band": {
+        "maximum_abs_difference_pp": 4.246814,
+        "mean_abs_difference_pp": 1.279436,
+        "recalculated_pct": {
+          "mean": 56.556759,
+          "median": 57.290083,
+          "n": 7,
+          "sem": 7.451349
+        },
+        "rows": 11,
+        "within_half_last_decimal": 0
+      },
+      "4D_matched_labels_pct": {
+        "mean": 55.688571,
+        "median": 56.5,
+        "n": 7,
+        "sem": 7.786962
+      },
+      "4D_omitting_band_endpoint": {
+        "maximum_abs_difference_pp": 3.917184,
+        "mean_abs_difference_pp": 0.564079,
+        "recalculated_pct": {
+          "mean": 56.252603,
+          "median": 56.502985,
+          "n": 7,
+          "sem": 7.533092
+        },
+        "rows": 10,
+        "within_half_last_decimal": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,644 @@
+{
+  "axis_px": 1,
+  "by_marker_and_cap_px": {
+    "1": {
+      "baseline_upper_followup_lower_sd_upper": {
+        "distance": [
+          258.8996764,
+          [
+            3398.058252,
+            3268.608414
+          ],
+          [
+            868.852459,
+            475.4098361
+          ]
+        ],
+        "grip": [
+          46.75324675,
+          [
+            400.0,
+            387.012987
+          ],
+          [
+            72.36842105,
+            86.84210526
+          ]
+        ]
+      },
+      "common_axis_sensitivity": [
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 6,
+            "grip": 6
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "strict_margin_g_cm": [
+            0,
+            0
+          ]
+        },
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 6,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "strict_margin_g_cm": [
+            50,
+            500
+          ]
+        },
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 5,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "strict_margin_g_cm": [
+            100,
+            1000
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 6,
+            "grip": 6
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "strict_margin_g_cm": [
+            0,
+            0
+          ]
+        },
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 6,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "strict_margin_g_cm": [
+            50,
+            500
+          ]
+        },
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 5,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "strict_margin_g_cm": [
+            100,
+            1000
+          ]
+        }
+      ]
+    },
+    "2": {
+      "baseline_upper_followup_lower_sd_upper": {
+        "distance": [
+          291.2621359,
+          [
+            3365.695793,
+            3236.245955
+          ],
+          [
+            934.4262295,
+            540.9836066
+          ]
+        ],
+        "grip": [
+          51.94805195,
+          [
+            394.8051948,
+            381.8181818
+          ],
+          [
+            77.63157895,
+            92.10526316
+          ]
+        ]
+      },
+      "common_axis_sensitivity": [
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 6,
+            "grip": 6
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "strict_margin_g_cm": [
+            0,
+            0
+          ]
+        },
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 6,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "strict_margin_g_cm": [
+            50,
+            500
+          ]
+        },
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 5,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "strict_margin_g_cm": [
+            100,
+            1000
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 6,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "strict_margin_g_cm": [
+            0,
+            0
+          ]
+        },
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 5,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "strict_margin_g_cm": [
+            50,
+            500
+          ]
+        },
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 5,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "strict_margin_g_cm": [
+            100,
+            1000
+          ]
+        }
+      ]
+    },
+    "3": {
+      "baseline_upper_followup_lower_sd_upper": {
+        "distance": [
+          323.6245955,
+          [
+            3333.333333,
+            3203.883495
+          ],
+          [
+            1000.0,
+            606.557377
+          ]
+        ],
+        "grip": [
+          57.14285714,
+          [
+            389.6103896,
+            376.6233766
+          ],
+          [
+            82.89473684,
+            97.36842105
+          ]
+        ]
+      },
+      "common_axis_sensitivity": [
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 6,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "strict_margin_g_cm": [
+            0,
+            0
+          ]
+        },
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 5,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "strict_margin_g_cm": [
+            50,
+            500
+          ]
+        },
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 5,
+            "grip": 4
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          "strict_margin_g_cm": [
+            100,
+            1000
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 6,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "strict_margin_g_cm": [
+            0,
+            0
+          ]
+        },
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 5,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "strict_margin_g_cm": [
+            50,
+            500
+          ]
+        },
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 4,
+            "grip": 4
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "strict_margin_g_cm": [
+            100,
+            1000
+          ]
+        }
+      ]
+    },
+    "4": {
+      "baseline_upper_followup_lower_sd_upper": {
+        "distance": [
+          355.987055,
+          [
+            3300.970874,
+            3171.521036
+          ],
+          [
+            1065.57377,
+            672.1311475
+          ]
+        ],
+        "grip": [
+          62.33766234,
+          [
+            384.4155844,
+            371.4285714
+          ],
+          [
+            88.15789474,
+            102.6315789
+          ]
+        ]
+      },
+      "common_axis_sensitivity": [
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 5,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "strict_margin_g_cm": [
+            0,
+            0
+          ]
+        },
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 5,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "strict_margin_g_cm": [
+            50,
+            500
+          ]
+        },
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 4,
+            "grip": 4
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "strict_margin_g_cm": [
+            100,
+            1000
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 5,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "strict_margin_g_cm": [
+            0,
+            0
+          ]
+        },
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 5,
+            "grip": 5
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "strict_margin_g_cm": [
+            50,
+            500
+          ]
+        },
+        {
+          "at_least_per_endpoint_if_7_shared": {
+            "distance": 4,
+            "grip": 4
+          },
+          "joint_lower_by_common_membership_0_through_7": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "strict_margin_g_cm": [
+            100,
+            1000
+          ]
+        }
+      ]
+    }
+  },
+  "claim": "Conditional counts, not observed responders. Without known overlap the lower bound is zero.",
+  "n_assumed": 7,
+  "read_off": {
+    "distance": {
+      "control_week8": 3818.770227,
+      "means": [
+        194.1747573,
+        1213.592233,
+        2993.527508,
+        3721.682848,
+        3462.783172,
+        3333.333333
+      ],
+      "unit": "cm",
+      "week8_pct_control": 87.28813559
+    },
+    "grip": {
+      "control_week8": 646.7532468,
+      "means": [
+        36.36363636,
+        153.2467532,
+        329.8701299,
+        337.6623377,
+        410.3896104,
+        397.4025974
+      ],
+      "unit": "g",
+      "week8_pct_control": 61.44578313
+    }
+  },
+  "source": "Huang et al. J Clin Invest 2012, Fig 4E/F. Manual plot readings.",
+  "weeks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8
+  ]
+}

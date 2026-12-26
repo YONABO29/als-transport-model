@@ -1,0 +1,968 @@
+{
+  "article_doi": "10.1016/j.isci.2026.115565",
+  "caution": "Equal numeric mouse labels, treatment and EDL type are assumed to correspond. Laterality and ages differ in some source labels. Measures are cross-sectional. Junction coverage is not longitudinal reinnervation. Equal weight per mouse. Rematching counts are descriptive, not significance tests or treatment effects.",
+  "file_consistency": {
+    "same_number_10_or_11_rows_both_routes": {
+      "after_also_omitting_bilateral_and_conflicting_side": {
+        "treated": 3,
+        "vehicle": 0
+      },
+      "comparisons": {
+        "4D_as_tabulated_pct": {
+          "assignment_min_mean_max_rho": [
+            0.371429,
+            0.685714,
+            1.0
+          ],
+          "assignments_including_observed": 48,
+          "at_least_observed_assignments": 34,
+          "fully_mismatched": {
+            "assignments": 9,
+            "at_least_observed": 7,
+            "min_mean_max_rho": [
+              0.428571,
+              0.695238,
+              0.885714
+            ],
+            "positive": 9
+          },
+          "positive_assignments": 48,
+          "rho": 0.6,
+          "treated_rho": -0.4,
+          "vehicle_rho": 1.0
+        },
+        "direct_mN": {
+          "assignment_min_mean_max_rho": [
+            -0.142857,
+            0.342857,
+            0.828571
+          ],
+          "assignments_including_observed": 48,
+          "at_least_observed_assignments": 24,
+          "fully_mismatched": {
+            "assignments": 9,
+            "at_least_observed": 4,
+            "min_mean_max_rho": [
+              -0.142857,
+              0.27619,
+              0.657143
+            ],
+            "positive": 7
+          },
+          "positive_assignments": 43,
+          "rho": 0.371429,
+          "treated_rho": 0.0,
+          "vehicle_rho": 1.0
+        },
+        "mean_row_ratio_pct": {
+          "assignment_min_mean_max_rho": [
+            0.371429,
+            0.685714,
+            1.0
+          ],
+          "assignments_including_observed": 48,
+          "at_least_observed_assignments": 34,
+          "fully_mismatched": {
+            "assignments": 9,
+            "at_least_observed": 7,
+            "min_mean_max_rho": [
+              0.428571,
+              0.695238,
+              0.885714
+            ],
+            "positive": 9
+          },
+          "positive_assignments": 48,
+          "rho": 0.6,
+          "treated_rho": -0.4,
+          "vehicle_rho": 1.0
+        },
+        "nerve_mN": {
+          "assignment_min_mean_max_rho": [
+            0.371429,
+            0.685714,
+            1.0
+          ],
+          "assignments_including_observed": 48,
+          "at_least_observed_assignments": 24,
+          "fully_mismatched": {
+            "assignments": 9,
+            "at_least_observed": 4,
+            "min_mean_max_rho": [
+              0.371429,
+              0.657143,
+              0.942857
+            ],
+            "positive": 9
+          },
+          "positive_assignments": 48,
+          "rho": 0.714286,
+          "treated_rho": 0.0,
+          "vehicle_rho": 1.0
+        }
+      },
+      "n_treated": 4,
+      "n_vehicle": 2
+    },
+    "same_number_all_11_rows_both_routes": {
+      "after_also_omitting_bilateral_and_conflicting_side": {
+        "treated": 2,
+        "vehicle": 0
+      },
+      "comparisons": {
+        "4D_as_tabulated_pct": {
+          "assignment_min_mean_max_rho": [
+            0.2,
+            0.6,
+            1.0
+          ],
+          "assignments_including_observed": 6,
+          "at_least_observed_assignments": 3,
+          "fully_mismatched": {
+            "assignments": 0,
+            "at_least_observed": 0,
+            "min_mean_max_rho": null,
+            "positive": 0
+          },
+          "positive_assignments": 6,
+          "rho": 0.8,
+          "treated_rho": 0.5,
+          "vehicle_rho": null
+        },
+        "direct_mN": {
+          "assignment_min_mean_max_rho": [
+            -0.4,
+            0.2,
+            0.8
+          ],
+          "assignments_including_observed": 6,
+          "at_least_observed_assignments": 3,
+          "fully_mismatched": {
+            "assignments": 0,
+            "at_least_observed": 0,
+            "min_mean_max_rho": null,
+            "positive": 0
+          },
+          "positive_assignments": 3,
+          "rho": 0.4,
+          "treated_rho": 0.5,
+          "vehicle_rho": null
+        },
+        "mean_row_ratio_pct": {
+          "assignment_min_mean_max_rho": [
+            0.2,
+            0.6,
+            1.0
+          ],
+          "assignments_including_observed": 6,
+          "at_least_observed_assignments": 3,
+          "fully_mismatched": {
+            "assignments": 0,
+            "at_least_observed": 0,
+            "min_mean_max_rho": null,
+            "positive": 0
+          },
+          "positive_assignments": 6,
+          "rho": 0.8,
+          "treated_rho": 0.5,
+          "vehicle_rho": null
+        },
+        "nerve_mN": {
+          "assignment_min_mean_max_rho": [
+            0.2,
+            0.6,
+            1.0
+          ],
+          "assignments_including_observed": 6,
+          "at_least_observed_assignments": 3,
+          "fully_mismatched": {
+            "assignments": 0,
+            "at_least_observed": 0,
+            "min_mean_max_rho": null,
+            "positive": 0
+          },
+          "positive_assignments": 6,
+          "rho": 0.8,
+          "treated_rho": 0.5,
+          "vehicle_rho": null
+        }
+      },
+      "n_treated": 3,
+      "n_vehicle": 1
+    }
+  },
+  "full_pct_all_18_published_rows": {
+    "comparisons": {
+      "4D_as_tabulated_pct": {
+        "assignment_min_mean_max_rho": [
+          0.428571,
+          0.714286,
+          1.0
+        ],
+        "assignments_including_observed": 720,
+        "at_least_observed_assignments": 516,
+        "fully_mismatched": {
+          "assignments": 88,
+          "at_least_observed": 69,
+          "min_mean_max_rho": [
+            0.452381,
+            0.72619,
+            0.97619
+          ],
+          "positive": 88
+        },
+        "positive_assignments": 720,
+        "rho": 0.642857,
+        "treated_rho": -0.4,
+        "vehicle_rho": 0.5
+      },
+      "direct_mN": {
+        "assignment_min_mean_max_rho": [
+          -0.02381,
+          0.428571,
+          0.880952
+        ],
+        "assignments_including_observed": 720,
+        "at_least_observed_assignments": 202,
+        "fully_mismatched": {
+          "assignments": 88,
+          "at_least_observed": 20,
+          "min_mean_max_rho": [
+            0.02381,
+            0.369048,
+            0.690476
+          ],
+          "positive": 88
+        },
+        "positive_assignments": 717,
+        "rho": 0.571429,
+        "treated_rho": 0.1,
+        "vehicle_rho": 1.0
+      },
+      "mean_row_ratio_pct": {
+        "assignment_min_mean_max_rho": [
+          0.428571,
+          0.714286,
+          1.0
+        ],
+        "assignments_including_observed": 720,
+        "at_least_observed_assignments": 430,
+        "fully_mismatched": {
+          "assignments": 88,
+          "at_least_observed": 58,
+          "min_mean_max_rho": [
+            0.47619,
+            0.72619,
+            1.0
+          ],
+          "positive": 88
+        },
+        "positive_assignments": 720,
+        "rho": 0.690476,
+        "treated_rho": 0.0,
+        "vehicle_rho": -0.5
+      },
+      "nerve_mN": {
+        "assignment_min_mean_max_rho": [
+          0.428571,
+          0.714286,
+          1.0
+        ],
+        "assignments_including_observed": 720,
+        "at_least_observed_assignments": 290,
+        "fully_mismatched": {
+          "assignments": 88,
+          "at_least_observed": 33,
+          "min_mean_max_rho": [
+            0.428571,
+            0.696429,
+            0.952381
+          ],
+          "positive": 88
+        },
+        "positive_assignments": 720,
+        "rho": 0.761905,
+        "treated_rho": 0.1,
+        "vehicle_rho": 0.5
+      }
+    },
+    "n_treated": 5,
+    "n_vehicle": 3
+  },
+  "full_pct_excluding_upper_endpoint": {
+    "comparisons": {
+      "4D_as_tabulated_pct": {
+        "assignment_min_mean_max_rho": [
+          0.428571,
+          0.714286,
+          1.0
+        ],
+        "assignments_including_observed": 720,
+        "at_least_observed_assignments": 516,
+        "fully_mismatched": {
+          "assignments": 88,
+          "at_least_observed": 69,
+          "min_mean_max_rho": [
+            0.452381,
+            0.72619,
+            0.97619
+          ],
+          "positive": 88
+        },
+        "positive_assignments": 720,
+        "rho": 0.642857,
+        "treated_rho": -0.4,
+        "vehicle_rho": 0.5
+      },
+      "direct_mN": {
+        "assignment_min_mean_max_rho": [
+          -0.380952,
+          0.142857,
+          0.666667
+        ],
+        "assignments_including_observed": 720,
+        "at_least_observed_assignments": 243,
+        "fully_mismatched": {
+          "assignments": 88,
+          "at_least_observed": 24,
+          "min_mean_max_rho": [
+            -0.333333,
+            0.089286,
+            0.47619
+          ],
+          "positive": 54
+        },
+        "positive_assignments": 499,
+        "rho": 0.261905,
+        "treated_rho": 0.1,
+        "vehicle_rho": 1.0
+      },
+      "mean_row_ratio_pct": {
+        "assignment_min_mean_max_rho": [
+          0.428571,
+          0.714286,
+          1.0
+        ],
+        "assignments_including_observed": 720,
+        "at_least_observed_assignments": 516,
+        "fully_mismatched": {
+          "assignments": 88,
+          "at_least_observed": 69,
+          "min_mean_max_rho": [
+            0.452381,
+            0.72619,
+            0.97619
+          ],
+          "positive": 88
+        },
+        "positive_assignments": 720,
+        "rho": 0.642857,
+        "treated_rho": -0.4,
+        "vehicle_rho": 0.5
+      },
+      "nerve_mN": {
+        "assignment_min_mean_max_rho": [
+          0.261905,
+          0.619048,
+          0.97619
+        ],
+        "assignments_including_observed": 720,
+        "at_least_observed_assignments": 269,
+        "fully_mismatched": {
+          "assignments": 88,
+          "at_least_observed": 31,
+          "min_mean_max_rho": [
+            0.261905,
+            0.589286,
+            0.904762
+          ],
+          "positive": 88
+        },
+        "positive_assignments": 720,
+        "rho": 0.690476,
+        "treated_rho": 0.1,
+        "vehicle_rho": 0.5
+      }
+    },
+    "n_treated": 5,
+    "n_vehicle": 3
+  },
+  "full_pct_left_recount_drop_conflicting_side": {
+    "comparisons": {
+      "4D_as_tabulated_pct": {
+        "assignment_min_mean_max_rho": [
+          0.25,
+          0.625,
+          1.0
+        ],
+        "assignments_including_observed": 240,
+        "at_least_observed_assignments": 182,
+        "fully_mismatched": {
+          "assignments": 44,
+          "at_least_observed": 37,
+          "min_mean_max_rho": [
+            0.357143,
+            0.669643,
+            0.964286
+          ],
+          "positive": 44
+        },
+        "positive_assignments": 240,
+        "rho": 0.5,
+        "treated_rho": -0.3,
+        "vehicle_rho": -1.0
+      },
+      "direct_mN": {
+        "assignment_min_mean_max_rho": [
+          -0.142857,
+          0.375,
+          0.892857
+        ],
+        "assignments_including_observed": 240,
+        "at_least_observed_assignments": 83,
+        "fully_mismatched": {
+          "assignments": 44,
+          "at_least_observed": 13,
+          "min_mean_max_rho": [
+            -0.142857,
+            0.321429,
+            0.857143
+          ],
+          "positive": 36
+        },
+        "positive_assignments": 216,
+        "rho": 0.535714,
+        "treated_rho": 0.2,
+        "vehicle_rho": 1.0
+      },
+      "mean_row_ratio_pct": {
+        "assignment_min_mean_max_rho": [
+          0.25,
+          0.625,
+          1.0
+        ],
+        "assignments_including_observed": 240,
+        "at_least_observed_assignments": 182,
+        "fully_mismatched": {
+          "assignments": 44,
+          "at_least_observed": 37,
+          "min_mean_max_rho": [
+            0.357143,
+            0.669643,
+            0.964286
+          ],
+          "positive": 44
+        },
+        "positive_assignments": 240,
+        "rho": 0.5,
+        "treated_rho": -0.3,
+        "vehicle_rho": -1.0
+      },
+      "nerve_mN": {
+        "assignment_min_mean_max_rho": [
+          0.25,
+          0.625,
+          1.0
+        ],
+        "assignments_including_observed": 240,
+        "at_least_observed_assignments": 104,
+        "fully_mismatched": {
+          "assignments": 44,
+          "at_least_observed": 20,
+          "min_mean_max_rho": [
+            0.285714,
+            0.625,
+            1.0
+          ],
+          "positive": 44
+        },
+        "positive_assignments": 240,
+        "rho": 0.678571,
+        "treated_rho": 0.2,
+        "vehicle_rho": -1.0
+      }
+    },
+    "n_treated": 5,
+    "n_vehicle": 2
+  },
+  "full_pct_omit_bilateral_and_conflicting_side": {
+    "comparisons": {
+      "4D_as_tabulated_pct": {
+        "assignment_min_mean_max_rho": [
+          0.0,
+          0.5,
+          1.0
+        ],
+        "assignments_including_observed": 24,
+        "at_least_observed_assignments": 19,
+        "fully_mismatched": {
+          "assignments": 0,
+          "at_least_observed": 0,
+          "min_mean_max_rho": null,
+          "positive": 0
+        },
+        "positive_assignments": 23,
+        "rho": 0.3,
+        "treated_rho": -0.4,
+        "vehicle_rho": null
+      },
+      "direct_mN": {
+        "assignment_min_mean_max_rho": [
+          -0.4,
+          0.25,
+          0.9
+        ],
+        "assignments_including_observed": 24,
+        "at_least_observed_assignments": 12,
+        "fully_mismatched": {
+          "assignments": 0,
+          "at_least_observed": 0,
+          "min_mean_max_rho": null,
+          "positive": 0
+        },
+        "positive_assignments": 15,
+        "rho": 0.3,
+        "treated_rho": 0.0,
+        "vehicle_rho": null
+      },
+      "mean_row_ratio_pct": {
+        "assignment_min_mean_max_rho": [
+          0.0,
+          0.5,
+          1.0
+        ],
+        "assignments_including_observed": 24,
+        "at_least_observed_assignments": 19,
+        "fully_mismatched": {
+          "assignments": 0,
+          "at_least_observed": 0,
+          "min_mean_max_rho": null,
+          "positive": 0
+        },
+        "positive_assignments": 23,
+        "rho": 0.3,
+        "treated_rho": -0.4,
+        "vehicle_rho": null
+      },
+      "nerve_mN": {
+        "assignment_min_mean_max_rho": [
+          0.0,
+          0.5,
+          1.0
+        ],
+        "assignments_including_observed": 24,
+        "at_least_observed_assignments": 13,
+        "fully_mismatched": {
+          "assignments": 0,
+          "at_least_observed": 0,
+          "min_mean_max_rho": null,
+          "positive": 0
+        },
+        "positive_assignments": 23,
+        "rho": 0.5,
+        "treated_rho": 0.0,
+        "vehicle_rho": null
+      }
+    },
+    "n_treated": 4,
+    "n_vehicle": 1
+  },
+  "fully_innervated_pct": {
+    "comparisons": {
+      "4D_as_tabulated_pct": {
+        "assignment_min_mean_max_rho": [
+          0.428571,
+          0.714286,
+          1.0
+        ],
+        "assignments_including_observed": 720,
+        "at_least_observed_assignments": 516,
+        "fully_mismatched": {
+          "assignments": 88,
+          "at_least_observed": 69,
+          "min_mean_max_rho": [
+            0.452381,
+            0.72619,
+            0.97619
+          ],
+          "positive": 88
+        },
+        "positive_assignments": 720,
+        "rho": 0.642857,
+        "treated_rho": -0.4,
+        "vehicle_rho": 0.5
+      },
+      "direct_mN": {
+        "assignment_min_mean_max_rho": [
+          -0.261905,
+          0.238095,
+          0.738095
+        ],
+        "assignments_including_observed": 720,
+        "at_least_observed_assignments": 272,
+        "fully_mismatched": {
+          "assignments": 88,
+          "at_least_observed": 29,
+          "min_mean_max_rho": [
+            -0.238095,
+            0.190476,
+            0.595238
+          ],
+          "positive": 63
+        },
+        "positive_assignments": 594,
+        "rho": 0.333333,
+        "treated_rho": 0.1,
+        "vehicle_rho": 1.0
+      },
+      "mean_row_ratio_pct": {
+        "assignment_min_mean_max_rho": [
+          0.428571,
+          0.714286,
+          1.0
+        ],
+        "assignments_including_observed": 720,
+        "at_least_observed_assignments": 516,
+        "fully_mismatched": {
+          "assignments": 88,
+          "at_least_observed": 69,
+          "min_mean_max_rho": [
+            0.452381,
+            0.72619,
+            0.97619
+          ],
+          "positive": 88
+        },
+        "positive_assignments": 720,
+        "rho": 0.642857,
+        "treated_rho": -0.4,
+        "vehicle_rho": 0.5
+      },
+      "nerve_mN": {
+        "assignment_min_mean_max_rho": [
+          0.261905,
+          0.619048,
+          0.97619
+        ],
+        "assignments_including_observed": 720,
+        "at_least_observed_assignments": 269,
+        "fully_mismatched": {
+          "assignments": 88,
+          "at_least_observed": 31,
+          "min_mean_max_rho": [
+            0.261905,
+            0.589286,
+            0.904762
+          ],
+          "positive": 88
+        },
+        "positive_assignments": 720,
+        "rho": 0.690476,
+        "treated_rho": 0.1,
+        "vehicle_rho": 0.5
+      }
+    },
+    "n_treated": 5,
+    "n_vehicle": 3
+  },
+  "max_abs_difference_vs_table_4D_percentage_points": 4.246814,
+  "raw_last_pair": {
+    "first_over_second": {
+      "assignment_min_mean_max_rho": [
+        0.428571,
+        0.714286,
+        1.0
+      ],
+      "assignments_including_observed": 720,
+      "at_least_observed_assignments": 480,
+      "fully_mismatched": {
+        "assignments": 88,
+        "at_least_observed": 62,
+        "min_mean_max_rho": [
+          0.47619,
+          0.720238,
+          0.952381
+        ],
+        "positive": 88
+      },
+      "positive_assignments": 720,
+      "rho": 0.666667,
+      "treated_rho": -0.3,
+      "vehicle_rho": 0.5
+    },
+    "first_relative_to_before": {
+      "assignment_min_mean_max_rho": [
+        -0.928571,
+        -0.52381,
+        -0.119048
+      ],
+      "assignments_including_observed": 720,
+      "at_least_observed_assignments": 607,
+      "fully_mismatched": {
+        "assignments": 88,
+        "at_least_observed": 78,
+        "min_mean_max_rho": [
+          -0.809524,
+          -0.458333,
+          -0.142857
+        ],
+        "positive": 0
+      },
+      "positive_assignments": 0,
+      "rho": -0.714286,
+      "treated_rho": -0.5,
+      "vehicle_rho": -1.0
+    },
+    "ratio_relative_to_before": {
+      "assignment_min_mean_max_rho": [
+        -0.52381,
+        -0.047619,
+        0.428571
+      ],
+      "assignments_including_observed": 720,
+      "at_least_observed_assignments": 341,
+      "fully_mismatched": {
+        "assignments": 88,
+        "at_least_observed": 35,
+        "min_mean_max_rho": [
+          -0.47619,
+          -0.077381,
+          0.309524
+        ],
+        "positive": 31
+      },
+      "positive_assignments": 285,
+      "rho": -0.02381,
+      "treated_rho": -0.3,
+      "vehicle_rho": 0.5
+    },
+    "second_relative_to_before": {
+      "assignment_min_mean_max_rho": [
+        -0.928571,
+        -0.52381,
+        -0.119048
+      ],
+      "assignments_including_observed": 720,
+      "at_least_observed_assignments": 551,
+      "fully_mismatched": {
+        "assignments": 88,
+        "at_least_observed": 77,
+        "min_mean_max_rho": [
+          -0.785714,
+          -0.470238,
+          -0.142857
+        ],
+        "positive": 0
+      },
+      "positive_assignments": 0,
+      "rho": -0.666667,
+      "treated_rho": -0.3,
+      "vehicle_rho": -1.0
+    }
+  },
+  "raw_last_pair_omit_missing_summary": {
+    "first_over_second": {
+      "assignment_min_mean_max_rho": [
+        0.25,
+        0.625,
+        1.0
+      ],
+      "assignments_including_observed": 240,
+      "at_least_observed_assignments": 168,
+      "fully_mismatched": {
+        "assignments": 44,
+        "at_least_observed": 32,
+        "min_mean_max_rho": [
+          0.321429,
+          0.633929,
+          0.928571
+        ],
+        "positive": 44
+      },
+      "positive_assignments": 240,
+      "rho": 0.535714,
+      "treated_rho": -0.3,
+      "vehicle_rho": 1.0
+    },
+    "first_relative_to_before": {
+      "assignment_min_mean_max_rho": [
+        -0.892857,
+        -0.375,
+        0.142857
+      ],
+      "assignments_including_observed": 240,
+      "at_least_observed_assignments": 178,
+      "fully_mismatched": {
+        "assignments": 44,
+        "at_least_observed": 35,
+        "min_mean_max_rho": [
+          -0.821429,
+          -0.3125,
+          0.142857
+        ],
+        "positive": 8
+      },
+      "positive_assignments": 15,
+      "rho": -0.571429,
+      "treated_rho": -0.5,
+      "vehicle_rho": -1.0
+    },
+    "ratio_relative_to_before": {
+      "assignment_min_mean_max_rho": [
+        -0.892857,
+        -0.375,
+        0.142857
+      ],
+      "assignments_including_observed": 240,
+      "at_least_observed_assignments": 179,
+      "fully_mismatched": {
+        "assignments": 44,
+        "at_least_observed": 38,
+        "min_mean_max_rho": [
+          -0.714286,
+          -0.294643,
+          0.107143
+        ],
+        "positive": 4
+      },
+      "positive_assignments": 11,
+      "rho": -0.535714,
+      "treated_rho": -0.3,
+      "vehicle_rho": -1.0
+    },
+    "second_relative_to_before": {
+      "assignment_min_mean_max_rho": [
+        -0.892857,
+        -0.375,
+        0.142857
+      ],
+      "assignments_including_observed": 240,
+      "at_least_observed_assignments": 157,
+      "fully_mismatched": {
+        "assignments": 44,
+        "at_least_observed": 28,
+        "min_mean_max_rho": [
+          -0.785714,
+          -0.330357,
+          0.142857
+        ],
+        "positive": 5
+      },
+      "positive_assignments": 15,
+      "rho": -0.5,
+      "treated_rho": -0.3,
+      "vehicle_rho": -1.0
+    }
+  },
+  "rows_per_animal": 11,
+  "source_sizes": {
+    "4B": 14,
+    "4C": 16,
+    "4C_and_6B": 9,
+    "6B": 12,
+    "6E": 12,
+    "all_four": 8
+  },
+  "sprouting_pct": {
+    "comparisons": {
+      "4D_as_tabulated_pct": {
+        "assignment_min_mean_max_rho": [
+          0.428571,
+          0.714286,
+          1.0
+        ],
+        "assignments_including_observed": 720,
+        "at_least_observed_assignments": 386,
+        "fully_mismatched": {
+          "assignments": 88,
+          "at_least_observed": 44,
+          "min_mean_max_rho": [
+            0.452381,
+            0.702381,
+            0.928571
+          ],
+          "positive": 88
+        },
+        "positive_assignments": 720,
+        "rho": 0.714286,
+        "treated_rho": -0.2,
+        "vehicle_rho": 1.0
+      },
+      "direct_mN": {
+        "assignment_min_mean_max_rho": [
+          -0.261905,
+          0.238095,
+          0.738095
+        ],
+        "assignments_including_observed": 720,
+        "at_least_observed_assignments": 614,
+        "fully_mismatched": {
+          "assignments": 88,
+          "at_least_observed": 81,
+          "min_mean_max_rho": [
+            -0.190476,
+            0.279762,
+            0.666667
+          ],
+          "positive": 81
+        },
+        "positive_assignments": 594,
+        "rho": 0.0,
+        "treated_rho": -0.7,
+        "vehicle_rho": 0.5
+      },
+      "mean_row_ratio_pct": {
+        "assignment_min_mean_max_rho": [
+          0.428571,
+          0.714286,
+          1.0
+        ],
+        "assignments_including_observed": 720,
+        "at_least_observed_assignments": 386,
+        "fully_mismatched": {
+          "assignments": 88,
+          "at_least_observed": 44,
+          "min_mean_max_rho": [
+            0.452381,
+            0.702381,
+            0.928571
+          ],
+          "positive": 88
+        },
+        "positive_assignments": 720,
+        "rho": 0.714286,
+        "treated_rho": -0.2,
+        "vehicle_rho": 1.0
+      },
+      "nerve_mN": {
+        "assignment_min_mean_max_rho": [
+          0.261905,
+          0.619048,
+          0.97619
+        ],
+        "assignments_including_observed": 720,
+        "at_least_observed_assignments": 589,
+        "fully_mismatched": {
+          "assignments": 88,
+          "at_least_observed": 78,
+          "min_mean_max_rho": [
+            0.333333,
+            0.636905,
+            0.880952
+          ],
+          "positive": 88
+        },
+        "positive_assignments": 720,
+        "rho": 0.47619,
+        "treated_rho": -0.7,
+        "vehicle_rho": 1.0
+      }
+    },
+    "n_treated": 5,
+    "n_vehicle": 3
+  },
+  "workbook_sha256": {
+    "figure4": "9fb2b86a026c07e539424c4c8ab4a72cac18619df9ce3bf7c3883adbde99512e",
+    "figure6": "58afee44f7e62f0bcf72451eb34711db8011430de458e3ac278ea44adb553726"
+  }
+}

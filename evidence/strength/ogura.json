@@ -1,0 +1,54 @@
+{
+  "all_eight_totals_agree": 81,
+  "all_item_scores_agree": 81,
+  "checks": 81,
+  "doi": "10.15082/jsnt.35.2_118",
+  "results": {
+    "all_item_hands": {
+      "down": 3,
+      "from_numbered_to_residual": 1,
+      "from_residual_to_numbered": 2,
+      "residual_both": 3,
+      "same": 10,
+      "up": 27
+    },
+    "by_panel_and_hand_in_print_order": {
+      "down": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "same": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "up": [
+        [
+          9,
+          9
+        ],
+        [
+          5,
+          4
+        ]
+      ]
+    },
+    "hands_with_any_gain": 4,
+    "hands_with_any_loss": 2,
+    "item_numbers_with_loss_on_both_sides_in_same_panel": [
+      3
+    ],
+    "totals_rose": 4
+  }
+}

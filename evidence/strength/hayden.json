@@ -1,0 +1,931 @@
+{
+  "hand_comparisons": {
+    "all": {
+      "both_grips_mean_tap": {
+        "base_mae": 0.1018269,
+        "bootstrap_positive_count_of_2000": 1519,
+        "helped": 23,
+        "hurt": 17,
+        "observations": 100,
+        "people": 50,
+        "plus_mae": 0.0934828,
+        "reduction": 0.0083442,
+        "reduction_bootstrap_025_50_975": [
+          -0.0077548,
+          0.0064793,
+          0.0257224
+        ],
+        "reduction_dropping_one": [
+          0.005307,
+          0.0125488
+        ],
+        "relative_pct": 8.1944733
+      },
+      "both_grips_other_tap": {
+        "base_mae": 0.1018269,
+        "helped": 26,
+        "hurt": 24,
+        "observations": 100,
+        "people": 50,
+        "plus_mae": 0.099104,
+        "reduction": 0.0027229,
+        "relative_pct": 2.6740788
+      },
+      "both_grips_own_tap": {
+        "base_mae": 0.1018269,
+        "helped": 29,
+        "hurt": 21,
+        "observations": 100,
+        "people": 50,
+        "plus_mae": 0.0899564,
+        "reduction": 0.0118705,
+        "relative_pct": 11.6575274
+      },
+      "both_grips_plus_mean_add_deviation": {
+        "base_mae": 0.0934828,
+        "bootstrap_positive_count_of_2000": 1443,
+        "helped": 9,
+        "hurt": 5,
+        "observations": 100,
+        "people": 50,
+        "plus_mae": 0.0908444,
+        "reduction": 0.0026384,
+        "reduction_bootstrap_025_50_975": [
+          -0.0022422,
+          0.001381,
+          0.0072937
+        ],
+        "reduction_dropping_one": [
+          0.0005144,
+          0.0035543
+        ],
+        "relative_pct": 2.8223203
+      },
+      "given_extension_add_return": {
+        "base_mae": 0.0817112,
+        "helped": 18,
+        "hurt": 32,
+        "observations": 100,
+        "people": 50,
+        "plus_mae": 0.0826759,
+        "reduction": -0.0009647,
+        "relative_pct": -1.1806304
+      },
+      "given_return_add_extension": {
+        "base_mae": 0.0897463,
+        "bootstrap_positive_count_of_2000": 1828,
+        "helped": 32,
+        "hurt": 18,
+        "observations": 100,
+        "people": 50,
+        "plus_mae": 0.0826759,
+        "reduction": 0.0070704,
+        "reduction_bootstrap_025_50_975": [
+          -0.0025579,
+          0.0058322,
+          0.0155568
+        ],
+        "reduction_dropping_one": [
+          0.005212,
+          0.0085031
+        ],
+        "relative_pct": 7.8781591
+      },
+      "given_tap_add_extension": {
+        "base_mae": 0.0898834,
+        "bootstrap_positive_count_of_2000": 1690,
+        "helped": 27,
+        "hurt": 23,
+        "observations": 100,
+        "people": 50,
+        "plus_mae": 0.0833226,
+        "reduction": 0.0065608,
+        "reduction_bootstrap_025_50_975": [
+          -0.0039141,
+          0.0050388,
+          0.019716
+        ],
+        "reduction_dropping_one": [
+          0.0041249,
+          0.0078414
+        ],
+        "relative_pct": 7.2992634
+      },
+      "nested_post_hoc": {
+        "base_mae": 0.1009547,
+        "better": 35,
+        "outer_people": 50,
+        "relative_pct": 19.0615274,
+        "selected": {
+          "extension": 50,
+          "grip_base": 0,
+          "height_rate": 0,
+          "return": 0,
+          "tap_rate": 0
+        },
+        "selected_mae": 0.0817112,
+        "worse": 15
+      },
+      "own_grip_extension": {
+        "base_mae": 0.1009547,
+        "bootstrap_positive_count_of_2000": 1949,
+        "helped": 35,
+        "hurt": 15,
+        "observations": 100,
+        "people": 50,
+        "plus_mae": 0.0817112,
+        "reduction": 0.0192435,
+        "reduction_bootstrap_025_50_975": [
+          -1.43e-05,
+          0.0173679,
+          0.0352614
+        ],
+        "reduction_dropping_one": [
+          0.0152788,
+          0.0213886
+        ],
+        "relative_pct": 19.0615274
+      },
+      "own_grip_height_rate": {
+        "base_mae": 0.1009547,
+        "helped": 37,
+        "hurt": 13,
+        "observations": 100,
+        "people": 50,
+        "plus_mae": 0.0839214,
+        "reduction": 0.0170333,
+        "relative_pct": 16.8721902
+      },
+      "own_grip_mean_tap": {
+        "base_mae": 0.1009547,
+        "helped": 27,
+        "hurt": 23,
+        "observations": 100,
+        "people": 50,
+        "plus_mae": 0.0936134,
+        "reduction": 0.0073413,
+        "relative_pct": 7.2719184
+      },
+      "own_grip_other_extension": {
+        "base_mae": 0.1009547,
+        "helped": 33,
+        "hurt": 17,
+        "observations": 100,
+        "people": 50,
+        "plus_mae": 0.0937545,
+        "reduction": 0.0072003,
+        "relative_pct": 7.132164
+      },
+      "own_grip_other_tap": {
+        "base_mae": 0.1009547,
+        "helped": 29,
+        "hurt": 21,
+        "observations": 100,
+        "people": 50,
+        "plus_mae": 0.0987036,
+        "reduction": 0.0022511,
+        "relative_pct": 2.2298346
+      },
+      "own_grip_own_tap": {
+        "base_mae": 0.1009547,
+        "helped": 28,
+        "hurt": 22,
+        "observations": 100,
+        "people": 50,
+        "plus_mae": 0.0898834,
+        "reduction": 0.0110713,
+        "relative_pct": 10.9666275
+      },
+      "own_grip_return": {
+        "base_mae": 0.1009547,
+        "helped": 34,
+        "hurt": 16,
+        "observations": 100,
+        "people": 50,
+        "plus_mae": 0.0897463,
+        "reduction": 0.0112084,
+        "relative_pct": 11.102453
+      },
+      "within_person_difference": {
+        "base_mae": 0.0775895,
+        "bootstrap_positive_count_of_2000": 1288,
+        "helped": 25,
+        "hurt": 25,
+        "observations": 50,
+        "people": 50,
+        "plus_mae": 0.0734677,
+        "reduction": 0.0041218,
+        "reduction_bootstrap_025_50_975": [
+          -0.0067945,
+          0.0020964,
+          0.0174236
+        ],
+        "reduction_dropping_one": [
+          -0.0007408,
+          0.0051674
+        ],
+        "relative_pct": 5.3123113
+      },
+      "within_person_extension_difference": {
+        "base_mae": 0.0775895,
+        "bootstrap_positive_count_of_2000": 1299,
+        "helped": 29,
+        "hurt": 21,
+        "observations": 50,
+        "people": 50,
+        "plus_mae": 0.0741528,
+        "reduction": 0.0034368,
+        "reduction_bootstrap_025_50_975": [
+          -0.0079341,
+          0.0021822,
+          0.0208419
+        ],
+        "reduction_dropping_one": [
+          0.0001279,
+          0.0074607
+        ],
+        "relative_pct": 4.4294283
+      }
+    },
+    "both_complete": {
+      "both_grips_mean_tap": {
+        "base_mae": 0.0969244,
+        "bootstrap_positive_count_of_2000": 1578,
+        "helped": 16,
+        "hurt": 8,
+        "observations": 60,
+        "people": 30,
+        "plus_mae": 0.0826897,
+        "reduction": 0.0142347,
+        "reduction_bootstrap_025_50_975": [
+          -0.0136574,
+          0.0111881,
+          0.0451702
+        ],
+        "reduction_dropping_one": [
+          0.0068459,
+          0.0234419
+        ],
+        "relative_pct": 14.6863952
+      },
+      "both_grips_other_tap": {
+        "base_mae": 0.0969244,
+        "helped": 19,
+        "hurt": 11,
+        "observations": 60,
+        "people": 30,
+        "plus_mae": 0.0831986,
+        "reduction": 0.0137258,
+        "relative_pct": 14.1613636
+      },
+      "both_grips_own_tap": {
+        "base_mae": 0.0969244,
+        "helped": 18,
+        "hurt": 12,
+        "observations": 60,
+        "people": 30,
+        "plus_mae": 0.0844916,
+        "reduction": 0.0124328,
+        "relative_pct": 12.8273436
+      },
+      "both_grips_plus_mean_add_deviation": {
+        "base_mae": 0.0826897,
+        "bootstrap_positive_count_of_2000": 399,
+        "helped": 4,
+        "hurt": 6,
+        "observations": 60,
+        "people": 30,
+        "plus_mae": 0.0829967,
+        "reduction": -0.000307,
+        "reduction_bootstrap_025_50_975": [
+          -0.0024696,
+          -0.0003036,
+          0.0006558
+        ],
+        "reduction_dropping_one": [
+          -0.0005174,
+          -6.85e-05
+        ],
+        "relative_pct": -0.3712262
+      },
+      "given_extension_add_return": {
+        "base_mae": 0.0709171,
+        "helped": 15,
+        "hurt": 15,
+        "observations": 60,
+        "people": 30,
+        "plus_mae": 0.0721416,
+        "reduction": -0.0012245,
+        "relative_pct": -1.7266954
+      },
+      "given_return_add_extension": {
+        "base_mae": 0.0791539,
+        "bootstrap_positive_count_of_2000": 1586,
+        "helped": 17,
+        "hurt": 13,
+        "observations": 60,
+        "people": 30,
+        "plus_mae": 0.0721416,
+        "reduction": 0.0070123,
+        "reduction_bootstrap_025_50_975": [
+          -0.0053214,
+          0.0056522,
+          0.0208461
+        ],
+        "reduction_dropping_one": [
+          0.0046051,
+          0.0092449
+        ],
+        "relative_pct": 8.8590833
+      },
+      "given_tap_add_extension": {
+        "base_mae": 0.0815503,
+        "bootstrap_positive_count_of_2000": 1544,
+        "helped": 19,
+        "hurt": 11,
+        "observations": 60,
+        "people": 30,
+        "plus_mae": 0.0734811,
+        "reduction": 0.0080692,
+        "reduction_bootstrap_025_50_975": [
+          -0.0070349,
+          0.0057823,
+          0.0275358
+        ],
+        "reduction_dropping_one": [
+          0.0033202,
+          0.0119739
+        ],
+        "relative_pct": 9.8947566
+      },
+      "nested_post_hoc": {
+        "base_mae": 0.0930059,
+        "better": 20,
+        "outer_people": 30,
+        "relative_pct": 23.7498695,
+        "selected": {
+          "extension": 30,
+          "grip_base": 0,
+          "height_rate": 0,
+          "return": 0,
+          "tap_rate": 0
+        },
+        "selected_mae": 0.0709171,
+        "worse": 10
+      },
+      "own_grip_extension": {
+        "base_mae": 0.0930059,
+        "bootstrap_positive_count_of_2000": 1876,
+        "helped": 20,
+        "hurt": 10,
+        "observations": 60,
+        "people": 30,
+        "plus_mae": 0.0709171,
+        "reduction": 0.0220888,
+        "reduction_bootstrap_025_50_975": [
+          -0.0044167,
+          0.0195554,
+          0.0522499
+        ],
+        "reduction_dropping_one": [
+          0.0141214,
+          0.0288725
+        ],
+        "relative_pct": 23.7498695
+      },
+      "own_grip_height_rate": {
+        "base_mae": 0.0930059,
+        "helped": 21,
+        "hurt": 9,
+        "observations": 60,
+        "people": 30,
+        "plus_mae": 0.075559,
+        "reduction": 0.0174469,
+        "relative_pct": 18.7588774
+      },
+      "own_grip_mean_tap": {
+        "base_mae": 0.0930059,
+        "helped": 20,
+        "hurt": 10,
+        "observations": 60,
+        "people": 30,
+        "plus_mae": 0.0796266,
+        "reduction": 0.0133792,
+        "relative_pct": 14.3853593
+      },
+      "own_grip_other_extension": {
+        "base_mae": 0.0930059,
+        "helped": 21,
+        "hurt": 9,
+        "observations": 60,
+        "people": 30,
+        "plus_mae": 0.07585,
+        "reduction": 0.0171558,
+        "relative_pct": 18.4459804
+      },
+      "own_grip_other_tap": {
+        "base_mae": 0.0930059,
+        "helped": 20,
+        "hurt": 10,
+        "observations": 60,
+        "people": 30,
+        "plus_mae": 0.0797502,
+        "reduction": 0.0132556,
+        "relative_pct": 14.2524624
+      },
+      "own_grip_own_tap": {
+        "base_mae": 0.0930059,
+        "helped": 18,
+        "hurt": 12,
+        "observations": 60,
+        "people": 30,
+        "plus_mae": 0.0815503,
+        "reduction": 0.0114556,
+        "relative_pct": 12.3170795
+      },
+      "own_grip_return": {
+        "base_mae": 0.0930059,
+        "helped": 19,
+        "hurt": 11,
+        "observations": 60,
+        "people": 30,
+        "plus_mae": 0.0791539,
+        "reduction": 0.0138519,
+        "relative_pct": 14.8936166
+      },
+      "within_person_difference": {
+        "base_mae": 0.0704461,
+        "bootstrap_positive_count_of_2000": 214,
+        "helped": 9,
+        "hurt": 21,
+        "observations": 30,
+        "people": 30,
+        "plus_mae": 0.0722142,
+        "reduction": -0.0017681,
+        "reduction_bootstrap_025_50_975": [
+          -0.0107356,
+          -0.0032432,
+          0.0028129
+        ],
+        "reduction_dropping_one": [
+          -0.0029164,
+          -0.0004204
+        ],
+        "relative_pct": -2.5098239
+      },
+      "within_person_extension_difference": {
+        "base_mae": 0.0704461,
+        "bootstrap_positive_count_of_2000": 766,
+        "helped": 16,
+        "hurt": 14,
+        "observations": 30,
+        "people": 30,
+        "plus_mae": 0.0707261,
+        "reduction": -0.00028,
+        "reduction_bootstrap_025_50_975": [
+          -0.0095458,
+          -0.001493,
+          0.0125026
+        ],
+        "reduction_dropping_one": [
+          -0.0016367,
+          0.0014947
+        ],
+        "relative_pct": -0.397486
+      }
+    }
+  },
+  "peg": {
+    "D": {
+      "base_mae": 0.1071507,
+      "helped": 27,
+      "hurt": 23,
+      "observations": 50,
+      "people": 50,
+      "plus_mae": 0.0974657,
+      "reduction": 0.009685,
+      "relative_pct": 9.0386796
+    },
+    "ND": {
+      "base_mae": 0.0954736,
+      "helped": 27,
+      "hurt": 23,
+      "observations": 50,
+      "people": 50,
+      "plus_mae": 0.0843288,
+      "reduction": 0.0111449,
+      "relative_pct": 11.673239
+    },
+    "complete": {
+      "base_mae": 0.0847444,
+      "bootstrap_positive_count_of_2000": 1578,
+      "helped": 24,
+      "hurt": 18,
+      "observations": 72,
+      "people": 42,
+      "plus_mae": 0.0773287,
+      "reduction": 0.0074157,
+      "reduction_bootstrap_025_50_975": [
+        -0.0056602,
+        0.0058998,
+        0.02547
+      ],
+      "reduction_dropping_one": [
+        0.004523,
+        0.010766
+      ],
+      "relative_pct": 8.750682
+    },
+    "given_tap_completion": {
+      "base_mae": 0.0977134,
+      "helped": 31,
+      "hurt": 19,
+      "observations": 100,
+      "people": 50,
+      "plus_mae": 0.0898874,
+      "reduction": 0.007826,
+      "relative_pct": 8.0091676
+    },
+    "grip_curve": {
+      "base_mae": 0.1023541,
+      "helped": 33,
+      "hurt": 17,
+      "observations": 100,
+      "people": 50,
+      "plus_mae": 0.0908892,
+      "reduction": 0.0114648,
+      "relative_pct": 11.201159
+    },
+    "no_age": {
+      "base_mae": 0.0996492,
+      "helped": 30,
+      "hurt": 20,
+      "observations": 100,
+      "people": 50,
+      "plus_mae": 0.0922089,
+      "reduction": 0.0074403,
+      "relative_pct": 7.4664675
+    },
+    "nonnegative": {
+      "base_mae": 0.1008887,
+      "helped": 29,
+      "hurt": 21,
+      "observations": 100,
+      "people": 50,
+      "plus_mae": 0.0894381,
+      "reduction": 0.0114506,
+      "relative_pct": 11.3497635
+    },
+    "penalty_0.1": {
+      "base_mae": 0.100871,
+      "helped": 28,
+      "hurt": 22,
+      "observations": 100,
+      "people": 50,
+      "plus_mae": 0.0898705,
+      "reduction": 0.0110005,
+      "relative_pct": 10.9055229
+    },
+    "penalty_10": {
+      "base_mae": 0.1024675,
+      "helped": 29,
+      "hurt": 21,
+      "observations": 100,
+      "people": 50,
+      "plus_mae": 0.0910257,
+      "reduction": 0.0114417,
+      "relative_pct": 11.1662152
+    },
+    "pinches": {
+      "base_mae": 0.1062493,
+      "helped": 31,
+      "hurt": 19,
+      "observations": 100,
+      "people": 50,
+      "plus_mae": 0.0957495,
+      "reduction": 0.0104998,
+      "relative_pct": 9.8822571
+    },
+    "pinches_complete": {
+      "base_mae": 0.0923519,
+      "helped": 23,
+      "hurt": 19,
+      "observations": 72,
+      "people": 42,
+      "plus_mae": 0.0848436,
+      "reduction": 0.0075082,
+      "relative_pct": 8.1300206
+    },
+    "pinches_curve": {
+      "base_mae": 0.1074942,
+      "helped": 32,
+      "hurt": 18,
+      "observations": 100,
+      "people": 50,
+      "plus_mae": 0.0965219,
+      "reduction": 0.0109723,
+      "relative_pct": 10.2073578
+    },
+    "primary": {
+      "base_mae": 0.1009547,
+      "bootstrap_positive_count_of_2000": 1731,
+      "helped": 28,
+      "hurt": 22,
+      "observations": 100,
+      "people": 50,
+      "plus_mae": 0.0898834,
+      "reduction": 0.0110713,
+      "reduction_bootstrap_025_50_975": [
+        -0.0051621,
+        0.0089911,
+        0.0279018
+      ],
+      "reduction_dropping_one": [
+        0.0081669,
+        0.0139647
+      ],
+      "relative_pct": 10.9666275
+    },
+    "tap_completion_only": {
+      "base_mae": 0.1009547,
+      "helped": 26,
+      "hurt": 24,
+      "observations": 100,
+      "people": 50,
+      "plus_mae": 0.0977134,
+      "reduction": 0.0032413,
+      "relative_pct": 3.210644
+    }
+  },
+  "scope": "ALS only. Concurrent task association. No future or treatment outcome.",
+  "self_report": {
+    "dash": {
+      "base_mae": 15.9347896,
+      "bootstrap_positive_count_of_2000": 699,
+      "helped": 24,
+      "hurt": 25,
+      "observations": 49,
+      "people": 49,
+      "plus_mae": 15.5253518,
+      "reduction": 0.4094378,
+      "reduction_bootstrap_025_50_975": [
+        -2.7728442,
+        -0.5371027,
+        3.2721783
+      ],
+      "reduction_dropping_one": [
+        -0.2468067,
+        0.8548473
+      ],
+      "relative_pct": 2.5694586
+    },
+    "dash_given_peg": {
+      "base_mae": 13.174785,
+      "helped": 27,
+      "hurt": 22,
+      "observations": 49,
+      "people": 49,
+      "plus_mae": 13.597733,
+      "reduction": -0.422948,
+      "relative_pct": -3.2102838
+    },
+    "items": {
+      "base_mae": 2.1744661,
+      "bootstrap_positive_count_of_2000": 386,
+      "helped": 26,
+      "hurt": 24,
+      "observations": 50,
+      "people": 50,
+      "plus_mae": 2.189312,
+      "reduction": -0.0148458,
+      "reduction_bootstrap_025_50_975": [
+        -0.4059902,
+        -0.1330613,
+        0.235065
+      ],
+      "reduction_dropping_one": [
+        -0.0885902,
+        0.0209484
+      ],
+      "relative_pct": -0.682734
+    },
+    "items_given_peg": {
+      "base_mae": 1.7718719,
+      "helped": 21,
+      "hurt": 29,
+      "observations": 50,
+      "people": 50,
+      "plus_mae": 1.7958107,
+      "reduction": -0.0239388,
+      "relative_pct": -1.351044
+    }
+  },
+  "self_report_extension": {
+    "dash": {
+      "base_mae": 15.9347896,
+      "bootstrap_positive_count_of_2000": 833,
+      "helped": 23,
+      "hurt": 26,
+      "observations": 49,
+      "people": 49,
+      "plus_mae": 15.8235971,
+      "reduction": 0.1111925,
+      "reduction_bootstrap_025_50_975": [
+        -2.8079116,
+        -0.3648108,
+        4.2882034
+      ],
+      "reduction_dropping_one": [
+        -0.6567981,
+        0.78322
+      ],
+      "relative_pct": 0.6977974
+    },
+    "items": {
+      "base_mae": 2.1744661,
+      "bootstrap_positive_count_of_2000": 721,
+      "helped": 25,
+      "hurt": 25,
+      "observations": 50,
+      "people": 50,
+      "plus_mae": 2.1802631,
+      "reduction": -0.005797,
+      "reduction_bootstrap_025_50_975": [
+        -0.3648343,
+        -0.0608862,
+        0.4240718
+      ],
+      "reduction_dropping_one": [
+        -0.066325,
+        0.0809539
+      ],
+      "relative_pct": -0.2665932
+    }
+  },
+  "sides": {
+    "complete": {
+      "dominant_faster_peg": 15,
+      "eligible_people": 30,
+      "grip_correct": 17,
+      "non_ties": 24,
+      "peg_favors_grip": 7,
+      "peg_favors_tap": 2,
+      "predictions_disagree": 9,
+      "tap_correct": 12
+    },
+    "primary": {
+      "dominant_faster_peg": 22,
+      "eligible_people": 50,
+      "grip_correct": 28,
+      "non_ties": 35,
+      "peg_favors_grip": 12,
+      "peg_favors_tap": 2,
+      "predictions_disagree": 14,
+      "tap_correct": 18
+    }
+  },
+  "source": "10.1371/journal.pdig.0000744.s012",
+  "source_audit": {
+    "age_mean_sd": [
+      64.0196078,
+      9.7519028
+    ],
+    "all_three_item_sums_match": 51,
+    "total_score_numeric": 48,
+    "ttc_scaled_descriptive_only_with_sentinels": {
+      "D": [
+        12.2422353,
+        10.6603785
+      ],
+      "ND": [
+        11.1346078,
+        7.4294889
+      ]
+    }
+  },
+  "testability": {
+    "all_combinations_grip_peg_tap": {
+      "000": {
+        "D": 3,
+        "ND": 1,
+        "hands": 4,
+        "people_both": 1,
+        "people_either": 3
+      },
+      "001": {
+        "D": 3,
+        "ND": 6,
+        "hands": 9,
+        "people_both": 3,
+        "people_either": 6
+      },
+      "010": {
+        "D": 0,
+        "ND": 0,
+        "hands": 0,
+        "people_both": 0,
+        "people_either": 0
+      },
+      "011": {
+        "D": 3,
+        "ND": 3,
+        "hands": 6,
+        "people_both": 1,
+        "people_either": 5
+      },
+      "100": {
+        "D": 0,
+        "ND": 0,
+        "hands": 0,
+        "people_both": 0,
+        "people_either": 0
+      },
+      "101": {
+        "D": 3,
+        "ND": 6,
+        "hands": 9,
+        "people_both": 2,
+        "people_either": 7
+      },
+      "110": {
+        "D": 0,
+        "ND": 0,
+        "hands": 0,
+        "people_both": 0,
+        "people_either": 0
+      },
+      "111": {
+        "D": 38,
+        "ND": 34,
+        "hands": 72,
+        "people_both": 30,
+        "people_either": 42
+      }
+    },
+    "all_three_completed": {
+      "D": 38,
+      "ND": 34,
+      "hands": 72,
+      "people_both": 30,
+      "people_either": 42
+    },
+    "both_unable": {
+      "D": 6,
+      "ND": 7,
+      "hands": 13,
+      "people_both": 4,
+      "people_either": 9
+    },
+    "both_unable_and_tapped_neither": {
+      "D": 3,
+      "ND": 1,
+      "hands": 4,
+      "people_both": 1,
+      "people_either": 3
+    },
+    "both_unable_but_tapped": {
+      "D": 3,
+      "ND": 6,
+      "hands": 9,
+      "people_both": 3,
+      "people_either": 6
+    },
+    "complete_records": 50,
+    "grip_unable": {
+      "D": 9,
+      "ND": 10,
+      "hands": 19,
+      "people_both": 6,
+      "people_either": 13
+    },
+    "grip_unable_but_tapped": {
+      "D": 6,
+      "ND": 9,
+      "hands": 15,
+      "people_both": 4,
+      "people_either": 11
+    },
+    "patients": 51,
+    "peg_unable": {
+      "D": 9,
+      "ND": 13,
+      "hands": 22,
+      "people_both": 6,
+      "people_either": 16
+    },
+    "peg_unable_but_tapped": {
+      "D": 6,
+      "ND": 12,
+      "hands": 18,
+      "people_both": 5,
+      "people_either": 13
+    },
+    "tap_unable": {
+      "D": 3,
+      "ND": 1,
+      "hands": 4,
+      "people_both": 1,
+      "people_either": 3
+    }
+  }
+}

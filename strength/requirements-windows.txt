@@ -1,0 +1,2 @@
+-r requirements.txt
+adi-reader==0.2.0

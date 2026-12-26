@@ -1,0 +1,152 @@
+{
+  "5B_direct_values_matching_first_11_rows": 154,
+  "5C_5D_by_route": {
+    "direct": {
+      "difference_of_group_contrasts_mN": 33.639852,
+      "drop_one_measurement_mN": [
+        26.10586,
+        41.945784
+      ],
+      "end_minus_p520_mN": {
+        "treated": -37.693244,
+        "vehicle": -71.333096
+      },
+      "independent_groups_welch_95_interval_mN": [
+        -20.004061,
+        87.283765
+      ],
+      "independent_groups_welch_df": 26.432465,
+      "mean_mN": {
+        "treated_end": 144.1915,
+        "treated_p520": 181.884744,
+        "vehicle_end": 121.493486,
+        "vehicle_p520": 192.826582
+      },
+      "n": {
+        "treated_end": 6,
+        "treated_p520": 9,
+        "vehicle_end": 7,
+        "vehicle_p520": 11
+      },
+      "percent_change_of_means": {
+        "treated": -20.723698,
+        "vehicle": -36.993393
+      },
+      "treated_minus_vehicle_mN": {
+        "end": 22.698014,
+        "p520": -10.941837
+      }
+    },
+    "nerve": {
+      "difference_of_group_contrasts_mN": 30.541511,
+      "drop_one_measurement_mN": [
+        20.57924,
+        40.526729
+      ],
+      "end_minus_p520_mN": {
+        "treated": -40.706311,
+        "vehicle": -71.247822
+      },
+      "independent_groups_welch_95_interval_mN": [
+        -25.594856,
+        86.677879
+      ],
+      "independent_groups_welch_df": 25.865676,
+      "mean_mN": {
+        "treated_end": 122.809333,
+        "treated_p520": 163.515644,
+        "vehicle_end": 104.137138,
+        "vehicle_p520": 175.38496
+      },
+      "n": {
+        "treated_end": 6,
+        "treated_p520": 9,
+        "vehicle_end": 8,
+        "vehicle_p520": 10
+      },
+      "percent_change_of_means": {
+        "treated": -24.894444,
+        "vehicle": -40.623679
+      },
+      "treated_minus_vehicle_mN": {
+        "end": 18.672196,
+        "p520": -11.869316
+      }
+    }
+  },
+  "article_doi": "10.1016/j.isci.2026.115565",
+  "dataset_doi": "10.17632/tj888d7mt7.1",
+  "end_values_against_analysis_files": {
+    "treated": {
+      "absent_from_5C_or_D": {
+        "direct": 0,
+        "nerve": 0
+      },
+      "all_labelled_5B_files": {
+        "direct_mN": 144.1915,
+        "direct_minus_nerve_mN": 21.382167,
+        "mean_individual_ratio_pct": 85.545821,
+        "n": 6,
+        "nerve_mN": 122.809333
+      },
+      "both_match_end_columns": {
+        "direct_mN": 144.1915,
+        "direct_minus_nerve_mN": 21.382167,
+        "mean_individual_ratio_pct": 85.545821,
+        "n": 6,
+        "nerve_mN": 122.809333
+      }
+    },
+    "vehicle": {
+      "absent_from_5C_or_D": {
+        "direct": 1,
+        "nerve": 0
+      },
+      "all_labelled_5B_files": {
+        "direct_mN": 120.9318,
+        "direct_minus_nerve_mN": 16.794662,
+        "mean_individual_ratio_pct": 85.087684,
+        "n": 8,
+        "nerve_mN": 104.137138
+      },
+      "both_match_end_columns": {
+        "direct_mN": 121.493486,
+        "direct_minus_nerve_mN": 14.786471,
+        "mean_individual_ratio_pct": 86.724386,
+        "n": 7,
+        "nerve_mN": 106.707014
+      }
+    }
+  },
+  "longer_direct_by_panel": {
+    "5E": {
+      "treated": {
+        "also_in_5B_mean_mN": 157.5165,
+        "also_in_5B_n": 6,
+        "mean_mN": 169.347,
+        "n": 7
+      },
+      "vehicle": {
+        "also_in_5B_mean_mN": 128.9,
+        "also_in_5B_n": 7,
+        "mean_mN": 128.9,
+        "n": 7
+      }
+    },
+    "5F": {
+      "treated": {
+        "also_in_5B_mean_mN": 159.037667,
+        "also_in_5B_n": 6,
+        "mean_mN": 167.399429,
+        "n": 7
+      },
+      "vehicle": {
+        "also_in_5B_mean_mN": 128.140571,
+        "also_in_5B_n": 7,
+        "mean_mN": 128.140571,
+        "n": 7
+      }
+    }
+  },
+  "notes": "Separate P520 and survival cohorts. C and D do not carry mouse IDs. The numerical matches use the 80 Hz rows of individual workbooks and do not prove mouse identity. Intervals assume independent observations within and across the four columns of one route."
+}

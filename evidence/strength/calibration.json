@@ -1,0 +1,63 @@
+{
+  "mN_tolerance": 0.0001,
+  "mV_tolerance": "half the last place at 4 significant digits, inclusive",
+  "paired_table_labels": 14,
+  "published_band_first_ten_rows": [
+    5,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90
+  ],
+  "summary": {
+    "YG0=0.001_workbook_multiplier=0.050341": {
+      "all_cells_exploratory_and_mN_match_folders": 4,
+      "all_cells_header_and_mN_match_folders": 3,
+      "all_cells_mN_match_folders": 5,
+      "all_last_ten_exploratory_mV_match_folders": 4,
+      "cached_mN_matched_cells": 100,
+      "cells": 100,
+      "folders": 5,
+      "header_peak_mV_matched_cells": 60,
+      "one_exploratory_candidate_folders": 5
+    },
+    "YG0=0.002_workbook_multiplier=0.09": {
+      "all_cells_exploratory_and_mN_match_folders": 3,
+      "all_cells_header_and_mN_match_folders": 0,
+      "all_cells_mN_match_folders": 3,
+      "all_last_ten_exploratory_mV_match_folders": 4,
+      "cached_mN_matched_cells": 60,
+      "cells": 100,
+      "folders": 5,
+      "header_peak_mV_matched_cells": 0,
+      "one_exploratory_candidate_folders": 4
+    },
+    "all_folders": {
+      "all_cells_exploratory_and_mN_match_folders": 7,
+      "all_cells_header_and_mN_match_folders": 3,
+      "all_cells_mN_match_folders": 8,
+      "all_last_ten_exploratory_mV_match_folders": 8,
+      "cached_mN_matched_cells": 160,
+      "cells": 200,
+      "folders": 10,
+      "header_peak_mV_matched_cells": 60,
+      "one_exploratory_candidate_folders": 9
+    },
+    "date_side_and_age_labels_agree": {
+      "all_cells_exploratory_and_mN_match_folders": 4,
+      "all_cells_header_and_mN_match_folders": 0,
+      "all_cells_mN_match_folders": 5,
+      "all_last_ten_exploratory_mV_match_folders": 4,
+      "cached_mN_matched_cells": 100,
+      "cells": 100,
+      "folders": 5,
+      "header_peak_mV_matched_cells": 0,
+      "one_exploratory_candidate_folders": 5
+    }
+  }
+}

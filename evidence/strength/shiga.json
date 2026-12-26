@@ -1,0 +1,170 @@
+{
+  "STEF_comparison_hand": {
+    "cross": {
+      "after": 74.65034965,
+      "before": 72.55244755,
+      "change": 2.097902098,
+      "change_if_each_row_shifts_1_px": [
+        1.748251748,
+        2.447552448
+      ],
+      "rows": [
+        492.0,
+        480.0
+      ]
+    },
+    "grid_y_px": [
+      335,
+      392,
+      449,
+      507,
+      564,
+      621,
+      678,
+      736,
+      793,
+      850,
+      907
+    ],
+    "inner_bar": {
+      "after": 88.46153846,
+      "before": 84.44055944,
+      "change": 4.020979021,
+      "change_if_each_row_shifts_1_px": [
+        3.671328671,
+        4.370629371
+      ],
+      "rows": [
+        424,
+        401
+      ]
+    },
+    "value_per_pixel": 0.1748251748
+  },
+  "STEF_training_hand": {
+    "cross": {
+      "after": 79.80769231,
+      "before": 73.68881119,
+      "change": 6.118881119,
+      "change_if_each_row_shifts_1_px": [
+        5.769230769,
+        6.468531469
+      ],
+      "rows": [
+        485.5,
+        450.5
+      ]
+    },
+    "grid_y_px": [
+      335,
+      392,
+      449,
+      507,
+      564,
+      621,
+      678,
+      736,
+      793,
+      850,
+      907
+    ],
+    "inner_bar": {
+      "after": 84.44055944,
+      "before": 75.52447552,
+      "change": 8.916083916,
+      "change_if_each_row_shifts_1_px": [
+        8.566433566,
+        9.265734266
+      ],
+      "rows": [
+        475,
+        424
+      ]
+    },
+    "value_per_pixel": 0.1748251748
+  },
+  "grip_kg_comparison_hand": {
+    "cross": {
+      "after": 18.48,
+      "before": 18.68,
+      "change": -0.2,
+      "change_if_each_row_shifts_1_px": [
+        -0.36,
+        -0.04
+      ],
+      "rows": [
+        677.5,
+        680.0
+      ]
+    },
+    "grid_y_px": [
+      286,
+      348,
+      411,
+      474,
+      536,
+      599,
+      661,
+      724,
+      786,
+      849,
+      911
+    ],
+    "inner_bar": {
+      "after": 18.48,
+      "before": 18.72,
+      "change": -0.24,
+      "change_if_each_row_shifts_1_px": [
+        -0.4,
+        -0.08
+      ],
+      "rows": [
+        677,
+        680
+      ]
+    },
+    "value_per_pixel": 0.08
+  },
+  "grip_kg_training_hand": {
+    "cross": {
+      "after": 16.72,
+      "before": 15.04,
+      "change": 1.68,
+      "change_if_each_row_shifts_1_px": [
+        1.52,
+        1.84
+      ],
+      "rows": [
+        720.0,
+        699.0
+      ]
+    },
+    "grid_y_px": [
+      283,
+      345,
+      408,
+      470,
+      533,
+      595,
+      658,
+      720,
+      783,
+      845,
+      908
+    ],
+    "inner_bar": {
+      "after": 18.0,
+      "before": 17.76,
+      "change": 0.24,
+      "change_if_each_row_shifts_1_px": [
+        0.08,
+        0.4
+      ],
+      "rows": [
+        686,
+        683
+      ]
+    },
+    "value_per_pixel": 0.08
+  }
+}

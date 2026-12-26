@@ -1,0 +1,130 @@
+{
+  "calibration_5K": {
+    "max_abs_shift_12_reads": 0.007832898172,
+    "pixel_unit": 0.007832898172,
+    "top_y": 843.0,
+    "zero_y": 1226.0
+  },
+  "calibration_6D": {
+    "max_abs_shift_12_reads": 0.0,
+    "pixel_unit": 0.3116883117,
+    "top_y": 135.5,
+    "zero_y": 520.5
+  },
+  "example_traces_6ABC": {
+    "ALS": {
+      "arrows_1based": [
+        6,
+        7,
+        17,
+        26
+      ],
+      "large_min_uN": 0.5304054054,
+      "mean_peak_including_small_excursions_uN": 0.5173278117,
+      "mean_peak_large_only_uN": 0.5787037037,
+      "mean_peak_zero_at_arrows_uN": 0.5040322581,
+      "plotted_cycles": 31,
+      "plotted_large_peaks": 27,
+      "scale_bar_0_5_uN_px": 74,
+      "small_max_uN": 0.1587837838,
+      "zero_at_arrows_range_72_reads_uN": [
+        0.4798924731,
+        0.5294962439
+      ]
+    },
+    "ALS_rapamycin": {
+      "arrows_1based": [
+        12,
+        25
+      ],
+      "large_min_uN": 1.179054054,
+      "mean_peak_including_small_excursions_uN": 1.156386225,
+      "mean_peak_large_only_uN": 1.233108108,
+      "mean_peak_zero_at_arrows_uN": 1.153552746,
+      "plotted_cycles": 31,
+      "plotted_large_peaks": 29,
+      "scale_bar_0_5_uN_px": 74,
+      "small_max_uN": 0.05743243243,
+      "zero_at_arrows_range_72_reads_uN": [
+        1.118817204,
+        1.189019001
+      ]
+    },
+    "ALS_rapamycin_bosutinib": {
+      "arrows_1based": [
+        22
+      ],
+      "large_min_uN": 1.290540541,
+      "mean_peak_including_small_excursions_uN": 1.305579773,
+      "mean_peak_large_only_uN": 1.341666667,
+      "mean_peak_zero_at_arrows_uN": 1.298387097,
+      "plotted_cycles": 31,
+      "plotted_large_peaks": 30,
+      "scale_bar_0_5_uN_px": 74,
+      "small_max_uN": 0.222972973,
+      "zero_at_arrows_range_72_reads_uN": [
+        1.261505376,
+        1.336721167
+      ]
+    }
+  },
+  "force_5K": {
+    "ALS": {
+      "change_vs_untreated_uN": 0.0,
+      "day14_gap_to_control_uN": 1.550913838,
+      "day14_minus_day7_uN": -0.4778067885,
+      "day14_uN": 0.6227154047,
+      "day14_vs_untreated_uN": 0.0,
+      "day7_gap_to_control_uN": 0.3916449086,
+      "day7_uN": 1.100522193,
+      "gap_increase_uN": 1.15926893
+    },
+    "ALS_rapamycin": {
+      "change_vs_untreated_uN": 0.6422976501,
+      "day14_gap_to_control_uN": 0.8224543081,
+      "day14_minus_day7_uN": 0.1644908616,
+      "day14_uN": 1.351174935,
+      "day14_vs_untreated_uN": 0.72845953,
+      "day7_gap_to_control_uN": 0.3054830287,
+      "day7_uN": 1.186684073,
+      "gap_increase_uN": 0.5169712794
+    },
+    "ALS_rapamycin_bosutinib": {
+      "change_vs_untreated_uN": 0.5953002611,
+      "day14_gap_to_control_uN": 0.7049608355,
+      "day14_minus_day7_uN": 0.1174934726,
+      "day14_uN": 1.468668407,
+      "day14_vs_untreated_uN": 0.8459530026,
+      "day7_gap_to_control_uN": 0.1409921671,
+      "day7_uN": 1.351174935,
+      "gap_increase_uN": 0.5639686684
+    },
+    "ESC_control": {
+      "change_vs_untreated_uN": 1.15926893,
+      "day14_gap_to_control_uN": 0.0,
+      "day14_minus_day7_uN": 0.681462141,
+      "day14_uN": 2.173629243,
+      "day14_vs_untreated_uN": 1.550913838,
+      "day7_gap_to_control_uN": 0.0,
+      "day7_uN": 1.492167102,
+      "gap_increase_uN": 0.0
+    }
+  },
+  "printed_fractions_6ABC_over_180": {
+    "ALS": 129,
+    "ALS_rapamycin": 162,
+    "ALS_rapamycin_bosutinib": 177
+  },
+  "source": "Osaki et al. 2018 Figs. 5K and 6A-D. Approximate digitizations.",
+  "success_pct_6D": {
+    "ALS": 56.72727273,
+    "ALS_rapamycin": 79.79220779,
+    "ALS_rapamycin_bosutinib": 89.14285714,
+    "ESC_control": 97.24675325
+  },
+  "text_misses_pct": {
+    "ALS": 32.3,
+    "ALS_rapamycin": 16.1,
+    "ALS_rapamycin_bosutinib": 9.6
+  }
+}

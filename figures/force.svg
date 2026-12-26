@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="530" viewBox="0 0 1100 530" role="img" aria-labelledby="title desc">
+<title id="title">同じ手の検査点と握力が逆方向に動いた</title>
+<desc id="desc">ALSの5人中、手の検査を続けられた2人。4つの手で物を移す検査点は上昇し、握力の値は低下。つまむ力は2つずつに分かれた。</desc>
+<rect width="1100" height="530" rx="12" fill="#f6f9fa"/>
+<g font-family="Noto Sans CJK JP,Yu Gothic,Meiryo,sans-serif">
+<text x="42" y="43" font-size="19" font-weight="700" fill="#006c63">ALS    /    04      手の動きと力</text>
+<text x="42" y="99" font-size="36" font-weight="750" fill="#102e42">物を動かす検査と握力を、同じ手で比べた</text>
+<text x="42" y="143" font-size="20" font-weight="500" fill="#465f6a">治療とリハビリを受けた5人のうち、検査を続けられた2人の両手。初回から最終回までの変化。</text>
+<text x="42" y="218" font-size="25" font-weight="700" fill="#102e42">物を移す検査</text>
+<rect x="274" y="177" width="99" height="61" rx="9" fill="#ddf1ed"/>
+<path d="M0 14V-13 M-9 -4L0 -13L9 -4" transform="translate(323.5 207.5)" stroke="#006c63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="385" y="177" width="99" height="61" rx="9" fill="#ddf1ed"/>
+<path d="M0 14V-13 M-9 -4L0 -13L9 -4" transform="translate(434.5 207.5)" stroke="#006c63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="496" y="177" width="99" height="61" rx="9" fill="#ddf1ed"/>
+<path d="M0 14V-13 M-9 -4L0 -13L9 -4" transform="translate(545.5 207.5)" stroke="#006c63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="607" y="177" width="99" height="61" rx="9" fill="#ddf1ed"/>
+<path d="M0 14V-13 M-9 -4L0 -13L9 -4" transform="translate(656.5 207.5)" stroke="#006c63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="753" y="217" font-size="25" font-weight="650" fill="#102e42">+6 〜 +16 点</text>
+<text x="42" y="298" font-size="25" font-weight="700" fill="#102e42">握力</text>
+<rect x="274" y="257" width="99" height="61" rx="9" fill="#fce7de"/>
+<path d="M0 -14V13 M-9 4L0 13L9 4" transform="translate(323.5 287.5)" stroke="#9b381a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="385" y="257" width="99" height="61" rx="9" fill="#fce7de"/>
+<path d="M0 -14V13 M-9 4L0 13L9 4" transform="translate(434.5 287.5)" stroke="#9b381a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="496" y="257" width="99" height="61" rx="9" fill="#fce7de"/>
+<path d="M0 -14V13 M-9 4L0 13L9 4" transform="translate(545.5 287.5)" stroke="#9b381a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="607" y="257" width="99" height="61" rx="9" fill="#fce7de"/>
+<path d="M0 -14V13 M-9 4L0 13L9 4" transform="translate(656.5 287.5)" stroke="#9b381a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="753" y="297" font-size="25" font-weight="650" fill="#102e42">−2.4 〜 −0.2 kg</text>
+<text x="42" y="378" font-size="25" font-weight="700" fill="#102e42">つまむ力</text>
+<rect x="274" y="337" width="99" height="61" rx="9" fill="#ddf1ed"/>
+<path d="M0 14V-13 M-9 -4L0 -13L9 -4" transform="translate(323.5 367.5)" stroke="#006c63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="385" y="337" width="99" height="61" rx="9" fill="#ddf1ed"/>
+<path d="M0 14V-13 M-9 -4L0 -13L9 -4" transform="translate(434.5 367.5)" stroke="#006c63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="496" y="337" width="99" height="61" rx="9" fill="#fce7de"/>
+<path d="M0 -14V13 M-9 4L0 13L9 4" transform="translate(545.5 367.5)" stroke="#9b381a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="607" y="337" width="99" height="61" rx="9" fill="#fce7de"/>
+<path d="M0 -14V13 M-9 4L0 13L9 4" transform="translate(656.5 367.5)" stroke="#9b381a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="753" y="377" font-size="25" font-weight="650" fill="#102e42">−0.2 〜 +1.8 kg</text>
+<text x="42" y="456" font-size="18" font-weight="500" fill="#465f6a">1マスは片手。変化の方向で並べたため、縦の対応はありません。治療による効果は判定できません。</text>
+<text x="42" y="497" font-size="18" font-weight="600" fill="#006c63">小倉ら 『神経治療学』 2017年 34巻 43–46頁 ｜ 和文本文と図2の再集計</text>
+</g></svg>

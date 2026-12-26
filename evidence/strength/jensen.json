@@ -1,0 +1,595 @@
+{
+  "doi": "10.1155/2017/1436519",
+  "endpoint_error_pt": {
+    "0": {
+      "activation": {
+        "before_down": [
+          5,
+          5
+        ],
+        "down_then_above_initial_if_compound": [
+          1,
+          1
+        ],
+        "down_then_down": [
+          3,
+          3
+        ],
+        "down_then_up": [
+          2,
+          2
+        ],
+        "during_down": [
+          3,
+          3
+        ],
+        "during_up": [
+          2,
+          2
+        ]
+      },
+      "among_five": {
+        "activation_up_and_knee_down": [
+          1,
+          2
+        ],
+        "activation_up_and_leg_power_down": [
+          2,
+          2
+        ],
+        "chair_down_then_up_and_knee_down": [
+          1,
+          2
+        ],
+        "chair_down_then_up_and_leg_power_down": [
+          2,
+          2
+        ],
+        "chair_during_up_and_knee_down": [
+          2,
+          3
+        ],
+        "chair_during_up_and_leg_power_down": [
+          3,
+          3
+        ]
+      },
+      "chair": {
+        "before_down": [
+          3,
+          3
+        ],
+        "down_then_above_initial_if_compound": [
+          1,
+          1
+        ],
+        "down_then_down": [
+          1,
+          1
+        ],
+        "down_then_up": [
+          2,
+          2
+        ],
+        "during_down": [
+          1,
+          1
+        ],
+        "during_up": [
+          3,
+          3
+        ]
+      },
+      "knee": {
+        "before_down": [
+          3,
+          3
+        ],
+        "down_then_above_initial_if_compound": [
+          0,
+          0
+        ],
+        "down_then_down": [
+          3,
+          3
+        ],
+        "down_then_up": [
+          0,
+          0
+        ],
+        "during_down": [
+          4,
+          4
+        ],
+        "during_up": [
+          1,
+          1
+        ]
+      },
+      "leg_power": {
+        "before_down": [
+          1,
+          1
+        ],
+        "down_then_above_initial_if_compound": [
+          0,
+          0
+        ],
+        "down_then_down": [
+          1,
+          1
+        ],
+        "down_then_up": [
+          0,
+          0
+        ],
+        "during_down": [
+          5,
+          5
+        ],
+        "during_up": [
+          0,
+          0
+        ]
+      }
+    },
+    "0.5": {
+      "activation": {
+        "before_down": [
+          5,
+          5
+        ],
+        "down_then_above_initial_if_compound": [
+          1,
+          1
+        ],
+        "down_then_down": [
+          3,
+          3
+        ],
+        "down_then_up": [
+          2,
+          2
+        ],
+        "during_down": [
+          3,
+          3
+        ],
+        "during_up": [
+          2,
+          2
+        ]
+      },
+      "among_five": {
+        "activation_up_and_knee_down": [
+          1,
+          2
+        ],
+        "activation_up_and_leg_power_down": [
+          2,
+          2
+        ],
+        "chair_down_then_up_and_knee_down": [
+          1,
+          2
+        ],
+        "chair_down_then_up_and_leg_power_down": [
+          2,
+          2
+        ],
+        "chair_during_up_and_knee_down": [
+          2,
+          3
+        ],
+        "chair_during_up_and_leg_power_down": [
+          3,
+          3
+        ]
+      },
+      "chair": {
+        "before_down": [
+          3,
+          3
+        ],
+        "down_then_above_initial_if_compound": [
+          1,
+          1
+        ],
+        "down_then_down": [
+          1,
+          1
+        ],
+        "down_then_up": [
+          2,
+          2
+        ],
+        "during_down": [
+          1,
+          1
+        ],
+        "during_up": [
+          3,
+          3
+        ]
+      },
+      "knee": {
+        "before_down": [
+          3,
+          3
+        ],
+        "down_then_above_initial_if_compound": [
+          0,
+          0
+        ],
+        "down_then_down": [
+          3,
+          3
+        ],
+        "down_then_up": [
+          0,
+          0
+        ],
+        "during_down": [
+          4,
+          4
+        ],
+        "during_up": [
+          1,
+          1
+        ]
+      },
+      "leg_power": {
+        "before_down": [
+          1,
+          1
+        ],
+        "down_then_above_initial_if_compound": [
+          0,
+          0
+        ],
+        "down_then_down": [
+          1,
+          1
+        ],
+        "down_then_up": [
+          0,
+          0
+        ],
+        "during_down": [
+          5,
+          5
+        ],
+        "during_up": [
+          0,
+          0
+        ]
+      }
+    },
+    "1": {
+      "activation": {
+        "before_down": [
+          5,
+          5
+        ],
+        "down_then_above_initial_if_compound": [
+          1,
+          2
+        ],
+        "down_then_down": [
+          3,
+          3
+        ],
+        "down_then_up": [
+          2,
+          2
+        ],
+        "during_down": [
+          3,
+          3
+        ],
+        "during_up": [
+          2,
+          2
+        ]
+      },
+      "among_five": {
+        "activation_up_and_knee_down": [
+          1,
+          2
+        ],
+        "activation_up_and_leg_power_down": [
+          2,
+          2
+        ],
+        "chair_down_then_up_and_knee_down": [
+          1,
+          2
+        ],
+        "chair_down_then_up_and_leg_power_down": [
+          2,
+          2
+        ],
+        "chair_during_up_and_knee_down": [
+          2,
+          3
+        ],
+        "chair_during_up_and_leg_power_down": [
+          3,
+          3
+        ]
+      },
+      "chair": {
+        "before_down": [
+          3,
+          3
+        ],
+        "down_then_above_initial_if_compound": [
+          1,
+          1
+        ],
+        "down_then_down": [
+          1,
+          1
+        ],
+        "down_then_up": [
+          2,
+          2
+        ],
+        "during_down": [
+          1,
+          1
+        ],
+        "during_up": [
+          3,
+          3
+        ]
+      },
+      "knee": {
+        "before_down": [
+          3,
+          4
+        ],
+        "down_then_above_initial_if_compound": [
+          0,
+          1
+        ],
+        "down_then_down": [
+          3,
+          3
+        ],
+        "down_then_up": [
+          0,
+          1
+        ],
+        "during_down": [
+          4,
+          4
+        ],
+        "during_up": [
+          1,
+          1
+        ]
+      },
+      "leg_power": {
+        "before_down": [
+          1,
+          1
+        ],
+        "down_then_above_initial_if_compound": [
+          0,
+          0
+        ],
+        "down_then_down": [
+          1,
+          1
+        ],
+        "down_then_up": [
+          0,
+          0
+        ],
+        "during_down": [
+          5,
+          5
+        ],
+        "during_up": [
+          0,
+          0
+        ]
+      }
+    },
+    "2.1": {
+      "activation": {
+        "before_down": [
+          5,
+          5
+        ],
+        "down_then_above_initial_if_compound": [
+          0,
+          2
+        ],
+        "down_then_down": [
+          3,
+          3
+        ],
+        "down_then_up": [
+          2,
+          2
+        ],
+        "during_down": [
+          3,
+          3
+        ],
+        "during_up": [
+          2,
+          2
+        ]
+      },
+      "among_five": {
+        "activation_up_and_knee_down": [
+          1,
+          2
+        ],
+        "activation_up_and_leg_power_down": [
+          2,
+          2
+        ],
+        "chair_down_then_up_and_knee_down": [
+          1,
+          2
+        ],
+        "chair_down_then_up_and_leg_power_down": [
+          2,
+          2
+        ],
+        "chair_during_up_and_knee_down": [
+          2,
+          3
+        ],
+        "chair_during_up_and_leg_power_down": [
+          3,
+          3
+        ]
+      },
+      "chair": {
+        "before_down": [
+          3,
+          3
+        ],
+        "down_then_above_initial_if_compound": [
+          1,
+          1
+        ],
+        "down_then_down": [
+          1,
+          1
+        ],
+        "down_then_up": [
+          2,
+          2
+        ],
+        "during_down": [
+          1,
+          1
+        ],
+        "during_up": [
+          3,
+          3
+        ]
+      },
+      "knee": {
+        "before_down": [
+          3,
+          4
+        ],
+        "down_then_above_initial_if_compound": [
+          0,
+          1
+        ],
+        "down_then_down": [
+          3,
+          4
+        ],
+        "down_then_up": [
+          0,
+          1
+        ],
+        "during_down": [
+          4,
+          5
+        ],
+        "during_up": [
+          0,
+          1
+        ]
+      },
+      "leg_power": {
+        "before_down": [
+          1,
+          1
+        ],
+        "down_then_above_initial_if_compound": [
+          0,
+          0
+        ],
+        "down_then_down": [
+          1,
+          1
+        ],
+        "down_then_up": [
+          0,
+          0
+        ],
+        "during_down": [
+          5,
+          5
+        ],
+        "during_up": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "paths": {
+    "activation": 5,
+    "chair": 4,
+    "knee": 5,
+    "leg_power": 5
+  },
+  "points_per_percentage_point": {
+    "activation": 4.7184,
+    "chair": 0.6291,
+    "knee": 0.7864,
+    "leg_power": 0.4718
+  },
+  "reported": {
+    "activation_pct": {
+      "means": [
+        96.1,
+        93.5,
+        93.4
+      ],
+      "sd": [
+        5.3,
+        6.5,
+        4.5
+      ]
+    },
+    "chair": {
+      "means": [
+        9.6,
+        8.4,
+        10.4
+      ],
+      "sd": [
+        2.9,
+        3.8,
+        6.5
+      ]
+    },
+    "knee_Nm": {
+      "means": [
+        59.6,
+        54.6,
+        46.9
+      ],
+      "sd": [
+        31.1,
+        38.2,
+        41.1
+      ]
+    },
+    "leg_power_W": {
+      "means": [
+        93.0,
+        101.9,
+        62.3
+      ],
+      "sd": [
+        65.1,
+        59.0,
+        44.0
+      ]
+    }
+  }
+}

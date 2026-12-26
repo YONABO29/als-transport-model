@@ -1,0 +1,341 @@
+{
+  "caution": "Raster sensitivity conditional on distinct retained strokes, the same 30 people and stated endpoint errors. No cross-panel matching, treatment effect estimate or clinical cut-off.",
+  "fig2_distance_m": {
+    "candidate_checks": [
+      {
+        "found": 30,
+        "mask_width": 0.5,
+        "nominal_down_candidates": 5,
+        "nominal_up_candidates": 25,
+        "stride": 3
+      },
+      {
+        "found": 30,
+        "mask_width": 0.65,
+        "nominal_down_candidates": 5,
+        "nominal_up_candidates": 25,
+        "stride": 3
+      },
+      {
+        "found": 30,
+        "mask_width": 0.8,
+        "nominal_down_candidates": 5,
+        "nominal_up_candidates": 25,
+        "stride": 3
+      },
+      {
+        "found": 30,
+        "mask_width": 0.5,
+        "nominal_down_candidates": 5,
+        "nominal_up_candidates": 25,
+        "stride": 4
+      },
+      {
+        "found": 30,
+        "mask_width": 0.65,
+        "nominal_down_candidates": 5,
+        "nominal_up_candidates": 25,
+        "stride": 4
+      },
+      {
+        "found": 30,
+        "mask_width": 0.8,
+        "nominal_down_candidates": 5,
+        "nominal_up_candidates": 25,
+        "stride": 4
+      }
+    ],
+    "counts": {
+      "centre": {
+        "down_min": 5,
+        "unresolved": 3,
+        "up_max": 25,
+        "up_min": 22
+      },
+      "half_stroke_rounded_up": {
+        "down_min": 5,
+        "unresolved": 5,
+        "up_max": 25,
+        "up_min": 20
+      },
+      "one_px": {
+        "down_min": 5,
+        "unresolved": 3,
+        "up_max": 25,
+        "up_min": 22
+      },
+      "two_px": {
+        "down_min": 5,
+        "unresolved": 3,
+        "up_max": 25,
+        "up_min": 22
+      }
+    },
+    "fitted_grid_top_and_span_px": [
+      99.165,
+      887.169
+    ],
+    "nominal_first_pass_all_candidates": {
+      "mean": [
+        92.32198,
+        104.08035
+      ],
+      "paired_p_for_readback_only": 2.606e-05,
+      "sd": [
+        40.484,
+        41.76534
+      ]
+    },
+    "stable_and_exposed": 27,
+    "stable_within_two_px": 28,
+    "stroke_width_px": 9,
+    "table_2": {
+      "mean": [
+        92.27,
+        104.16
+      ],
+      "p": "<0.001",
+      "sd": [
+        40.46,
+        41.73
+      ]
+    }
+  },
+  "fig3_left_speed_m_per_s": {
+    "candidate_checks": [
+      {
+        "found": 30,
+        "mask_width": 0.5,
+        "nominal_down_candidates": 10,
+        "nominal_up_candidates": 20,
+        "stride": 3
+      },
+      {
+        "found": 30,
+        "mask_width": 0.65,
+        "nominal_down_candidates": 10,
+        "nominal_up_candidates": 20,
+        "stride": 3
+      },
+      {
+        "found": 30,
+        "mask_width": 0.8,
+        "nominal_down_candidates": 10,
+        "nominal_up_candidates": 20,
+        "stride": 3
+      },
+      {
+        "found": 30,
+        "mask_width": 0.5,
+        "nominal_down_candidates": 11,
+        "nominal_up_candidates": 19,
+        "stride": 4
+      },
+      {
+        "found": 30,
+        "mask_width": 0.65,
+        "nominal_down_candidates": 10,
+        "nominal_up_candidates": 20,
+        "stride": 4
+      },
+      {
+        "found": 30,
+        "mask_width": 0.8,
+        "nominal_down_candidates": 10,
+        "nominal_up_candidates": 20,
+        "stride": 4
+      }
+    ],
+    "counts": {
+      "centre": {
+        "down_min": 9,
+        "unresolved": 3,
+        "up_max": 21,
+        "up_min": 18
+      },
+      "half_stroke_rounded_up": {
+        "down_min": 8,
+        "unresolved": 7,
+        "up_max": 22,
+        "up_min": 15
+      },
+      "one_px": {
+        "down_min": 9,
+        "unresolved": 3,
+        "up_max": 21,
+        "up_min": 18
+      },
+      "two_px": {
+        "down_min": 8,
+        "unresolved": 7,
+        "up_max": 22,
+        "up_min": 15
+      }
+    },
+    "fitted_grid_top_and_span_px": [
+      58.222,
+      690.554
+    ],
+    "nominal_first_pass_all_candidates": {
+      "mean": [
+        0.92528,
+        0.94606
+      ],
+      "paired_p_for_readback_only": 0.38822537,
+      "sd": [
+        0.39825,
+        0.37851
+      ]
+    },
+    "stable_and_exposed": 27,
+    "stable_within_two_px": 27,
+    "stroke_width_px": 5,
+    "table_2": {
+      "mean": [
+        0.93,
+        0.95
+      ],
+      "p": "0.407",
+      "sd": [
+        0.4,
+        0.38
+      ]
+    }
+  },
+  "half_stroke_false_lines_per_chart": {
+    "0": {
+      "both_up": [
+        5,
+        22
+      ],
+      "distance_only_up": [
+        0,
+        15
+      ],
+      "speed_only_up": [
+        0,
+        10
+      ]
+    },
+    "1": {
+      "both_up": [
+        3,
+        23
+      ],
+      "distance_only_up": [
+        0,
+        16
+      ],
+      "speed_only_up": [
+        0,
+        11
+      ]
+    },
+    "2": {
+      "both_up": [
+        1,
+        24
+      ],
+      "distance_only_up": [
+        0,
+        17
+      ],
+      "speed_only_up": [
+        0,
+        12
+      ]
+    },
+    "3": {
+      "both_up": [
+        0,
+        25
+      ],
+      "distance_only_up": [
+        0,
+        18
+      ],
+      "speed_only_up": [
+        0,
+        13
+      ]
+    }
+  },
+  "n": 30,
+  "overlap_counts_if_same_cohort": {
+    "centre": {
+      "both_up": [
+        10,
+        21
+      ],
+      "distance_only_up": [
+        1,
+        12
+      ],
+      "speed_only_up": [
+        0,
+        8
+      ]
+    },
+    "half_stroke_rounded_up": {
+      "both_up": [
+        5,
+        22
+      ],
+      "distance_only_up": [
+        0,
+        15
+      ],
+      "speed_only_up": [
+        0,
+        10
+      ]
+    },
+    "one_px": {
+      "both_up": [
+        10,
+        21
+      ],
+      "distance_only_up": [
+        1,
+        12
+      ],
+      "speed_only_up": [
+        0,
+        8
+      ]
+    },
+    "two_px": {
+      "both_up": [
+        7,
+        22
+      ],
+      "distance_only_up": [
+        0,
+        15
+      ],
+      "speed_only_up": [
+        0,
+        8
+      ]
+    }
+  },
+  "paired_test_minimum_up_if_two_sided": {
+    "at_least": 10,
+    "n": 30,
+    "number_positive_above": 9.47689,
+    "t_above": 3.65941
+  },
+  "printed_means_in_common_units": {
+    "gap_allowing_printed_rounding": [
+      0.069,
+      0.0891667
+    ],
+    "speed_change_gap_m_per_s": 0.0790833,
+    "two_min_speed_m_per_s": [
+      0.7689167,
+      0.868
+    ]
+  },
+  "source": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1823485/pdf",
+  "source_sha256": "6862125404318b9cb84a55fc0f535989aee1611bcec1454e792a0e638ea07d3a"
+}
